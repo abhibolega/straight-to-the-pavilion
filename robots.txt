@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhibolega.github.io/straight-to-the-pavilion/sitemap.xml
