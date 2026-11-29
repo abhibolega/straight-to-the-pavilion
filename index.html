@@ -367,7 +367,7 @@ if(S.over)h+=`<div class="ban">${S.how==="tied"?"Match tied!":S.how==="forfeit"&
 else if(S.fo)h+=`<div class="msg">${S.fo.id===me.id?"You":esc(S.fo.name)} called a forfeit. Waiting for the others to decide…</div>`;
 else if(S.ph==="rev")h+=`<div class="row bb">${canNext()?`<button class="go" onclick="nextBtn()">Next round</button>`:`<span class="mu">Waiting for ${esc(S.ps[S.lead].name)} to continue…</span>`}</div>`;
 return h}
-const CA=new Audio("audio/crowd-sfx.mp3");CA.loop=true;CA.volume=.16;CA.preload="auto";
+const CA=new Audio("audio/crowd-sfx.mp3");CA.loop=true;CA.volume=.08;CA.preload="auto";
 let snd=true,sndOn=false;try{snd=localStorage.getItem("sp-snd")!=="0"}catch(e){}
 function sndPlay(){if(!snd){CA.pause();return}const p=CA.play();if(p&&p.then)p.then(()=>{sndOn=true}).catch(()=>{})}
 function sndBtn(){return `<button class="snd" onclick="sndToggle()">SOUND: ${snd?"ON":"OFF"}</button>`}
