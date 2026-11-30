@@ -1,19 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Straight to the Pavilion: Free Cricket Trump Cards Game (Test, ODI, T20I)</title>
+<title>Straight to the Pavilion - Cricket Trump Cards on your browser</title>
 <meta name="description" content="Play classic cricket trump cards online. Challenge up to five friends in six-player games or take on up to three bots. Test, ODI and T20I decks.">
 <meta name="keywords" content="cricket trump cards, cricket card game, cricket top trumps, online cricket card game, Test ODI T20I player stats game, play cricket cards with friends">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://abhibolega.github.io/straight-to-the-pavilion/">
-<meta property="og:title" content="Straight to the Pavilion: Cricket Trump Cards, Now on your Device">
+<meta property="og:title" content="Straight to the Pavilion - Cricket Trump Cards on your browser">
 <meta property="og:description" content="Play classic cricket trump cards online. Challenge up to five friends in six-player games or take on up to three bots. Test, ODI and T20I decks.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Straight to the Pavilion">
 <meta property="og:url" content="https://abhibolega.github.io/straight-to-the-pavilion/">
 <meta property="og:image" content="https://abhibolega.github.io/straight-to-the-pavilion/stadiums/mcg.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Straight to the Pavilion: Cricket Trump Cards">
+<meta name="twitter:title" content="Straight to the Pavilion - Cricket Trump Cards on your browser">
 <meta name="twitter:description" content="Play classic cricket trump cards online. Challenge up to five friends in six-player games or take on up to three bots. Test, ODI and T20I decks.">
 <meta name="twitter:image" content="https://abhibolega.github.io/straight-to-the-pavilion/stadiums/mcg.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Straight to the Pavilion","alternateName":"Cricket Trump Cards","description":"Straight to the Pavilion brings the classic cricket trump-card experience to your browser. Pick a statistic from your card, challenge your opponents and win their cards. Play Test, ODI and T20I decks in multiplayer games with up to six players, or take on up to three bots in solo mode. Inspired by the old-school cricket card games many fans grew up playing.","genre":["Card game","Sports","Cricket"],"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":6},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://abhibolega.github.io/straight-to-the-pavilion/"}</script>
@@ -108,7 +108,7 @@ body{--cur:var(--s-mcg);--pos:50%}body.s-lords{--cur:var(--s-lords);--pos:78%}bo
 .ps{text-align:center;font-size:21px;margin:4px 12px 28px;text-shadow:2px 2px 0 #000}
 .warn{color:var(--au);font-size:21px;margin:10px 0 4px}
 .sm{min-height:36px;margin:0;font-size:8px;padding:8px 10px}.htp{max-height:86vh;overflow-y:auto}.htp button{display:block;width:100%;margin:14px 0 4px}
-.lf{display:flex;gap:8px}.lf input{flex:1;min-width:0;width:auto}.lf .gnb{margin:0;flex:none}.pn2{font:15px/1.4 var(--px);color:var(--au);margin:6px 0 12px;text-shadow:2px 2px 0 #000;word-break:break-word}.lnk{color:var(--au);text-decoration:underline;cursor:pointer}
+.lf{display:flex;gap:8px}.lf input{flex:1;min-width:0;width:auto}.gnh{font-size:min(15px,3.4vw);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:4px 0 2px}.lgr{flex-wrap:nowrap}.lgr .go{flex:none;margin:0}.lgr .mu{flex:1;min-width:0;margin:0;font-size:min(15px,3.9vw);line-height:1.3}#lm:empty{display:none}.lf .gnb{margin:0;flex:none}.pn2{font:15px/1.4 var(--px);color:var(--au);margin:6px 0 12px;text-shadow:2px 2px 0 #000;word-break:break-word}.lnk{color:var(--au);text-decoration:underline;cursor:pointer}
 .sec{margin:14px 0 8px;border-top:2px solid #ffffff2a;padding-top:12px}
 .mprow{display:flex;gap:6px;align-items:stretch}.mprow button{margin:0;padding:12px 8px;white-space:nowrap}.mprow input{flex:1;min-width:0;width:auto;text-transform:uppercase}
 .duo{flex-wrap:nowrap;gap:8px}.duo button{flex:1;margin:0}
@@ -362,7 +362,6 @@ function setup(){const has=!!loadG();return `<div class="row" style="justify-con
 <h3 class="sec">SINGLE PLAYER (VS BOTS)</h3><div class="seg">${[1,2,3].map(n=>`<button class="${n===nb?"on":""}" onclick="setNb(${n})">${n} BOT${n>1?"S":""}</button>`).join("")}</div>
 <label>PICK A FORMAT</label><div class="fmt">${Object.keys(D).map(k=>`<button class="b${k} ${k===mode?"on":""}" onclick="setMode('${k}')">${D[k].n.toUpperCase()}<small>${FDESC[k]}</small></button>`).join("")}</div>
 <div class="row duo">${has?`<button class="go" onclick="resumeG()">RESUME MATCH</button>`:""}<button class="go" onclick="startSP()">START MATCH</button></div></div>
-<div class="box"><h3>HOW TO PLAY, RULES AND FAQ</h3>${htpBody(0)}</div>
 <div class="box"><h3>SHARE THE GAME</h3><p class="mu">Know a cricket nerd? Send them the link.</p><button class="go" onclick="shOpen()">SHARE GAME</button></div>
 <div class="box"><h3>BETA TESTER?</h3><p class="mu">Found a bug or have an idea? Tell me.</p><button onclick="fbOpen()">SEND FEEDBACK</button></div>
 <p class="mu ps">P.S. It’s a fan-made game made by a Cricket Nerd, not affiliated with any cricket board :P</p>`}
@@ -394,7 +393,7 @@ async function pullDown(){if(!cloud()||!cur)return;const h=LS.g("sp-ch");if(!h)r
 let cur=LS.g("sp-cur")||"",view="",authM=0;
 const users=()=>{try{return JSON.parse(LS.g("sp-users")||"{}")}catch(e){return{}}},saveU=u=>LS.s("sp-users",JSON.stringify(u));
 async function hashPw(salt,pw){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(salt+":"+pw));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){let h=0;for(const ch of salt+pw)h=(h*31+ch.charCodeAt(0))|0;return"x"+h}}
-function acct(){return cur?`<label>PLAYING AS</label><p class="pn2">${esc(me.name||cur)}</p><div class="row"><button onclick="goV('stats')">MY STATS</button><button onclick="logout()">LOG OUT</button></div>`:`<label>PLAY AS A GUEST</label><div class="lf"><input id="gn" maxlength="14" autocomplete="nickname" placeholder="Your display name" value="${esc(me.name||"")}" oninput="gnSet(false)" onkeydown="if(event.key==='Enter')gnSet(true)"><button class="go sm gnb" onclick="gnSet(true)">SAVE</button></div><p id="gnm" class="mu">This is the name other players see.</p><label style="margin-top:14px">OR LOG IN</label><div class="lf"><input id="lu" maxlength="16" autocapitalize="none" autocomplete="username" placeholder="Username"><input id="lp" type="password" maxlength="40" autocomplete="current-password" placeholder="Password" onkeydown="if(event.key==='Enter')loginGo()"></div><div class="row"><button class="go" id="lgb" onclick="loginGo()">LOG IN</button></div><p id="lm" class="mu"></p><p class="mu">New here? <a class="lnk" onclick="authSet(1)">Create an account</a> to keep your name and stats ${cloud()?"on every device":"on this device"}.</p>`}
+function acct(){return cur?`<label>PLAYING AS</label><p class="pn2">${esc(me.name||cur)}</p><div class="row"><button onclick="goV('stats')">MY STATS</button><button onclick="logout()">LOG OUT</button></div>`:`<label>PLAY AS A GUEST</label><div class="lf"><input id="gn" maxlength="14" autocomplete="nickname" placeholder="Your display name" value="${esc(me.name||"")}" oninput="gnSet(false)" onkeydown="if(event.key==='Enter')gnSet(true)"><button class="go sm gnb" onclick="gnSet(true)">SAVE</button></div><p id="gnm" class="mu gnh">This is the name other players see.</p><label style="margin-top:14px">OR LOG IN</label><div class="lf"><input id="lu" maxlength="16" autocapitalize="none" autocomplete="username" placeholder="Username"><input id="lp" type="password" maxlength="40" autocomplete="current-password" placeholder="Password" onkeydown="if(event.key==='Enter')loginGo()"></div><div class="row lgr"><button class="go" id="lgb" onclick="loginGo()">LOG IN</button><p class="mu">New here? <a class="lnk" onclick="authSet(1)">Create an account</a> to keep your name and stats ${cloud()?"on every device":"on this device"}.</p></div><p id="lm" class="mu"></p>`}
 function gnSet(f){const e=$("gn"),m=$("gnm");if(!e)return;const v=e.value.trim().slice(0,14);if(!v){if(f&&m)m.textContent="Type a name first.";return}me.name=v;LS.s("sp-name",v);if(f&&m)m.textContent="Saved. You’ll play as "+v+".";if(f)e.blur()}
 function goV(v){nameIn();view=v;render()}
 function backV(){view="";render()}
