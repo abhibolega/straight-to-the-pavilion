@@ -286,7 +286,8 @@ $("chwin").style.display=chatOpen?"flex":"none";$("chbub").style.display=chatOpe
 function chatToggle(v){chatOpen=v;if(v){chatUnread=0;chatPeekOff()}chatUpdate();if(v){const l=$("chlist");l.scrollTop=l.scrollHeight;if(window.innerWidth>=1000)$("chin").focus()}}
 const RXE=["👏","🔥","😂","😱","😭","🏏"];let rxLast=0,rxSeen={};
 function rxTray(v){const t=$("rxtray");if(!t)return;const on=v===undefined?!t.classList.contains("on"):v;t.classList.toggle("on",on);if(on)chatPeekOff()}
-function rxSend(e){rxTray(false);const now=Date.now();if(!R||now-rxLast<700||!RXE.includes(e))return;rxLast=now;R.emit("rx",{i:me.id,e}).catch(()=>{});rxShow(me.id,e)}
+function rxSend(e){const now=Date.now();if(!R||now-rxLast<700||!RXE.includes(e))return;rxLast=now;R.emit("rx",{i:me.id,e}).catch(()=>{});rxShow(me.id,e)}
+document.addEventListener("pointerdown",e=>{const t=$("rxtray");if(t&&t.classList.contains("on")&&!e.target.closest("#rxtray,#rxb"))rxTray(false)},true);
 function rxGot(d){if(!d||!RXE.includes(d.e)||!S||!S.ps)return;const id=String(d.i||""),now=Date.now();if(!S.ps.some(p=>p.id===id)||now-(rxSeen[id]||0)<500)return;rxSeen[id]=now;rxShow(id,d.e)}
 function rxShow(id,e){try{const p=S.ps.find(q=>q.id===id),el=document.querySelector(`[data-pid="${CSS.escape(id)}"]`),r=el?el.getBoundingClientRect():null,f=document.createElement("div");f.className="rxf";
 f.innerHTML=`<b></b><span></span>`;f.firstChild.textContent=e;f.lastChild.textContent=p?(p.id===me.id?"You":p.name):"";
