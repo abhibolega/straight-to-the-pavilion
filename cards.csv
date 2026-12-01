@@ -209,7 +209,7 @@ Test,Mohammad Hafeez,PAK,Batting All-rounder,55,3652,37.64,10,12,53,34.11,45,8,2
 Test,Shoaib Malik,PAK,Batting All-rounder,35,1898,35.14,3,8,32,47.46,18,6,245,4,33,,,,
 Test,Harbhajan Singh,IND,Bowling All-rounder,103,2224,18.2,2,9,417,32.5,60,33,115,8,84,,,,players/harbhajan-singh.jpg
 Test,Irfan Pathan,IND,Bowling All-rounder,29,1105,31.6,1,6,100,32.3,7,3,102,7,59,,,,players/irfan-pathan.jpg
-Test,R Ashwin,IND,Bowling All-rounder,106,3503,25.92,6,14,537,23.95,36,15,124,7,59,,,,
+Test,R Ashwin,IND,Bowling All-rounder,106,3503,25.92,6,14,537,23.95,36,15,124,7,59,,,,players/r-ashwin.jpg
 Test,Ravindra Jadeja,IND,Bowling All-rounder,89,4095,38.27,6,27,348,25.11,49,26,175,7,42,,,,players/ravindra-jadeja.jpg
 Test,Bhuvneshwar Kumar,IND,Bowling All-rounder,21,552,22.08,0,3,63,26.09,8,5,63,6,82,,,,
 Test,Ajit Agarkar,IND,Bowling All-rounder,26,571,16.79,1,0,58,47.32,68,7,109,6,41,,,,players/ajit-agarkar.jpg
@@ -446,7 +446,7 @@ ODI,Ryan ten Doeschate,NED,Batting All-rounder,33,1541,67,5,9,55,24.12,13,3,119,
 ODI,Harbhajan Singh,IND,Bowling All-rounder,236,1237,13.6,0,0,269,33.4,70,52,49,5,28,,,,players/harbhajan-singh.jpg
 ODI,Irfan Pathan,IND,Bowling All-rounder,120,1544,23.4,0,9,173,29.7,24,25,83,5,27,,,,players/irfan-pathan.jpg
 ODI,Ajit Agarkar,IND,Bowling All-rounder,191,1269,14.6,0,3,288,27.9,50,31,95,6,42,,,,players/ajit-agarkar.jpg
-ODI,R Ashwin,IND,Bowling All-rounder,116,707,16.44,0,1,156,33.2,30,20,65,4,25,,,,
+ODI,R Ashwin,IND,Bowling All-rounder,116,707,16.44,0,1,156,33.2,30,20,65,4,25,,,,players/r-ashwin.jpg
 ODI,Ravindra Jadeja,IND,Bowling All-rounder,210,2905,32.27,0,13,232,36.54,79,54,87,5,33,,,,players/ravindra-jadeja.jpg
 ODI,Shane Watson,AUS,Bowling All-rounder,190,5757,40.5,9,33,168,31.8,70,18,185,6,33,,,,players/shane-watson.jpg
 ODI,Andy Bichel,AUS,Bowling All-rounder,67,471,20.47,0,1,78,31.57,19,5,64,7,20,,,,
@@ -683,7 +683,7 @@ T20I,Sean Williams,ZIM,Batting All-rounder,81,1691,23.48,,,48,28.62,29,7,66,3,15
 T20I,Ryan ten Doeschate,NED,Batting All-rounder,24,533,41,,,13,18.84,4,2,59,3,23,136.3,7,16.2,
 T20I,Mohammad Nabi,AFG,Batting All-rounder,125,2000,19,0,8,90,21,40,20,84,3,10,143,6.9,18.3,players/mohammad-nabi.jpg
 T20I,Ravindra Jadeja,IND,Bowling All-rounder,74,515,21.45,,,54,29.85,28,18,46,3,15,127,7.1,25.1,players/ravindra-jadeja.jpg
-T20I,R Ashwin,IND,Bowling All-rounder,65,184,26.28,,,72,23.22,11,1,31,4,8,125,6.9,20.2,
+T20I,R Ashwin,IND,Bowling All-rounder,65,184,26.28,,,72,23.22,11,1,31,4,8,125,6.9,20.2,players/r-ashwin.jpg
 T20I,Axar Patel,IND,Bowling All-rounder,91,700,18.42,,,93,21.3,31,22,65,3,9,137.1,7.3,17.5,
 T20I,Washington Sundar,IND,Bowling All-rounder,58,254,16.93,,,51,22.76,21,3,50,3,3,125,6.9,19.7,
 T20I,Krunal Pandya,IND,Bowling All-rounder,19,124,24.8,,,15,36.93,8,1,26,4,36,125,8.1,27.3,
