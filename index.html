@@ -221,7 +221,8 @@ S.rev={st,vals,w:w.length===1?w[0].id:null,n:vals.length+S.pot.length,tw:tw?1:0}
 if(S.hist){const wv=w.length===1?vals.find(x=>x.id===w[0].id):null;S.hist.push([w.length===1?w[0].id:"",S.rev.n,wv?wv.c:-1,act.map(p=>S.ps.indexOf(p)).reduce((a,i)=>a|(1<<i),0)])}
 act.forEach(p=>p.hand.shift());const tops=vals.map(x=>x.c);
 if(w.length===1){const p=S.ps.find(p=>p.id===w[0].id);p.hand.push(...shuf(tops.concat(S.pot)));S.pot=[];S.lead=S.ps.indexOf(p)}else S.pot.push(...tops);if(!R&&Math.random()<SPKEEP){const hi=S.ps.findIndex(q=>!q.bot);if(hi>=0)S.lead=hi}
-S.ph="rev";if(!R)bowledCheck();sync()}
+S.ph="rev";if(!R)bowledCheck();if(!S.over)endNow();sync()}
+function endNow(){const a=S.ps.filter(p=>p.hand.length),R_=RULES[S.mode];a.sort((x,y)=>y.hand.length-x.hand.length);if(a.length<2){S.over=a.length?a[0].name:"Nobody";S.winId=a.length?a[0].id:null;S.ph="end";return true}if(R_.cap&&S.rd>=R_.cap){if(a[0].hand.length===a[1].hand.length){S.over="Match tied";S.how="tied";S.winId=null}else{S.over=a[0].name;S.winId=a[0].id;S.how="rounds"}S.ph="end";return true}return false}
 function nxt(){if(!H||!S||S.ph!=="rev"||S.fo)return;S.rd++;const a=S.ps.filter(p=>p.hand.length),R_=RULES[S.mode];
 if(a.length<2){a.sort((x,y)=>y.hand.length-x.hand.length);S.over=a.length?a[0].name:"Nobody";S.winId=a.length?a[0].id:null;S.ph="end";return sync()}
 if(R_.cap&&S.rd>R_.cap){a.sort((x,y)=>y.hand.length-x.hand.length);if(a[0].hand.length===a[1].hand.length){S.over="Match tied";S.how="tied";S.winId=null}else{S.over=a[0].name;S.winId=a[0].id;S.how="rounds"}S.ph="end";return sync()}
