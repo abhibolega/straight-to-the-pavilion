@@ -12,6 +12,7 @@ Test,Murali Vijay,IND,Batsman,61,3982,38.29,12,15,1,198,49,1,167,1,12,,,,
 Test,Rohit Sharma,IND,Batsman,67,4301,40.57,12,18,2,112,68,10,212,1,26,,,,players/rohit-sharma.jpg
 Test,Vinod Kambli,IND,Batsman,17,1084,54.2,4,3,0,,7,2,227,,,,,,
 Test,Sanjay Manjrekar,IND,Batsman,37,2043,37.14,4,9,0,,26,6,218,,,,,,
+Test,KL Rahul,IND,Batsman,72,4511,37.91,13,22,0,,92,6,199,,,,,,players/kl-rahul.jpg
 Test,Ricky Ponting,AUS,Batsman,168,13378,51.9,41,62,0,,196,23,257,,,,,,players/ricky-ponting.jpg
 Test,Matthew Hayden,AUS,Batsman,103,8625,50.7,30,29,0,,128,14,380,,,,,,players/matthew-hayden.jpg
 Test,Steve Waugh,AUS,Batsman,168,10927,51.06,32,50,92,37.44,112,24,200,5,28,,,,
@@ -373,6 +374,7 @@ ODI,MS Dhoni,IND,Wicket-keeper,350,10773,50.6,10,73,0,,444,84,183,,,,,,players/m
 ODI,Nayan Mongia,IND,Wicket-keeper,140,1272,19.3,0,4,0,,154,25,69,,,,,,players/nayan-mongia.jpg
 ODI,Dinesh Karthik,IND,Wicket-keeper,94,1752,30.21,0,9,0,,71,6,79,,,,,,players/dinesh-karthik.jpg
 ODI,Parthiv Patel,IND,Wicket-keeper,38,736,23.74,0,4,0,,39,3,95,,,,,,
+ODI,KL Rahul,IND,Wicket-keeper,104,3570,51.73,9,20,0,,97,24,129,,,,,,players/kl-rahul.jpg
 ODI,Adam Gilchrist,AUS,Wicket-keeper,287,9619,35.9,16,55,0,,472,11,172,,,,,,players/adam-gilchrist.jpg
 ODI,Ian Healy,AUS,Wicket-keeper,168,1764,21,0,4,0,,233,9,56,,,,,,
 ODI,Brad Haddin,AUS,Wicket-keeper,126,3122,31.53,2,16,0,,181,16,110,,,,,,
@@ -402,6 +404,7 @@ ODI,Brendan Taylor,ZIM,Wicket-keeper,210,6845,35,11,39,9,45.11,165,12,145,3,54,,
 ODI,Mushfiqur Rahim,BAN,Wicket-keeper,274,7795,36.9,9,49,0,,240,35,144,,,,,,players/mushfiqur-rahim.jpg
 ODI,Khaled Mashud,BAN,Wicket-keeper,126,1818,21.9,0,7,0,,126,37,71,,,,,,
 ODI,Mohammad Shahzad,AFG,Wicket-keeper,84,2727,33.66,6,14,0,,89,3,131,,,,,,
+ODI,Niall O'Brien,IRE,Wicket-keeper,103,2581,28.05,1,18,0,,104,9,109,,,,,,players/niall-o-brien.jpg
 ODI,Yuvraj Singh,IND,Batting All-rounder,304,8701,36.6,14,52,111,38.8,90,20,150,5,31,,,,players/yuvraj-singh.jpg
 ODI,Ajay Jadeja,IND,Batting All-rounder,196,5359,37.5,6,30,20,36,54,12,119,3,31,,,,players/ajay-jadeja.jpg
 ODI,Robin Singh,IND,Batting All-rounder,136,2336,25.95,1,9,69,43.26,33,12,100,5,22,,,,
@@ -480,7 +483,7 @@ T20I,Rohit Sharma,IND,Batsman,159,4231,32.1,5,32,1,11,66,22,121,1,11,140.9,8,8.2
 T20I,Virat Kohli,IND,Batsman,125,4188,48.69,,,4,51,54,31,122,1,13,136,8.1,38,players/virat-kohli.jpg
 T20I,Gautam Gambhir,IND,Batsman,37,932,27.4,0,7,0,,13,3,75,,,119.9,,,players/gautam-gambhir.jpg
 T20I,Shikhar Dhawan,IND,Batsman,68,1759,27.92,,,0,,19,3,92,,,126.4,,,
-T20I,KL Rahul,IND,Batsman,72,2265,37.75,,,0,,24,8,110,,,138.7,,,
+T20I,KL Rahul,IND,Batsman,72,2265,37.75,,,0,,24,8,110,,,138.7,,,players/kl-rahul.jpg
 T20I,Suryakumar Yadav,IND,Batsman,113,3272,36.35,,,2,2.5,58,17,117,2,5,163.8,5,3,
 T20I,Shubman Gill,IND,Batsman,36,869,28.03,,,0,,9,5,126,,,139.4,,,
 T20I,Yashasvi Jaiswal,IND,Batsman,23,723,36.15,,,0,,15,2,100,,,162.8,,,
