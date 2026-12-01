@@ -9,7 +9,7 @@ Test,Ajinkya Rahane,IND,Batsman,85,5077,38.46,12,26,0,,102,12,188,,,,,,
 Test,Gautam Gambhir,IND,Batsman,58,4154,41.95,9,22,0,,38,3,206,,,,,,players/gautam-gambhir.jpg
 Test,Shikhar Dhawan,IND,Batsman,34,2315,40.61,7,5,0,,28,1,190,,,,,,
 Test,Murali Vijay,IND,Batsman,61,3982,38.29,12,15,1,198,49,1,167,1,12,,,,
-Test,Rohit Sharma,IND,Batsman,67,4301,40.57,12,18,2,112,68,10,212,1,26,,,,players/rohit-sharna.jpg
+Test,Rohit Sharma,IND,Batsman,67,4301,40.57,12,18,2,112,68,10,212,1,26,,,,players/rohit-sharma.jpg
 Test,Vinod Kambli,IND,Batsman,17,1084,54.2,4,3,0,,7,2,227,,,,,,
 Test,Sanjay Manjrekar,IND,Batsman,37,2043,37.14,4,9,0,,26,6,218,,,,,,
 Test,Ricky Ponting,AUS,Batsman,168,13378,51.9,41,62,0,,196,23,257,,,,,,players/ricky-ponting.jpg
@@ -240,7 +240,7 @@ ODI,Virender Sehwag,IND,Batsman,251,8273,35.1,15,38,96,41,96,10,219,4,6,,,,playe
 ODI,Sourav Ganguly,IND,Batsman,311,11363,41,22,72,100,38.5,100,23,183,5,16,,,,players/sourav-ganguly.jpg
 ODI,Rahul Dravid,IND,Batsman,344,10889,39.16,12,83,4,42.5,196,40,153,2,43,,,,players/rahul-dravid.jpg
 ODI,Virat Kohli,IND,Batsman,314,14941,58.59,55,79,5,136,169,47,183,1,13,,,,
-ODI,Rohit Sharma,IND,Batsman,291,12120,49.26,35,63,9,59.22,112,38,264,2,27,,,,players/rohit-sharna.jpg
+ODI,Rohit Sharma,IND,Batsman,291,12120,49.26,35,63,9,59.22,112,38,264,2,27,,,,players/rohit-sharma.jpg
 ODI,Shikhar Dhawan,IND,Batsman,167,6793,44.11,17,39,0,,83,10,143,,,,,,
 ODI,Suresh Raina,IND,Batsman,226,5615,35.31,5,36,36,50.3,102,35,116,3,34,,,,players/suresh-raina.jpg
 ODI,Gautam Gambhir,IND,Batsman,147,5238,39.68,11,34,0,,36,12,150,,,,,,players/gautam-gambhir.jpg
@@ -475,7 +475,7 @@ ODI,Chris Woakes,ENG,Bowling All-rounder,122,1524,23.81,0,6,173,30.01,50,23,95,6
 ODI,Craig White,ENG,Bowling All-rounder,51,568,15.77,0,1,65,26.55,12,7,57,5,21,,,,
 ODI,Mohammad Nabi,AFG,Bowling All-rounder,170,3500,27,1,18,170,32,50,22,116,4,18,,,,players/mohammad-nabi.jpg
 ODI,Mohammad Rafique,BAN,Bowling All-rounder,125,1191,13.38,0,2,125,37.91,28,31,77,5,47,,,,
-T20I,Rohit Sharma,IND,Batsman,159,4231,32.1,5,32,1,11,66,22,121,1,11,140.9,8,8.2,players/rohit-sharna.jpg
+T20I,Rohit Sharma,IND,Batsman,159,4231,32.1,5,32,1,11,66,22,121,1,11,140.9,8,8.2,players/rohit-sharma.jpg
 T20I,Virat Kohli,IND,Batsman,125,4188,48.69,,,4,51,54,31,122,1,13,136,8.1,38,
 T20I,Gautam Gambhir,IND,Batsman,37,932,27.4,0,7,0,,13,3,75,,,119.9,,,players/gautam-gambhir.jpg
 T20I,Shikhar Dhawan,IND,Batsman,68,1759,27.92,,,0,,19,3,92,,,126.4,,,
