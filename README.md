@@ -37,7 +37,7 @@ players/                player photos, one file per player (e.g. rahul-dravid.jp
 flags/                  country flags (round, shiny style)
 stadiums/               stadium backgrounds, 800 x 1067 px
 audio/                  crowd-sfx.mp3
-database/               supabase-setup.sql (online accounts, run once in Supabase)
+database/               supabase-setup.sql (online accounts) and paused-tests.sql (paused Test matches), each run once in Supabase
 .github/workflows/      keep-alive.yml (stops the free Supabase project from pausing)
 ```
 
@@ -82,7 +82,7 @@ The name banner sits below the photo and the flag covers the top-right corner, s
 
 ## Online accounts and multiplayer
 
-Multiplayer tables use Supabase Realtime. Accounts use a Supabase database table: run `database/supabase-setup.sql` once, then put the project URL and public key in `const DBCFG={url:"",key:""};` near the top of the script in `index.html`. Without that setup, accounts are saved on each device only.
+Multiplayer tables use Supabase Realtime. Accounts use a Supabase database table: run `database/supabase-setup.sql` once, then put the project URL and public key in `const DBCFG={url:"",key:""};` near the top of the script in `index.html`. Without that setup, accounts are saved on each device only. Then run `database/paused-tests.sql` once to let logged-in friends pause a Test at stumps (by majority vote) and resume it from the menu within 7 days.
 
 Free Supabase projects pause after a week with little database activity. The `keep-alive.yml` GitHub Action pings the database regularly to keep it awake.
 
