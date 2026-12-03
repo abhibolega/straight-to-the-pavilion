@@ -221,7 +221,7 @@ const GCM={T:"test",O:"odi",W:"t20i",X:"t10"};
 function gcEv(path,title){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path,title:title||path,event:true})}catch(e){}}
 function gcTrack(){try{if(!H||!S||!S.gid)return;const k=S.ph==="deal"?"s":S.ph==="end"?"e":"";if(!k)return;const key="sp-gc-"+k;if(localStorage.getItem(key)===S.gid)return;localStorage.setItem(key,S.gid);
 const md=(GCM[S.mode]||S.mode)+(S.tm?"-timer":"")+(S.rx?"-remix":""),ty=R?"friends":"bots";if(k==="s")gcEv(`game-start/${md}/${ty}`,`Game started: ${md} vs ${ty}`);else gcEv(`game-end/${md}/${ty}/${S.how||"cards"}`,`Game finished: ${md} vs ${ty}`)}catch(e){}}
-function sync(){if(R&&H)R.emit("st",S).catch(()=>{});recCheck();saveG();gcTrack();render();botMove();}
+let HV=0;function sync(){if(R&&H&&S){S.hid=me.id;if((S.hv||0)<HV)S.hv=HV;HV=S.hv||0}if(R&&H)R.emit("st",S).catch(()=>{});recCheck();saveG();gcTrack();render();botMove();}
 function pick(st){if(S.ph!=="pick"||S.dr)return;hfm=false;const act=S.ps.filter(p=>p.hand.length);
 const tw=st===S.tw,vals=act.map(p=>{let v=sv(CC(p.hand[0]),st);if(tw&&v>-1e9)v=-v;return{id:p.id,c:p.hand[0],v}}),mx=Math.max(...vals.map(x=>x.v)),w=vals.filter(x=>x.v===mx);
 S.rev={st,vals,w:w.length===1?w[0].id:null,n:vals.length+S.pot.length,tw:tw?1:0};
@@ -236,17 +236,28 @@ function newDay(){if(!S||S.ph!=="stumps")return;const cnt=S.ps.map(p=>p.hand.len
 const PVS=30;
 const pzAct=()=>S&&S.ps?S.ps.filter(p=>p.hand&&p.hand.length&&!p.bot&&!p.left):[];
 function pzAllIn(){const a=pzAct();return a.length>0&&a.every(p=>p.u)}
-function canPause(){return !!(H&&R&&cloud()&&cur&&LS.g("sp-ch")&&S&&S.mode==="T"&&!S.over&&pzAllIn())}
-function pvBtn(a){if(!S||S.ph!=="pv")return;if(R&&!H){R.emit("pvv",{id:me.id,a}).catch(()=>{});S.pv.v[me.id]=a;render();return}pvVote(me.id,a)}
-function pvVote(id,a){if(!H||!S||S.ph!=="pv"||!pzAct().some(p=>p.id===id))return;S.pv.v[id]=!!a;if(pzAct().every(p=>p.id in S.pv.v))return pvEnd();sync()}
+function canPause(){return !!(H&&R&&cloud()&&S&&S.mode==="T"&&!S.over&&pzAllIn())}
+let myPv=null,myDr=null,pzT=null,pzBusy=null;
+function pvBtn(a){if(!S||S.ph!=="pv")return;if(R&&!H){myPv={k:S.gid+":"+S.day,a:!!a};R.emit("pvv",{id:me.id,a:!!a}).catch(()=>{});S.pv.v[me.id]=!!a;render();return}pvVote(me.id,a)}
+function pvVote(id,a){if(!H||!S||S.ph!=="pv"||!pzAct().some(p=>p.id===id))return;S.pv.v[id]=!!a;
+ const vs=pzAct(),n=vs.length,y=vs.filter(p=>S.pv.v[p.id]===true).length,no=vs.filter(p=>S.pv.v[p.id]===false).length;
+ if(y*2>n||no*2>=n||vs.every(p=>p.id in S.pv.v))return pvEnd();sync()}
 function pvEnd(){if(!H||!S||S.ph!=="pv")return;const a=pzAct(),n=a.filter(p=>S.pv.v[p.id]===true).length;
- if(n*2>a.length)return pauseSave();refPost(`The vote is in: play on! Day ${(S.day||1)+1} starts now.`);S.ph="stumps";delete S.pv;newDay();sync()}
-async function pauseSave(){const st=JSON.parse(JSON.stringify(S));st.ph="stumps";delete st.pv;st.rev=null;
- const a=pzAct(),meta={day:S.day||1,names:a.map(p=>p.name),host:myName()};
- S.ph="pz";delete S.pv;sync();
- try{const ok=await rpc("sp_pause_save",{p_username:cur,p_hash:LS.g("sp-ch"),p_gid:S.gid,p_players:a.map(p=>p.u),p_meta:meta,p_state:{S:st,chat:chatMsgs.slice(-80)}});if(!ok)throw new Error("not saved");
-  S.ph="paused";lastClear();refPost(`Match paused after day ${S.day||1}. Resume it from the menu within 7 days.`);sync()}
- catch(e){refPost("Couldn’t save the match, so we’ll play on.");S.ph="stumps";newDay();sync()}}
+ if(n*2>a.length)return pauseStart();refPost(`The vote is in: play on! Day ${(S.day||1)+1} starts now.`);S.ph="stumps";delete S.pv;newDay();sync()}
+// The save is made by a logged-in player: the host if logged in, otherwise the first player still in the match.
+function pauseStart(){if(!H||!S)return;const a=pzAct(),by=cur&&LS.g("sp-ch")?me.id:(a.find(p=>p.u&&p.id!==me.id)||{}).id;
+ if(!by)return pauseFail("nobody logged in to save it");
+ S.ph="pz";S.pz={by,t:Date.now()};delete S.pv;sync();
+ clearTimeout(pzT);pzT=setTimeout(()=>{if(H&&S&&S.ph==="pz")pauseFail("no reply from the player saving it")},25000);
+ if(by===me.id)pauseDo()}
+async function pauseDo(){if(!S||S.ph!=="pz"||!S.pz||S.pz.by!==me.id||pzBusy===S.gid+S.day)return;pzBusy=S.gid+S.day;
+ const st=JSON.parse(JSON.stringify(S));st.ph="stumps";delete st.pz;delete st.pv;delete st.dr;st.rev=null;
+ const a=pzAct(),us=[...new Set(a.map(p=>p.u).concat(cur?[cur]:[]).filter(Boolean))],meta={day:S.day||1,names:a.map(p=>p.name),host:myName()};let err="";
+ for(let k=0;k<3;k++){try{const ok=await rpc("sp_pause_save",{p_username:cur,p_hash:LS.g("sp-ch"),p_gid:S.gid,p_players:us,p_meta:meta,p_state:{S:st,chat:chatMsgs.slice(-80)}});if(ok){err="";break}err="the account check failed"}catch(e){err=(e&&e.message)||"network error"}await new Promise(r=>setTimeout(r,1500))}
+ pzBusy=null;if(H)pauseRes(!err,err);else if(R)R.emit("pzr",{id:me.id,ok:!err,err:String(err).slice(0,80)}).catch(()=>{})}
+function pauseRes(ok,err){if(!H||!S||S.ph!=="pz")return;clearTimeout(pzT);delete S.pz;
+ if(ok){S.ph="paused";lastClear();refPost(`Match paused after day ${S.day||1}. Resume it from the menu within 7 days.`);sync()}else pauseFail(err)}
+function pauseFail(err){if(!S)return;delete S.pz;refPost(`Couldn’t save the match (${err||"error"}), so we’ll play on.`);S.ph="stumps";newDay();sync()}
 function pzView(){const a=pzAct(),vo=S.pv?S.pv.v:{},inA=a.some(p=>p.id===me.id);
  if(S.ph==="pv"){const left=Math.max(0,Math.ceil((S.pv.dl-Date.now())/1000)),mv=vo[me.id];
   return `<div class="box pzb"><h3>STUMPS! END OF DAY ${S.day||1}</h3><p class="mu">Play on to day ${(S.day||1)+1} now, or pause and finish later? The majority decides. A tie, or no vote, means play on.</p>${inA?`<div class="row" style="justify-content:center"><button class="${mv===false?"go":""}" onclick="pvBtn(false)">PLAY ON</button><button class="${mv===true?"go":""}" onclick="pvBtn(true)">PAUSE TILL LATER</button></div>`:""}<div class="pzl">${a.map(p=>`<div><span>${esc(p.name)}</span><b>${p.id in vo?(vo[p.id]?"Pause":"Play on"):"…"}</b></div>`).join("")}</div><p class="mu" style="text-align:center">Vote closes in <b id="pvt">${left}</b>s. Paused matches are kept for 7 days.</p></div>`}
@@ -327,7 +338,7 @@ function drAsk(){if(!canDraw(me.id))return;drm=true;render()}
 function drNo(){drm=false;render()}
 function drYes(){drm=false;if(!canDraw(me.id))return render();if(R&&!H){R.emit("dr",{id:me.id}).catch(()=>{});render();return}doDr(me.id)}
 function doDr(id){if(!H||!canDraw(id))return;const p=S.ps.find(q=>q.id===id);S.dr={id,name:p.name,v:{[id]:true},dl:Date.now()+DRS*1000};refPost(p.name+" has called for a draw. Vote now!");drCheck()}
-function drBtn(a){if(!S||!S.dr)return;if(R&&!H){R.emit("drv",{id:me.id,a}).catch(()=>{});S.dr.v[me.id]=!!a;render();return}drVote(me.id,a)}
+function drBtn(a){if(!S||!S.dr)return;if(R&&!H){myDr={k:S.dr.dl,a:!!a};R.emit("drv",{id:me.id,a}).catch(()=>{});S.dr.v[me.id]=!!a;render();return}drVote(me.id,a)}
 function drVote(id,a){if(!H||!S||!S.dr||!drVoters().some(p=>p.id===id))return;S.dr.v[id]=!!a;drCheck()}
 function drCheck(timeUp){if(!H||!S||!S.dr)return;const vs=drVoters(),n=vs.length,y=vs.filter(p=>S.dr.v[p.id]===true).length,no=vs.filter(p=>S.dr.v[p.id]===false).length;
  if(y*2>n)return endByDraw();
@@ -424,6 +435,7 @@ function refPost(t){if(!R||!H)return;const x={i:"ref",n:"Referee",t,k:rk(),r:1,t
 function chatNorm(m,fh){if(!m||typeof m.t!=="string"||!m.t.trim())return null;const ref=!!(m.r&&fh),x={i:ref?"ref":String(m.i||"").slice(0,12),n:ref?"Referee":String(m.n||"Player").slice(0,14),t:m.t.slice(0,200),k:String(m.k||"").slice(0,12)||rk(),ts:+m.ts||Date.now()};if(ref)x.r=1;return x}
 function chatMerge(log,fh){if(!Array.isArray(log))return;const have=new Set(chatMsgs.map(y=>y.k));let n=0;for(const m of log.slice(-100)){const x=chatNorm(m,fh);if(!x||!m.k||have.has(x.k))continue;chatMsgs.push(x);have.add(x.k);n++}if(!n)return;chatMsgs.sort((a,b)=>(a.ts||0)-(b.ts||0));while(chatMsgs.length>100)chatMsgs.shift();if(chatBuilt){const l=$("chlist");while(l.firstChild)l.removeChild(l.firstChild);chatMsgs.forEach(chatAdd)}if(chatOpen!==true)chatUnread+=n;chatUpdate()}
 function hostHandlers(){
+R.on("st",m=>{const d=m.data;if(!d||!S||!Array.isArray(d.ps)||d.hid===me.id)return;if((d.hv||0)>(S.hv||0))stepDown()});
 R.on("jn",m=>{const d=m.data;if(!d||!d.id||!S)return;const id=String(d.id).slice(0,12),nm=String(d.name||"Guest").slice(0,14),du=String(d.u||"").toLowerCase().slice(0,16),known=S.ps.some(p=>p.id===id);if(S.lobby&&!known&&S.ps.length<6){S.ps.push({id,name:nm,u:du});refPost(refJoin(nm,S.code))}else if(S.lobby&&known){const q=S.ps.find(p=>p.id===id);if(q)q.u=du}if(S.ph==="rw"&&du)rzBack(id,nm,du);R.emit("cl",{to:id,log:chatMsgs.slice(-80)}).catch(()=>{});sync()});
 R.on("pk",m=>{const d=m.data;if(!d||!S||S.lobby||S.ph!=="pick"||S.ps[S.lead].id!==d.id||!(d.s>=0&&d.s<11))return;pick(d.s|0)});
 R.on("ch",m=>chatGot(m.data,false));R.on("rx",m=>rxGot(m.data));
@@ -431,7 +443,7 @@ R.on("lv",m=>{const d=m.data;if(!S||!d||!d.id)return;const id=String(d.id),p=S.p
  if(S.lobby){S.ps=S.ps.filter(q=>q.id!==id);refPost(nm+" has left the table.");sync();return}
  if(S.pre||S.ph==="deal"){clearTimeout(dt);S={lobby:1,mode:S.mode,code:S.code,ps:S.ps.filter(q=>q.id!==id).map(q=>({id:q.id,name:q.name,u:q.u||""}))};mode=S.mode;refPost(nm+" has left. Back to the lobby, everyone.");sync();return}
  p.left=1;if(!S.over&&p.hand.length){refPost(nm+" has left the table. Their cards are shared out.");shareOut(id)}else if(!S.over)refPost(nm+" has left the table.");else sync()});
-R.on("pvv",m=>{const d=m.data;if(d&&d.id)pvVote(String(d.id),!!d.a)});
+R.on("pvv",m=>{const d=m.data;if(d&&d.id)pvVote(String(d.id),!!d.a)});R.on("pzr",m=>{const d=m.data;if(d&&S&&S.pz&&String(d.id)===S.pz.by)pauseRes(!!d.ok,String(d.err||"error").slice(0,80))});
 R.on("dc",m=>{const d=m.data;if(S&&S.pre==="toss"&&d&&d.id===S.order[0])drawCards()});
 R.on("nx",m=>{const d=m.data;if(S&&S.ph==="rev"&&!S.fo&&d&&S.ps[S.lead].id===d.id)nxt()});
 R.on("dr",m=>{const d=m.data;if(d&&d.id)doDr(String(d.id))});R.on("drv",m=>{const d=m.data;if(d&&d.id)drVote(String(d.id),!!d.a)});
@@ -441,8 +453,8 @@ async function host(rs){nameIn();say(rs?"Reconnecting to your table…":"Creatin
 try{if(!cloud())return say("Online tables need the Supabase setup first.");me.id=mid();
 let code=rs?rs.code:"";if(!code){const al="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";for(let i=0;i<4;i++)code+=al[Math.random()*al.length|0]}
 R=await joinRoom(code);H=true;tcode=code;if(!rs)gcEv("table-created","Friends table created");
-if(rs&&rs.S){S=rs.S;if(rs.chat)chatMsgs=rs.chat.slice(-100);if(S.ph==="deal")S.ph="pick";if(S.ph==="stumps")newDay();if(S.ph==="pz"){S.ph="stumps";newDay()}if(S.ph==="pick"&&!S.lobby&&!S.pre&&tlOf())S.dl=Date.now()+tlOf()*1000;if(S.mode)mode=S.mode}
-else{S={lobby:1,mode,rx:rx?1:0,tm:tmr?1:0,code,ps:[{id:me.id,name:myName(),u:cur||""}]};chatMsgs=[]}
+if(rs&&rs.S){S=rs.S;S.hid=me.id;if(rs.chat)chatMsgs=rs.chat.slice(-100);if(S.ph==="deal")S.ph="pick";if(S.ph==="stumps")newDay();if(S.ph==="pz"){delete S.pz;S.ph="stumps";newDay()}if(S.ph==="pick"&&!S.lobby&&!S.pre&&tlOf())S.dl=Date.now()+tlOf()*1000;if(S.mode)mode=S.mode}
+else{S={lobby:1,mode,rx:rx?1:0,tm:tmr?1:0,code,ps:[{id:me.id,name:myName(),u:cur||""}]};chatMsgs=[]}S.hid=me.id;S.hv=S.hv||0;
 hostHandlers();if(!rs)refPost(refOpen(code));sync()}catch(e){H=false;S=null;R=null;mpClear();noteMsg=(rs?"Couldn’t reconnect to your table (":"Couldn’t open a table (")+((e&&e.code)||e&&e.message||"error")+"). Try again.";rs?render():say(noteMsg)}}
 async function joinT(rs){nameIn();const code=rs?rs.code:($("tc").value||"").trim().toUpperCase();if(!code)return say("Enter the table code.");
 try{if(!cloud())return say("Online tables need the Supabase setup first.");me.id=mid();hp=null;
@@ -450,14 +462,31 @@ R=await joinRoom(code);H=false;lastSt="";tcode=code;if(!rs)gcEv("table-joined","
 R.on("ch",m=>chatGot(m.data,!hp||m.peer===hp));R.on("rx",m=>rxGot(m.data));
 R.on("cl",m=>{const d=m.data;if(!d||d.to!==me.id||(hp&&m.peer!==hp))return;chatMerge(d.log,true)});
 R.on("hb",m=>{if(hp&&m.peer!==hp)return;lastClear();LS.s("sp-note","The host closed the table.");toMenu()});
-R.on("st",m=>{if(m.isMe)return;if(!hp)hp=m.peer;if(m.peer!==hp)return;lastHear=Date.now();const d=m.data;if(!d||!Array.isArray(d.ps))return;
+R.on("st",m=>{if(m.isMe)return;const d=m.data;if(!d||!Array.isArray(d.ps))return;if(!hp)hp=m.peer;if(m.peer!==hp){const hv=S?S.hv||0:0;if(!((d.hv||0)>hv))return;hp=m.peer}lastHear=Date.now();HV=Math.max(HV,d.hv||0);
+ if(d.ph==="pv"&&d.pv&&myPv&&myPv.k===d.gid+":"+d.day&&!(me.id in d.pv.v))R.emit("pvv",{id:me.id,a:myPv.a}).catch(()=>{});
+ if(d.dr&&myDr&&myDr.k===d.dr.dl&&!(me.id in d.dr.v))R.emit("drv",{id:me.id,a:myDr.a}).catch(()=>{});
  if(d.dv&&d.dv!==DV&&!d.cards){LS.s("sp-note","The card deck has been updated. Refresh the page and rejoin.");try{R.leave()}catch(e){}toMenu();return}
  if(!d.ps.some(p=>p.id===me.id)){if(d.lobby&&d.ps.length<6)return;if(d.ph==="rw"&&cur&&d.ps.some(p=>p.u===cur))return;lastClear();LS.s("sp-note",d.lobby?"That table is full (6 players).":"That table’s game has already started.");try{R.leave()}catch(e){}toMenu();return}
- const j=JSON.stringify(d);if(j===lastSt)return;lastSt=j;S=d;if(d.ph==="paused")lastClear();recCheck();render()});
+ const j=JSON.stringify(d);if(j===lastSt)return;lastSt=j;S=d;if(d.ph==="paused")lastClear();if(d.ph==="pz"&&d.pz&&d.pz.by===me.id)pauseDo();recCheck();render()});
 const hi=()=>R.emit("jn",{id:me.id,name:myName(),u:cur||""}).catch(()=>{});hi();say((rs?"Reconnecting to table ":"Joining table ")+code+"…");
 let tries=0;const t=setInterval(()=>{if(S){clearInterval(t);return}if(++tries>=(rs?15:6)){clearInterval(t);try{R.leave()}catch(e){}R=null;mpClear();lastClear();noteMsg="No table found with code "+code+". It may have ended. Check the code, or ask the host for a new one.";render()}else hi()},1500);
 setInterval(()=>{if(R&&!H&&S&&Date.now()-lastHear>45000){LS.s("sp-note","Lost contact with the table. Check your connection, then tap REJOIN TABLE.");toMenu()}},5000)
 }catch(e){R=null;mpClear();lastClear();noteMsg="Couldn’t join that table ("+((e&&e.code)||e&&e.message||"error")+").";rs?render():say(noteMsg)}}
+// ---- host failover: if the host's phone sleeps (app in background), another player takes over ----
+const TKO=9000,TKSTEP=6000;let stepping=false;
+function takeOver(){if(!R||H||!S||S.over)return;const old=S.hid||hp,op=S.ps.find(p=>p.id===old);
+ HV=Math.max(HV,S.hv||0)+1;H=true;S.hv=HV;S.hid=me.id;hp=me.id;
+ if(S.ph==="deal")S.ph="pick";if(S.ph==="pick"&&tlOf())S.dl=Date.now()+tlOf()*1000;
+ hostHandlers();refPost(`${myName()} is now running the table${op?" while "+op.name+" is away":""}.`);
+ if(S.ph==="stumps")newDay();if(S.ph==="pz"){delete S.pz;pauseStart();return}
+ mpSave();sync()}
+function stepDown(){if(stepping)return;stepping=true;H=false;
+ try{sessionStorage.setItem(MPK,JSON.stringify({code:tcode,host:false,S:null,chat:chatMsgs.slice(-80)}))}catch(e){}
+ try{LS.s("sp-last",JSON.stringify({code:tcode,host:false,id:me.id,S:null,t:Date.now()}))}catch(e){}
+ try{R.leave()}catch(e){}location.reload()}
+setInterval(()=>{if(!R||H||!S||S.lobby||S.over||S.pre||S.ph==="paused"||S.ph==="rw")return;
+ const old=S.hid||hp,c=S.ps.filter(p=>!p.bot&&!p.left&&p.id!==old),k=c.findIndex(p=>p.id===me.id);
+ if(k<0)return;if(Date.now()-lastHear>TKO+k*TKSTEP)takeOver()},1000);
 function rejoinView(){return `<div class="box" style="text-align:center"><h3>${joinWord} TABLE ${esc(tcode)}</h3><p class="mu" id="sm">Walking out to the middle…</p><div class="row" style="justify-content:center"><button onclick="rejoinCancel()">LEAVE TABLE</button></div></div>`}
 function rejoinCancel(){joinWord="REJOINING";lastClear();try{if(R)R.leave()}catch(e){}R=null;mpClear();toMenu()}
 function say(t){const e=$("sm");if(e)e.textContent=t}
@@ -599,7 +628,7 @@ async function updCheck(){if(updOn||!navigator.onLine)return;const v=await verSi
 function updModal(){if(!updOn||Date.now()<updLater||(S&&!S.over&&!S.lobby))return"";return `<div class="mdl"><div class="box" style="text-align:center"><h3>NEW VERSION READY!</h3><p class="mu">The game has been updated with new players and fixes. Update now to get the latest version.</p><button class="go" onclick="updGo()">UPDATE NOW</button><button onclick="updNo()">LATER</button></div></div>`}
 function updNo(){updLater=Date.now()+10*60e3;render()}
 async function updGo(){const b=document.querySelector(".mdl .go");if(b){b.disabled=true;b.textContent="UPDATING…"}try{if(window.caches){const k=await caches.keys();await Promise.all(k.map(x=>caches.delete(x)))}}catch(e){}try{const r=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(r)await r.update()}catch(e){}if(R&&S&&S.lobby)mpSave();location.reload()}
-try{setInterval(updCheck,180000);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")updCheck()});window.addEventListener("online",updCheck)}catch(e){}
+try{setInterval(updCheck,180000);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){updCheck();if(R&&H&&S)R.emit("st",S).catch(()=>{})}});window.addEventListener("online",updCheck)}catch(e){}
 try{const edit=e=>{const t=e.target;return!!(t&&t.closest&&t.closest("input,textarea,[contenteditable]"))};
 document.addEventListener("contextmenu",e=>{if(!edit(e))e.preventDefault()});
 document.addEventListener("selectstart",e=>{if(!edit(e))e.preventDefault()});
