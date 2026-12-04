@@ -74,7 +74,7 @@ Test,Alistair Campbell,ZIM,Batsman,60,2858,27.21,2,18,0,,60,12,103,,,,,,
 Test,Brendan Taylor,ZIM,Batsman,37,2420,35.58,7,12,0,,30,5,171,,,,,,players/brendan-taylor.jpg
 Test,Mohammad Ashraful,BAN,Batsman,61,2737,24,6,8,21,60.52,25,5,190,2,42,,,,players/mohammad-ashraful.jpg
 Test,Habibul Bashar,BAN,Batsman,50,3026,30.87,3,24,0,,22,0,113,,,,,,
-Test,Tamim Iqbal,BAN,Batsman,70,5134,38.89,10,31,0,,20,2,206,,,,,,
+Test,Tamim Iqbal,BAN,Batsman,70,5134,38.89,10,31,0,,20,2,206,,,,,,players/tamim-iqbal.jpg
 Test,Anil Kumble,IND,Bowler,132,2506,17.1,1,5,619,29.7,60,32,110,10,74,,,,players/anil-kumble.jpg
 Test,Zaheer Khan,IND,Bowler,92,1231,11.4,0,4,311,32.9,24,20,75,7,87,,,,players/zaheer-khan.jpg
 Test,Javagal Srinath,IND,Bowler,67,889,11.4,0,1,236,30.5,22,20,76,8,86,,,,players/javagal-srinath.jpg
@@ -99,7 +99,7 @@ Test,Stuart Clark,AUS,Bowler,24,248,13.05,0,0,94,23.86,4,6,39,5,32,,,,
 Test,Mitchell Starc,AUS,Bowler,105,2478,20.47,0,13,433,26.51,46,33,99,7,58,,,,players/mitchell-starc.jpg
 Test,Pat Cummins,AUS,Bowler,77,1681,16.48,0,3,328,22.51,37,14,64,6,23,,,,players/pat-cummins.jpg
 Test,Nathan Lyon,AUS,Bowler,141,1651,12.6,0,0,567,30.15,64,50,47,8,50,,,,
-Test,Josh Hazlewood,AUS,Bowler,78,575,11.5,0,0,303,24,30,48,39,6,67,,,,
+Test,Josh Hazlewood,AUS,Bowler,78,575,11.5,0,0,303,24,30,48,39,6,67,,,,players/josh-hazlewood.jpg
 Test,Shoaib Akhtar,PAK,Bowler,46,544,9.9,0,0,178,25.7,14,5,39,6,11,,,,players/shoaib-akhtar.jpg
 Test,Wasim Akram,PAK,Bowler,104,2898,22.64,3,7,414,23.62,44,43,257,7,119,,,,
 Test,Waqar Younis,PAK,Bowler,87,1010,10.2,0,0,373,23.56,18,33,45,7,76,,,,
@@ -131,7 +131,7 @@ Test,Darren Gough,ENG,Bowler,58,855,14.2,0,1,229,28.4,14,7,65,6,42,,,,players/da
 Test,Angus Fraser,ENG,Bowler,46,388,7.46,0,0,177,27.32,9,17,32,8,53,,,,
 Test,Devon Malcolm,ENG,Bowler,40,236,6.05,0,0,128,37.09,7,13,29,9,57,,,,
 Test,Stuart Broad,ENG,Bowler,167,3662,18.03,1,13,604,27.68,55,40,169,8,15,,,,players/stuart-broad.jpg
-Test,Graeme Swann,ENG,Bowler,60,1370,22.09,0,5,255,29.96,54,14,85,6,65,,,,
+Test,Graeme Swann,ENG,Bowler,60,1370,22.09,0,5,255,29.96,54,14,85,6,65,,,,players/graeme-swann.jpg
 Test,Monty Panesar,ENG,Bowler,50,220,4.88,0,0,167,34.71,10,21,26,6,37,,,,
 Test,Matthew Hoggard,ENG,Bowler,67,473,7.27,0,0,248,30.5,24,16,38,7,61,,,,
 Test,Steve Harmison,ENG,Bowler,63,743,11.79,0,0,226,31.82,7,22,49,7,12,,,,
@@ -155,7 +155,7 @@ Test,Adam Gilchrist,AUS,Wicket-keeper,96,5570,47.6,17,26,0,,416,20,204,,,,,,play
 Test,Ian Healy,AUS,Wicket-keeper,119,4356,27.39,4,22,0,,395,18,161,,,,,,
 Test,Brad Haddin,AUS,Wicket-keeper,66,3266,32.99,4,18,0,,270,13,169,,,,,,
 Test,Tim Paine,AUS,Wicket-keeper,35,1534,32.63,0,9,0,,157,10,92,,,,,,
-Test,Matthew Wade,AUS,Wicket-keeper,36,1613,29.87,4,5,0,,85,9,117,,,,,,
+Test,Matthew Wade,AUS,Wicket-keeper,36,1613,29.87,4,5,0,,85,9,117,,,,,,players/matthew-wade.jpg
 Test,Kamran Akmal,PAK,Wicket-keeper,53,2648,30.9,4,12,0,,191,3,158,,,,,,players/kamran-akmal.jpg
 Test,Moin Khan,PAK,Wicket-keeper,69,2741,28.8,4,15,0,,147,6,137,,,,,,players/moin-khan.jpg
 Test,Rashid Latif,PAK,Wicket-keeper,37,1381,28.77,1,7,0,,130,5,150,,,,,,
@@ -170,8 +170,8 @@ Test,Dave Richardson,SA,Wicket-keeper,42,1359,24.26,1,8,0,,152,8,109,,,,,,
 Test,Alec Stewart,ENG,Wicket-keeper,133,8463,39.5,15,45,0,,277,21,190,,,,,,players/alec-stewart.jpg
 Test,Matt Prior,ENG,Wicket-keeper,79,4099,40.2,7,28,0,,256,16,131,,,,,,players/matt-prior.jpg
 Test,Jack Russell,ENG,Wicket-keeper,54,1897,27.1,2,6,0,,165,8,128,,,,,,
-Test,Jos Buttler,ENG,Wicket-keeper,57,2907,31.94,2,18,0,,154,9,152,,,,,,
-Test,Jonny Bairstow,ENG,Wicket-keeper,100,6042,36.39,12,26,0,,256,12,167,,,,,,
+Test,Jos Buttler,ENG,Wicket-keeper,57,2907,31.94,2,18,0,,154,9,152,,,,,,players/jos-buttler.jpg
+Test,Jonny Bairstow,ENG,Wicket-keeper,100,6042,36.39,12,26,0,,256,12,167,,,,,,players/jonny-bairstow.jpg
 Test,Chris Read,ENG,Wicket-keeper,15,360,18.94,0,1,0,,54,2,55,,,,,,
 Test,Brendon McCullum,NZ,Wicket-keeper,101,6453,38.6,12,31,0,,198,7,302,,,,,,players/brendon-mccullum.jpg
 Test,Adam Parore,NZ,Wicket-keeper,78,2865,26.28,2,14,0,,204,12,110,,,,,,
@@ -189,12 +189,12 @@ Test,Mark Waugh,AUS,Batting All-rounder,128,8029,41.8,20,47,59,41.2,181,17,153,5
 Test,Andrew Symonds,AUS,Batting All-rounder,26,1462,40.6,2,10,24,38.1,22,3,162,3,50,,,,players/andrew-symonds.jpg
 Test,Michael Clarke,AUS,Batting All-rounder,115,8643,49.1,28,27,31,37.9,134,14,329,6,9,,,,players/michael-clarke.jpg
 Test,Marcus North,AUS,Batting All-rounder,21,1171,35.48,5,4,14,42.21,17,2,128,6,55,,,,
-Test,Mitchell Marsh,AUS,Batting All-rounder,46,2083,28.53,3,9,51,40.41,27,7,181,5,46,,,,
+Test,Mitchell Marsh,AUS,Batting All-rounder,46,2083,28.53,3,9,51,40.41,27,7,181,5,46,,,,players/mitchell-marsh.jpg
 Test,Andrew Flintoff,ENG,Batting All-rounder,79,3845,31.8,5,26,226,32.8,52,9,167,5,58,,,,players/andrew-flintoff.jpg
 Test,Paul Collingwood,ENG,Batting All-rounder,68,4259,40.4,10,20,17,51.6,96,10,206,3,47,,,,players/paul-collingwood.jpg
 Test,Graeme Hick,ENG,Batting All-rounder,65,3383,31.32,6,18,23,56.78,90,15,178,4,126,,,,
-Test,Ben Stokes,ENG,Batting All-rounder,122,7273,34.46,14,37,252,30.98,115,10,258,6,22,,,,
-Test,Moeen Ali,ENG,Batting All-rounder,68,3094,28.12,5,15,204,37.31,40,8,155,6,53,,,,
+Test,Ben Stokes,ENG,Batting All-rounder,122,7273,34.46,14,37,252,30.98,115,10,258,6,22,,,,players/ben-stokes.jpg
+Test,Moeen Ali,ENG,Batting All-rounder,68,3094,28.12,5,15,204,37.31,40,8,155,6,53,,,,players/moeen-ali.jpg
 Test,Ravi Bopara,ENG,Batting All-rounder,13,575,31.94,3,0,1,290,6,2,143,1,39,,,,
 Test,Jacques Kallis,SA,Batting All-rounder,166,13289,55.4,45,58,292,32.6,200,40,224,6,54,,,,players/jacques-kallis.jpg
 Test,JP Duminy,SA,Batting All-rounder,46,2103,32.85,6,8,42,38.11,38,10,166,4,47,,,,
@@ -234,7 +234,7 @@ Test,Dwayne Bravo,WI,Bowling All-rounder,40,2200,31.4,3,13,86,39.1,20,4,113,5,53
 Test,Jason Holder,WI,Bowling All-rounder,69,3073,29.83,3,14,162,30.39,71,20,202,6,42,,,,
 Test,Dominic Cork,ENG,Bowling All-rounder,37,864,18,0,3,131,29.81,18,10,59,7,43,,,,
 Test,Craig White,ENG,Bowling All-rounder,30,1052,24.46,1,5,59,37.62,14,9,121,5,32,,,,
-Test,Chris Woakes,ENG,Bowling All-rounder,62,2034,25.11,1,7,192,29.61,31,18,137,6,17,,,,
+Test,Chris Woakes,ENG,Bowling All-rounder,62,2034,25.11,1,7,192,29.61,31,18,137,6,17,,,,players/chris-woakes.jpg
 Test,Tim Bresnan,ENG,Bowling All-rounder,23,575,26.13,0,3,72,32.73,8,5,91,5,48,,,,
 Test,Shakib Al Hasan,BAN,Bowling All-rounder,71,4609,37.77,5,31,246,31.72,29,8,217,7,36,,,,players/shakib-al-hasan.jpg
 Test,Mohammad Rafique,BAN,Bowling All-rounder,33,1059,18.57,1,4,100,40.76,7,3,111,6,77,,,,
@@ -308,7 +308,7 @@ ODI,Darren Bravo,WI,Batsman,122,3109,30.18,4,18,0,,35,18,124,,,,,,
 ODI,Lendl Simmons,WI,Batsman,68,1958,31.58,2,16,1,172,28,3,122,1,3,,,,
 ODI,Alistair Campbell,ZIM,Batsman,188,5185,30.5,7,30,12,36.16,76,18,131,2,20,,,,
 ODI,Hamilton Masakadza,ZIM,Batsman,209,5658,27.73,5,34,39,41.94,71,0,178,3,39,,,,
-ODI,Tamim Iqbal,BAN,Batsman,243,8357,36.65,14,56,0,,68,13,158,,,,,,
+ODI,Tamim Iqbal,BAN,Batsman,243,8357,36.65,14,56,0,,68,13,158,,,,,,players/tamim-iqbal.jpg
 ODI,Mohammad Ashraful,BAN,Batsman,177,3468,22.24,3,20,18,36.72,86,12,109,3,26,,,,players/mohammad-ashraful.jpg
 ODI,Mahmudullah,BAN,Batsman,239,5689,36.46,4,32,82,46.45,82,52,128,3,4,,,,
 ODI,Paul Stirling,IRE,Batsman,177,6213,37.65,14,34,43,45.16,72,3,177,6,55,,,,players/paul-stirling.jpg
@@ -332,7 +332,7 @@ ODI,Mitchell Johnson,AUS,Bowler,153,951,16.11,0,2,239,25.26,35,32,73,6,31,,,,pla
 ODI,Shaun Tait,AUS,Bowler,35,250,12.5,0,0,62,23.56,8,7,16,4,39,,,,players/shaun-tait.jpg
 ODI,Stuart Clark,AUS,Bowler,39,69,13.8,0,0,53,27.86,10,2,16,4,54,,,,
 ODI,Mitchell Starc,AUS,Bowler,130,583,11.66,0,1,247,23.58,47,27,52,6,28,,,,players/mitchell-starc.jpg
-ODI,Josh Hazlewood,AUS,Bowler,97,135,15,0,0,144,27.61,33,29,23,6,52,,,,
+ODI,Josh Hazlewood,AUS,Bowler,97,135,15,0,0,144,27.61,33,29,23,6,52,,,,players/josh-hazlewood.jpg
 ODI,Pat Cummins,AUS,Bowler,91,548,14.42,0,0,143,28.9,24,22,37,5,70,,,,players/pat-cummins.jpg
 ODI,Shoaib Akhtar,PAK,Bowler,163,544,6,0,0,247,24.4,16,20,43,5,16,,,,players/shoaib-akhtar.jpg
 ODI,Wasim Akram,PAK,Bowler,356,3717,16.52,0,6,502,23.52,88,75,86,5,15,,,,
@@ -359,7 +359,7 @@ ODI,Darren Gough,ENG,Bowler,159,609,12.42,0,0,235,26.42,25,16,46,5,44,,,,players
 ODI,Andy Caddick,ENG,Bowler,54,249,12.45,0,0,69,28.47,9,7,36,4,19,,,,
 ODI,James Anderson,ENG,Bowler,194,273,7.58,0,0,269,29.22,53,44,28,5,23,,,,players/james-anderson.jpg
 ODI,Stuart Broad,ENG,Bowler,121,529,12.3,0,0,178,30.13,27,24,45,5,23,,,,players/stuart-broad.jpg
-ODI,Graeme Swann,ENG,Bowler,79,500,13.88,0,0,104,27.76,29,12,34,5,28,,,,
+ODI,Graeme Swann,ENG,Bowler,79,500,13.88,0,0,104,27.76,29,12,34,5,28,,,,players/graeme-swann.jpg
 ODI,Steve Harmison,ENG,Bowler,58,91,8.27,0,0,76,32.64,10,4,18,5,33,,,,
 ODI,Shane Bond,NZ,Bowler,82,292,16.22,0,0,147,20.88,15,24,31,6,19,,,,players/shane-bond.jpg
 ODI,Trent Boult,NZ,Bowler,114,216,9,0,0,211,24.38,43,28,21,7,34,,,,players/trent-boult.jpg
@@ -382,7 +382,7 @@ ODI,KL Rahul,IND,Wicket-keeper,104,3570,51.73,9,20,0,,97,24,129,,,,,,players/kl-
 ODI,Adam Gilchrist,AUS,Wicket-keeper,287,9619,35.9,16,55,0,,472,11,172,,,,,,players/adam-gilchrist.jpg
 ODI,Ian Healy,AUS,Wicket-keeper,168,1764,21,0,4,0,,233,9,56,,,,,,
 ODI,Brad Haddin,AUS,Wicket-keeper,126,3122,31.53,2,16,0,,181,16,110,,,,,,
-ODI,Matthew Wade,AUS,Wicket-keeper,97,1867,26.29,1,11,0,,117,12,100,,,,,,
+ODI,Matthew Wade,AUS,Wicket-keeper,97,1867,26.29,1,11,0,,117,12,100,,,,,,players/matthew-wade.jpg
 ODI,Moin Khan,PAK,Wicket-keeper,219,3266,23,0,12,0,,287,41,72,,,,,,players/moin-khan.jpg
 ODI,Kamran Akmal,PAK,Wicket-keeper,157,3236,26.5,1,17,0,,202,12,124,,,,,,players/kamran-akmal.jpg
 ODI,Rashid Latif,PAK,Wicket-keeper,166,1709,19.42,0,3,0,,220,10,79,,,,,,
@@ -395,8 +395,8 @@ ODI,Kusal Perera,SL,Wicket-keeper,116,3237,30.53,6,17,0,,51,10,135,,,,,,
 ODI,Mark Boucher,SA,Wicket-keeper,295,4686,26.9,1,25,0,,424,39,147,,,,,,players/mark-boucher.jpg
 ODI,Quinton de Kock,SA,Wicket-keeper,164,7152,45.84,23,32,0,,232,8,178,,,,,,
 ODI,Alec Stewart,ENG,Wicket-keeper,170,4677,31.6,4,28,0,,196,13,116,,,,,,players/alec-stewart.jpg
-ODI,Jos Buttler,ENG,Wicket-keeper,199,5515,39.11,11,29,0,,275,30,162,,,,,,
-ODI,Jonny Bairstow,ENG,Wicket-keeper,107,3868,42.97,11,17,0,,58,8,141,,,,,,
+ODI,Jos Buttler,ENG,Wicket-keeper,199,5515,39.11,11,29,0,,275,30,162,,,,,,players/jos-buttler.jpg
+ODI,Jonny Bairstow,ENG,Wicket-keeper,107,3868,42.97,11,17,0,,58,8,141,,,,,,players/jonny-bairstow.jpg
 ODI,Brendon McCullum,NZ,Wicket-keeper,260,6083,30.4,5,31,0,,200,17,166,,,,,,players/brendon-mccullum.jpg
 ODI,BJ Watling,NZ,Wicket-keeper,28,573,24.91,0,5,0,,20,3,96,,,,,,
 ODI,Luke Ronchi,NZ,Wicket-keeper,85,1397,23.67,1,4,0,,117,9,170,,,,,,
@@ -416,13 +416,13 @@ ODI,Dinesh Mongia,IND,Batting All-rounder,57,1230,27.95,1,4,14,40.78,21,6,159,3,
 ODI,Andrew Symonds,AUS,Batting All-rounder,198,5088,39.8,6,30,133,37.3,80,21,156,5,18,,,,players/andrew-symonds.jpg
 ODI,Glenn Maxwell,AUS,Batting All-rounder,149,3990,33.81,4,23,77,47.32,91,16,201,4,40,,,,players/glenn-maxwell.jpg
 ODI,Cameron White,AUS,Batting All-rounder,91,2072,33.97,2,11,12,29.25,37,17,105,3,5,,,,
-ODI,Mitchell Marsh,AUS,Batting All-rounder,105,3395,38.14,4,24,57,35.71,37,13,177,5,33,,,,
+ODI,Mitchell Marsh,AUS,Batting All-rounder,105,3395,38.14,4,24,57,35.71,37,13,177,5,33,,,,players/mitchell-marsh.jpg
 ODI,Shahid Afridi,PAK,Batting All-rounder,398,8064,23.6,6,39,395,34.5,100,12,124,7,12,,,,players/shahid-afridi.jpg
 ODI,Shoaib Malik,PAK,Batting All-rounder,287,7534,34.5,9,44,158,39.2,96,41,143,4,19,,,,
 ODI,Mohammad Hafeez,PAK,Batting All-rounder,218,6614,32.9,11,38,139,38.84,82,16,140,4,41,,,,players/mohammad-hafeez.jpg
 ODI,Andrew Flintoff,ENG,Batting All-rounder,141,3394,32.3,3,18,169,24.4,52,25,123,5,19,,,,players/andrew-flintoff.jpg
-ODI,Ben Stokes,ENG,Batting All-rounder,114,3463,41.22,5,24,74,42.39,55,15,182,5,61,,,,
-ODI,Moeen Ali,ENG,Batting All-rounder,138,2355,24.27,3,6,111,47.84,48,14,128,4,46,,,,
+ODI,Ben Stokes,ENG,Batting All-rounder,114,3463,41.22,5,24,74,42.39,55,15,182,5,61,,,,players/ben-stokes.jpg
+ODI,Moeen Ali,ENG,Batting All-rounder,138,2355,24.27,3,6,111,47.84,48,14,128,4,46,,,,players/moeen-ali.jpg
 ODI,Paul Collingwood,ENG,Batting All-rounder,197,5078,35.51,5,26,111,38.46,108,36,120,6,31,,,,players/paul-collingwood.jpg
 ODI,Ravi Bopara,ENG,Batting All-rounder,120,2695,30.62,1,14,40,38.07,35,21,101,4,38,,,,
 ODI,Jacques Kallis,SA,Batting All-rounder,328,11579,44.4,17,86,273,31,131,53,139,5,30,,,,players/jacques-kallis.jpg
@@ -479,7 +479,7 @@ ODI,Darren Sammy,WI,Bowling All-rounder,126,1871,21.6,0,8,81,31.4,60,20,86,4,26,
 ODI,Jason Holder,WI,Bowling All-rounder,138,2237,24.85,0,12,159,36.96,65,24,99,5,27,,,,
 ODI,Dominic Cork,ENG,Bowling All-rounder,32,180,10,0,0,41,27.43,6,4,31,3,27,,,,
 ODI,Tim Bresnan,ENG,Bowling All-rounder,85,871,19.79,0,1,109,34.98,20,20,80,5,48,,,,
-ODI,Chris Woakes,ENG,Bowling All-rounder,122,1524,23.81,0,6,173,30.01,50,23,95,6,45,,,,
+ODI,Chris Woakes,ENG,Bowling All-rounder,122,1524,23.81,0,6,173,30.01,50,23,95,6,45,,,,players/chris-woakes.jpg
 ODI,Craig White,ENG,Bowling All-rounder,51,568,15.77,0,1,65,26.55,12,7,57,5,21,,,,
 ODI,Mohammad Nabi,AFG,Bowling All-rounder,170,3500,27,1,18,170,32,50,22,116,4,18,,,,players/mohammad-nabi.jpg
 ODI,Mohammad Rafique,BAN,Bowling All-rounder,125,1191,13.38,0,2,125,37.91,28,31,77,5,47,,,,
@@ -542,7 +542,7 @@ T20I,Evin Lewis,WI,Batsman,65,1782,29.7,,,0,,17,5,125,,,161.2,,,
 T20I,Lendl Simmons,WI,Batsman,68,1527,26.79,,,6,12,35,9,91,4,19,120.9,10,7.2,
 T20I,Shimron Hetmyer,WI,Batsman,85,1678,24.67,,,0,,43,7,85,,,127.6,,,
 T20I,Rovman Powell,WI,Batsman,107,2068,25.85,,,5,43.4,53,13,107,2,31,142.3,9.9,26.2,
-T20I,Tamim Iqbal,BAN,Batsman,78,1758,24.08,,,0,,18,5,103,,,120,,,
+T20I,Tamim Iqbal,BAN,Batsman,78,1758,24.08,,,0,,18,5,103,,,120,,,players/tamim-iqbal.jpg
 T20I,Mahmudullah,BAN,Batsman,141,2444,23.5,,,41,27.68,51,29,64,3,10,117.8,7.2,23.2,
 T20I,Soumya Sarkar,BAN,Batsman,89,1494,17.78,,,12,37.58,47,4,68,2,19,123.2,9.4,24,
 T20I,Hazratullah Zazai,AFG,Batsman,33,960,32,,,0,,5,3,162,,,128,,,players/hazratullah-zazai.jpg
@@ -566,7 +566,7 @@ T20I,Avesh Khan,IND,Bowler,25,27,13.5,,,27,27.85,11,3,16,4,18,135.0,9.04,18.4,pl
 T20I,Deepak Chahar,IND,Bowler,25,53,26.5,,,31,24.09,2,5,31,6,7,189.28,8.3,17.4,players/deepak-chahar.jpg
 T20I,Mitchell Starc,AUS,Bowler,65,98,9.8,,,79,23.81,22,11,14,4,20,98.0,7.74,18.4,players/mitchell-starc.jpg
 T20I,Pat Cummins,AUS,Bowler,57,158,10.53,,,66,23.57,16,12,28,3,15,118.79,7.44,19.0,players/pat-cummins.jpg
-T20I,Josh Hazlewood,AUS,Bowler,60,29,9.66,,,79,21.26,13,1,13,4,12,95,7.5,17.1,
+T20I,Josh Hazlewood,AUS,Bowler,60,29,9.66,,,79,21.26,13,9,13,4,12,103.57,7.47,17.0,players/josh-hazlewood.jpg
 T20I,Adam Zampa,AUS,Bowler,118,80,4.7,,,153,20.34,16,6,13,5,19,95,7.4,16.6,
 T20I,Kane Richardson,AUS,Bowler,36,17,4.25,,,45,23.53,14,1,9,4,30,95,8.4,16.8,
 T20I,Nathan Ellis,AUS,Bowler,39,39,7.8,,,58,18.06,12,2,12,4,12,95,7.7,14.1,
@@ -599,7 +599,7 @@ T20I,Adil Rashid,ENG,Bowler,153,163,7.4,,,171,23.42,42,21,22,4,2,95,7.6,18.6,
 T20I,Chris Jordan,ENG,Bowler,95,439,13.71,,,108,26.36,48,26,36,4,6,131.7,8.7,18.1,
 T20I,Mark Wood,ENG,Bowler,38,27,13.5,,,54,20.24,5,1,10,3,9,95,8.5,14.4,
 T20I,Reece Topley,ENG,Bowler,35,17,8.5,,,33,29.63,6,1,9,3,22,95,8.3,21.4,
-T20I,Graeme Swann,ENG,Bowler,39,104,20.8,,,51,16.84,5,2,34,3,13,95,6.4,15.9,
+T20I,Graeme Swann,ENG,Bowler,39,104,20.8,,,51,16.84,5,11,34,3,13,116.85,6.36,15.8,players/graeme-swann.jpg
 T20I,Trent Boult,NZ,Bowler,61,58,8.28,,,83,21.43,22,8,16,4,13,90.62,7.68,16.7,players/trent-boult.jpg
 T20I,Tim Southee,NZ,Bowler,126,303,11.22,,,164,22.38,65,23,39,5,18,138.99,8.0,16.72,players/tim-southee.jpg
 T20I,Ish Sodhi,NZ,Bowler,142,243,8.67,,,165,23.01,41,15,33,4,12,95,8.2,16.9,
@@ -629,7 +629,7 @@ T20I,Rishabh Pant,IND,Wicket-keeper,76,1209,23.25,,,0,,51,14,65,,,127.26,,,playe
 T20I,Sanju Samson,IND,Wicket-keeper,69,1549,27.66,,,0,,50,6,111,,,147.6,,,
 T20I,Ishan Kishan,IND,Wicket-keeper,45,1328,30.18,,,0,,25,1,103,,,124.4,,,players/ishan-kishan.jpg
 T20I,Adam Gilchrist,AUS,Wicket-keeper,13,272,22.7,0,1,0,,12,1,48,,,138,,,players/adam-gilchrist.jpg
-T20I,Matthew Wade,AUS,Wicket-keeper,92,1202,26.13,,,0,,64,23,80,,,135.2,,,
+T20I,Matthew Wade,AUS,Wicket-keeper,92,1202,26.13,,,0,,64,23,80,,,135.2,,,players/matthew-wade.jpg
 T20I,Josh Inglis,AUS,Wicket-keeper,49,1033,26.48,,,0,,34,7,110,,,159.3,,,
 T20I,Kamran Akmal,PAK,Wicket-keeper,58,987,18.6,0,5,0,,70,4,74,,,130,,,players/kamran-akmal.jpg
 T20I,Mohammad Rizwan,PAK,Wicket-keeper,106,3414,47.42,,,0,,67,21,104,,,125.38,,,
@@ -641,9 +641,9 @@ T20I,Niroshan Dickwella,SL,Wicket-keeper,28,480,18.46,,,0,,13,2,68,,,131.1,,,
 T20I,AB de Villiers,SA,Wicket-keeper,78,1672,26.1,0,10,0,,55,14,79,,,135,,,players/ab-de-villiers.jpg
 T20I,Quinton de Kock,SA,Wicket-keeper,110,3095,30.95,,,0,,117,10,115,,,138.3,,,
 T20I,Heinrich Klaasen,SA,Wicket-keeper,58,1000,23.25,,,0,,38,10,81,,,141.8,,,
-T20I,Jos Buttler,ENG,Wicket-keeper,155,4037,33.64,,,0,,108,26,101,,,149.5,,,
+T20I,Jos Buttler,ENG,Wicket-keeper,155,4037,33.64,,,0,,108,26,101,,,149.5,,,players/jos-buttler.jpg
 T20I,Phil Salt,ENG,Wicket-keeper,65,1852,34.94,,,0,,40,8,141,,,168.1,,,
-T20I,Jonny Bairstow,ENG,Wicket-keeper,80,1671,29.83,,,0,,47,16,90,,,137.1,,,
+T20I,Jonny Bairstow,ENG,Wicket-keeper,80,1671,29.83,,,0,,47,16,90,,,137.1,,,players/jonny-bairstow.jpg
 T20I,Brendon McCullum,NZ,Wicket-keeper,71,2140,35.7,2,13,0,,40,6,123,,,136.2,,,players/brendon-mccullum.jpg
 T20I,Devon Conway,NZ,Wicket-keeper,69,1839,35.36,,,0,,50,12,99,,,128.2,,,
 T20I,Tim Seifert,NZ,Wicket-keeper,95,2408,30.87,,,0,,61,13,97,,,142.5,,,
@@ -656,7 +656,7 @@ T20I,Rahmanullah Gurbaz,AFG,Wicket-keeper,87,2280,26.2,,,0,,55,0,100,,,128,,,pla
 T20I,Mohammad Shahzad,AFG,Wicket-keeper,73,2048,29.25,,,0,,61,3,118,,,128,,,players/mohammad-shahzad.jpg
 T20I,Lorcan Tucker,IRE,Wicket-keeper,93,1795,23.01,,,0,,74,12,94,,,125.5,,,players/lorcan-tucker.jpg
 T20I,Glenn Maxwell,AUS,Batting All-rounder,130,2897,28.97,,,51,29.7,62,18,145,3,10,155.8,8.1,21.9,players/glenn-maxwell.jpg
-T20I,Mitchell Marsh,AUS,Batting All-rounder,88,2313,33.52,,,17,22.76,41,15,103,3,24,139.6,7.7,17.6,
+T20I,Mitchell Marsh,AUS,Batting All-rounder,88,2313,33.52,,,17,22.76,41,15,103,3,24,139.6,7.7,17.6,players/mitchell-marsh.jpg
 T20I,Marcus Stoinis,AUS,Batting All-rounder,87,1416,30.78,,,53,25.22,24,28,78,4,23,149.8,8.9,17,
 T20I,Shane Watson,AUS,Batting All-rounder,58,1462,29.24,1,10,48,24.72,20,6,124,4,15,145.32,7.65,19.4,players/shane-watson.jpg
 T20I,Hardik Pandya,IND,Batting All-rounder,131,2128,29.15,,,107,26.7,60,27,71,4,16,139.9,8.3,19.4,players/hardik-pandya.jpg
@@ -671,8 +671,8 @@ T20I,Dasun Shanaka,SL,Batting All-rounder,131,1912,20.55,,,46,25.1,40,13,76,3,16
 T20I,Angelo Mathews,SL,Batting All-rounder,90,1416,27.76,,,45,30.86,27,21,81,3,16,118.6,7.1,26,
 T20I,Thisara Perera,SL,Batting All-rounder,84,1204,23.15,,,51,33.66,30,15,61,3,24,103.7,9.3,21.6,
 T20I,Liam Livingstone,ENG,Batting All-rounder,60,955,25.13,,,33,25.39,26,8,103,3,17,149.4,8.7,17.5,
-T20I,Ben Stokes,ENG,Batting All-rounder,43,585,21.66,,,26,32.92,22,10,52,3,26,129.4,8.4,23.5,
-T20I,Moeen Ali,ENG,Batting All-rounder,92,1229,21.18,,,51,27.13,22,15,72,3,24,143.9,8.3,19.6,
+T20I,Ben Stokes,ENG,Batting All-rounder,43,585,21.66,,,26,32.92,22,10,52,3,26,129.4,8.4,23.5,players/ben-stokes.jpg
+T20I,Moeen Ali,ENG,Batting All-rounder,92,1229,21.18,,,51,27.13,22,15,72,3,24,143.9,8.3,19.6,players/moeen-ali.jpg
 T20I,Luke Wright,ENG,Batting All-rounder,51,759,18.97,,,18,25.83,14,3,99,2,24,132.3,8.5,18.3,
 T20I,Ravi Bopara,ENG,Batting All-rounder,38,711,28.44,,,16,24.19,7,10,65,4,10,118.7,7.2,20.1,
 T20I,JP Duminy,SA,Batting All-rounder,81,1934,38.68,,,21,28.52,35,24,96,3,18,126.1,7.8,22,
@@ -711,7 +711,7 @@ T20I,Dwaine Pretorius,SA,Bowling All-rounder,30,261,21.75,,,35,19.88,6,2,77,5,17
 T20I,Wayne Parnell,SA,Bowling All-rounder,56,174,17.4,,,59,25.64,7,2,29,5,30,125,8.3,18.5,
 T20I,Andile Phehlukwayo,SA,Bowling All-rounder,42,166,9.22,,,50,22.24,9,4,27,4,24,125,8.9,15,
 T20I,Sam Curran,ENG,Bowling All-rounder,75,696,20.47,,,66,27.98,28,16,58,5,10,131.6,8.7,19.2,
-T20I,Chris Woakes,ENG,Bowling All-rounder,33,147,16.33,,,31,26.51,12,2,37,3,4,125,8.1,19.7,
+T20I,Chris Woakes,ENG,Bowling All-rounder,33,147,16.33,,,31,26.51,12,2,37,3,4,125,8.1,19.7,players/chris-woakes.jpg
 T20I,Paul Collingwood,ENG,Bowling All-rounder,35,583,21.6,0,2,12,25,16,6,79,2,11,125,7.5,20,players/paul-collingwood.jpg
 T20I,Mitchell Santner,NZ,Bowling All-rounder,138,1108,20.51,,,142,23.85,49,41,77,4,11,128.3,7.2,19.9,
 T20I,Daniel Vettori,NZ,Bowling All-rounder,34,205,13,0,0,38,20.5,12,10,33,4,20,100,6.5,18.9,players/daniel-vettori.jpg
