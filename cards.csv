@@ -558,11 +558,11 @@ T20I,Kuldeep Yadav,IND,Bowler,56,48,8,,,98,14.2,14,4,23,5,17,67.61,7.1,12,player
 T20I,Arshdeep Singh,IND,Bowler,84,89,5.93,,,127,19.7,19,5,12,5,51,111.76,8.5,13.9,players/arshdeep-singh.jpg
 T20I,Mohammed Siraj,IND,Bowler,17,14,7,,,17,28.29,7,2,7,4,17,87.5,7.8,21.9,players/mohammed-siraj.jpg
 T20I,Varun Chakravarthy,IND,Bowler,45,3,0.75,,,73,16.61,9,1,1,5,17,95,7.6,13.2,
-T20I,Ravi Bishnoi,IND,Bowler,47,65,9.28,,,65,20.5,16,7,10,4,13,95,7.5,16.3,players/ravi-bishnoi.jpg
-T20I,RP Singh,IND,Bowler,10,3,3,,,15,15,2,0,2,4,13,95,6.8,13.2,players/rp-singh.jpg
+T20I,Ravi Bishnoi,IND,Bowler,54,65,9.28,,,71,21.02,20,8,10,4,13,125.0,7.58,16.6,players/ravi-bishnoi.jpg
+T20I,RP Singh,IND,Bowler,10,3,3,,,15,15.0,2,2,2,4,13,100.0,6.81,13.2,players/rp-singh.jpg
 T20I,Harbhajan Singh,IND,Bowler,28,108,10.8,0,0,25,20.3,8,6,21,3,12,108,6.6,18.5,players/harbhajan-singh.jpg
 T20I,Harshal Patel,IND,Bowler,25,77,12.83,,,29,26.55,5,4,18,4,25,135.08,9.18,17.3,players/harshal-patel.jpeg
-T20I,Avesh Khan,IND,Bowler,25,27,13.5,,,27,27.85,11,1,16,4,18,95,9,18.5,players/avesh-khan.jpg
+T20I,Avesh Khan,IND,Bowler,25,27,13.5,,,27,27.85,11,3,16,4,18,135.0,9.04,18.4,players/avesh-khan.jpg
 T20I,Deepak Chahar,IND,Bowler,25,53,26.5,,,31,24.09,2,5,31,6,7,189.28,8.3,17.4,players/deepak-chahar.jpg
 T20I,Mitchell Starc,AUS,Bowler,65,98,9.8,,,79,23.81,22,11,14,4,20,98.0,7.74,18.4,players/mitchell-starc.jpg
 T20I,Pat Cummins,AUS,Bowler,57,158,10.53,,,66,23.57,16,12,28,3,15,118.79,7.44,19.0,players/pat-cummins.jpg
@@ -600,7 +600,7 @@ T20I,Chris Jordan,ENG,Bowler,95,439,13.71,,,108,26.36,48,26,36,4,6,131.7,8.7,18.
 T20I,Mark Wood,ENG,Bowler,38,27,13.5,,,54,20.24,5,1,10,3,9,95,8.5,14.4,
 T20I,Reece Topley,ENG,Bowler,35,17,8.5,,,33,29.63,6,1,9,3,22,95,8.3,21.4,
 T20I,Graeme Swann,ENG,Bowler,39,104,20.8,,,51,16.84,5,2,34,3,13,95,6.4,15.9,
-T20I,Trent Boult,NZ,Bowler,61,58,8.28,,,83,21.43,22,2,16,4,13,95,7.7,16.7,players/trent-boult.jpg
+T20I,Trent Boult,NZ,Bowler,61,58,8.28,,,83,21.43,22,8,16,4,13,90.62,7.68,16.7,players/trent-boult.jpg
 T20I,Tim Southee,NZ,Bowler,126,303,11.22,,,164,22.38,65,23,39,5,18,138.99,8.0,16.72,players/tim-southee.jpg
 T20I,Ish Sodhi,NZ,Bowler,142,243,8.67,,,165,23.01,41,15,33,4,12,95,8.2,16.9,
 T20I,Lockie Ferguson,NZ,Bowler,54,38,4.22,,,76,17.82,17,3,14,5,21,95,7.3,14.6,
@@ -617,12 +617,12 @@ T20I,Mustafizur Rahman,BAN,Bowler,128,119,5.66,,,160,21.01,29,19,15,6,10,95,7.3,
 T20I,Taskin Ahmed,BAN,Bowler,86,223,9.69,,,106,22.19,12,18,31,4,16,95,7.8,17.2,
 T20I,Rashid Khan,AFG,Bowler,115,622,14.8,,,193,13.73,45,14,48,5,3,131.14,6,13.6,players/rashid-khan.jpg
 T20I,Mujeeb Ur Rahman,AFG,Bowler,62,85,10.62,,,84,17.75,14,9,23,5,20,114.86,6.46,16.43,players/mujeeb-ur-rahman.jpg
-T20I,Fazalhaq Farooqi,AFG,Bowler,54,17,4.25,,,66,20.16,7,1,4,5,9,95,7,17.2,players/fazalhaq-farooqi.jpg
-T20I,Naveen-ul-Haq,AFG,Bowler,48,44,4.88,,,67,18.73,10,3,13,4,20,95,7.8,14.4,players/naveen-ul-haq.jpg
-T20I,Noor Ahmad,AFG,Bowler,14,41,6.83,,,7,37.71,5,2,12,4,10,95,6.9,32.6,players/noor-ahmad.jpg
-T20I,Josh Little,IRE,Bowler,77,132,11,,,85,25.15,19,4,22,4,23,95,7.6,19.9,players/josh-little.jpg
+T20I,Fazalhaq Farooqi,AFG,Bowler,59,17,4.25,,,70,20.52,7,14,4,5,9,43.58,7.12,17.2,players/fazalhaq-farooqi.jpg
+T20I,Naveen-ul-Haq,AFG,Bowler,48,44,4.88,,,67,18.73,10,5,13,4,20,67.69,7.78,14.4,players/naveen-ul-haq.jpg
+T20I,Noor Ahmad,AFG,Bowler,30,98,8.9,,,25,27.08,5,5,15,5,13,105.37,7.48,21.7,players/noor-ahmad.jpg
+T20I,Josh Little,IRE,Bowler,77,132,11.0,,,85,25.15,19,20,22,4,23,85.71,7.58,19.9,players/josh-little.jpg
 T20I,Blessing Muzarabani,ZIM,Bowler,88,50,2.94,,,105,21.24,14,6,9,4,17,95,7.2,17.6,
-T20I,Logan van Beek,NED,Bowler,35,108,7.2,,,43,19.55,17,5,23,4,27,95,7.8,15.1,players/logan-van-beek.jpg
+T20I,Logan van Beek,NED,Bowler,35,108,7.2,,,43,19.55,17,8,23,4,27,80.59,7.78,15.0,players/logan-van-beek.jpg
 T20I,MS Dhoni,IND,Wicket-keeper,98,1617,37.6,0,2,0,,91,42,56,,,126.1,,,players/ms-dhoni.jpg
 T20I,Dinesh Karthik,IND,Wicket-keeper,60,686,25.4,0,4,0,,60,22,55,,,143,,,players/dinesh-karthik.jpg
 T20I,Rishabh Pant,IND,Wicket-keeper,76,1209,23.25,,,0,,51,14,65,,,127.26,,,players/rishabh-pant.jpg
