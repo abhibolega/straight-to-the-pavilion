@@ -21,6 +21,8 @@ self.addEventListener("fetch", e => {
   if (r.method !== "GET" || r.headers.has("range")) return;
   if (FONTS.test(r.url)) { e.respondWith(fetch(r).catch(() => saved(r.url, false))); return; }
   if (u.origin !== location.origin) return;
+  // Files fetched for the offline copy go straight to "pavilion-offline", so don't store them twice.
+  if (u.searchParams.has("off")) { e.respondWith(fetch(r.url, { cache: "no-cache", credentials: "same-origin" })); return; }
   e.respondWith(
     fetch(r.url, { cache: "no-cache", credentials: "same-origin" }).then(res => {
       if (res.ok && res.status === 200) { const cp = res.clone(); caches.open(C).then(c => c.put(r.url, cp)).catch(() => {}); }
