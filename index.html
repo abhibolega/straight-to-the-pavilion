@@ -652,7 +652,7 @@ async function offGet(){if(offBusy)return;if(!navigator.onLine){offErr="Connect 
  const m=document.getElementById("offm");if(m)m.remove();
  offBusy={d:0,n:0};offErr="";if(!S)render();
  try{try{navigator.storage&&navigator.storage.persist&&await navigator.storage.persist()}catch(e){}
-  const c=await caches.open(OFF),sig=await verSig(),f=u=>fetch(u,{cache:"no-cache"});
+  const c=await caches.open(OFF),sig=await verSig(),f=u=>fetch(u+(u.includes("?")?"&":"?")+"off=1",{cache:"no-cache"});
   const html=await (await f("index.html")).text(),csv=(await (await f("cards.csv")).text()).replace(/^﻿/,"");
   const base=new Set(["./","index.html","cards.csv","manifest.webmanifest","sw.js"]);
   (html.match(/(?:stadiums|flags|audio|icons)\/[\w.\-]+\.(?:png|jpe?g|webp|gif|mp3|ogg|ico|svg)/g)||[]).forEach(a=>base.add(a));
