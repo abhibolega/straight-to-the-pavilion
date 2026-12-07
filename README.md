@@ -31,7 +31,7 @@ Pure HTML, CSS and JavaScript in a single `index.html`, with no build step. Made
 index.html              the game (all code)
 cards.csv               every card: stats plus a link to the player's photo
 manifest.webmanifest    app name, colours and icons for "install app"
-sw.js                   service worker (network-first; lets the game open offline)
+sw.js                   service worker (network-first; serves the downloadable offline copy when there is no internet)
 icons/                  app icons and the browser-tab icon
 players/                player photos, one file per player (e.g. rahul-dravid.jpg)
 flags/                  country flags (round, shiny style)
