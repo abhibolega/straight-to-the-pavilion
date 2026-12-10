@@ -652,8 +652,8 @@ async function offGet(){if(offBusy)return;if(!navigator.onLine){offErr="Connect 
  const m=document.getElementById("offm");if(m)m.remove();
  offBusy={d:0,n:0};offErr="";if(!S)render();
  try{try{navigator.storage&&navigator.storage.persist&&await navigator.storage.persist()}catch(e){}
-  const c=await caches.open(OFF),sig=await verSig(),f=u=>fetch(u+(u.includes("?")?"&":"?")+"off=1",{cache:"no-cache"});
-  const html=await (await f("index.html")).text(),csv=(await (await f("cards.csv")).text()).replace(/^﻿/,"");
+  const c=await caches.open(OFF),f=u=>fetch(u+(u.includes("?")?"&":"?")+"off=1",{cache:"no-cache"});
+  const html=await (await f("index.html")).text(),csv=(await (await f("cards.csv")).text()).replace(/^\uFEFF/,""),csig=await hashTxt(html+"\n\u0000\n"+csv);
   const base=new Set(["./","index.html","cards.csv","manifest.webmanifest","sw.js"]);
   (html.match(/(?:stadiums|flags|audio|icons)\/[\w.\-]+\.(?:png|jpe?g|webp|gif|mp3|ogg|ico|svg)/g)||[]).forEach(a=>base.add(a));
   try{const mf=await (await f("manifest.webmanifest")).json();(mf.icons||[]).forEach(i=>i.src&&base.add(i.src.replace(/^\.\//,"")))}catch(e){}
@@ -667,7 +667,7 @@ async function offGet(){if(offBusy)return;if(!navigator.onLine){offErr="Connect 
   const work=async()=>{while(i<todo.length)await one(todo[i++])};await Promise.all([1,2,3,4,5,6].map(work));
   for(const u of fonts){try{const r=await fetch(u,{mode:"cors"}),t=await r.clone().text();await c.put(u,r);for(const m of t.matchAll(/url\((https:[^)]+)\)/g)){try{const fr=await fetch(m[1],{mode:"cors"});if(fr.ok)await c.put(m[1],fr)}catch(e){}}}catch(e){}offBusy.d++;offPaint()}
   const keep=new Set(want.map(u=>new URL(u,location.href).href));for(const q of await c.keys()){const u=new URL(q.url);if(u.origin===location.origin&&/\/players\//.test(u.pathname)&&!keep.has(q.url))await c.delete(q)}
-  const was=offMeta();LS.s("sp-off",JSON.stringify({v:bad?"":sig,t:Date.now(),p:pics.size,bad}));
+  const was=offMeta();LS.s("sp-off",JSON.stringify({v:bad?"":csig,t:Date.now(),p:pics.size,bad}));
   offStale=!!bad;offErr=bad?"A few files didn’t make it. Tap UPDATE OFFLINE COPY to finish.":"";gcEv(was?"offline-update":"offline-download",was?"Offline copy updated":"Offline copy downloaded")
  }catch(e){offErr="Couldn’t finish saving. Check your connection and try again."}
  offBusy=null;if(!S)render()}
@@ -686,11 +686,17 @@ function offBox(){if(!offCan())return"";const m=offMeta(),on=navigator.onLine;le
 addEventListener("online",()=>{try{pullDown()}catch(e){}offCheck();if(!S)render()});addEventListener("offline",()=>{if(!S)render()});
 setTimeout(offCheck,4000);setInterval(offCheck,600000);
 let updOn=false,updBase="",updLater=0;
-async function verSig(){const g=async f=>{try{const r=await fetch(f+"?u="+Date.now(),{method:"HEAD",cache:"no-store"});return r.ok?(r.headers.get("etag")||r.headers.get("last-modified")||""):""}catch(e){return""}};const a=await g("index.html"),b=await g("cards.csv");return a&&b?a+"|"+b:""}
+/* Version check. The server's tags (ETag/Last-Modified) can differ for the same unchanged file (compressed vs plain copies, different servers),
+   so a new tag only triggers a download of both files; the update is real only if their CONTENT changed. Tags already matched to content are remembered. */
+async function hashTxt(t){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].slice(0,10).map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return"d"+h.toString(36)+t.length}}
+async function verSig(){const q=()=>"?off=1&u="+Date.now(),g=async f=>{try{const r=await fetch(f+q(),{method:"HEAD",cache:"no-store"});return r.ok?(r.headers.get("etag")||r.headers.get("last-modified")||"").replace(/^W\//,""):""}catch(e){return""}};
+ const a=await g("index.html"),b=await g("cards.csv");if(!a||!b)return"";const k=a+"|"+b;let m={};try{m=JSON.parse(LS.g("sp-vs")||"{}")}catch(e){}if(m[k])return m[k];
+ try{const t=async f=>{const r=await fetch(f+q(),{cache:"no-store"});if(!r.ok)throw 0;return(await r.text()).replace(/^\uFEFF/,"")};const h=await hashTxt(await t("index.html")+"\n\u0000\n"+await t("cards.csv"));
+  const ks=Object.keys(m);if(ks.length>30)ks.slice(0,ks.length-30).forEach(x=>delete m[x]);m[k]=h;LS.s("sp-vs",JSON.stringify(m));return h}catch(e){return""}}
 async function updCheck(){if(updOn||!navigator.onLine)return;const v=await verSig();if(!v)return;if(!updBase){updBase=v;return}if(v!==updBase){updOn=true;typeof gcEv==="function"&&gcEv("update-shown","Update popup shown");render()}}
 function updModal(){if(!updOn||Date.now()<updLater||(S&&!S.over&&!S.lobby))return"";return `<div class="mdl"><div class="box" style="text-align:center"><h3>NEW VERSION READY!</h3><p class="mu">The game has been updated with new players and fixes. Update now to get the latest version.</p><button class="go" onclick="updGo()">UPDATE NOW</button><button onclick="updNo()">LATER</button></div></div>`}
 function updNo(){updLater=Date.now()+10*60e3;render()}
-async function updGo(){const b=document.querySelector(".mdl .go");if(b){b.disabled=true;b.textContent="UPDATING…"}try{if(window.caches){const k=await caches.keys();await Promise.all(k.map(x=>caches.delete(x)))}}catch(e){}try{const r=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(r)await r.update()}catch(e){}if(R&&S&&S.lobby)mpSave();location.reload()}
+async function updGo(){const b=document.querySelector(".mdl .go");if(b){b.disabled=true;b.textContent="UPDATING…"}try{if(window.caches){const k=await caches.keys();await Promise.all(k.filter(x=>x!==OFF).map(x=>caches.delete(x)))}}catch(e){}try{const r=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(r)await r.update()}catch(e){}if(R&&S&&S.lobby)mpSave();location.reload()}
 try{setInterval(updCheck,180000);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){updCheck();if(R&&H&&S)R.emit("st",S).catch(()=>{})}});window.addEventListener("online",updCheck)}catch(e){}
 try{const edit=e=>{const t=e.target;return!!(t&&t.closest&&t.closest("input,textarea,[contenteditable]"))};
 document.addEventListener("contextmenu",e=>{if(!edit(e))e.preventDefault()});
