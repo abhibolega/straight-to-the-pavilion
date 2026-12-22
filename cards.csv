@@ -10,8 +10,8 @@ Test,Gautam Gambhir,IND,Batsman,58,4154,41.95,9,22,0,,38,3,206,,,,,,players/gaut
 Test,Shikhar Dhawan,IND,Batsman,34,2315,40.61,7,5,0,,28,1,190,,,,,,players/shikhar-dhawan.jpg
 Test,Murali Vijay,IND,Batsman,61,3982,38.29,12,15,1,198,49,1,167,1,12,,,,players/murali-vijay.jpg
 Test,Rohit Sharma,IND,Batsman,67,4301,40.57,12,18,2,112,68,10,212,1,26,,,,players/rohit-sharma.jpg
-Test,Vinod Kambli,IND,Batsman,17,1084,54.2,4,3,0,,7,2,227,,,,,,
-Test,Sanjay Manjrekar,IND,Batsman,37,2043,37.14,4,9,0,,26,6,218,,,,,,
+Test,Vinod Kambli,IND,Batsman,17,1084,54.2,4,3,0,,7,2,227,,,,,,players/vinod-kambli.jpg
+Test,Sanjay Manjrekar,IND,Batsman,37,2043,37.14,4,9,0,,26,6,218,,,,,,players/sanjay-manjrekar.jpg
 Test,KL Rahul,IND,Batsman,72,4511,37.91,13,22,0,,92,6,199,,,,,,players/kl-rahul.jpg
 Test,Ricky Ponting,AUS,Batsman,168,13378,51.9,41,62,0,,196,23,257,,,,,,players/ricky-ponting.jpg
 Test,Matthew Hayden,AUS,Batsman,103,8625,50.7,30,29,0,,128,14,380,,,,,,players/matthew-hayden.jpg
@@ -70,7 +70,7 @@ Test,Ramnaresh Sarwan,WI,Batsman,87,5842,40.01,15,31,23,50.56,53,0,291,4,37,,,,p
 Test,Marlon Samuels,WI,Batsman,71,3917,32.64,7,24,41,59.63,28,4,260,4,13,,,,
 Test,Jimmy Adams,WI,Batsman,54,3012,41.26,6,14,27,49.48,48,8,208,5,17,,,,
 Test,Darren Bravo,WI,Batsman,56,3538,36.47,8,17,0,,51,5,218,,,,,,
-Test,Alistair Campbell,ZIM,Batsman,60,2858,27.21,2,18,0,,60,12,103,,,,,,
+Test,Alistair Campbell,ZIM,Batsman,60,2858,27.21,2,18,0,,60,12,103,,,,,,players/alistair-campbell.jpg
 Test,Brendan Taylor,ZIM,Batsman,37,2420,35.58,7,12,0,,30,5,171,,,,,,players/brendan-taylor.jpg
 Test,Mohammad Ashraful,BAN,Batsman,61,2737,24,6,8,21,60.52,25,5,190,2,42,,,,players/mohammad-ashraful.jpg
 Test,Habibul Bashar,BAN,Batsman,50,3026,30.87,3,24,0,,22,0,113,,,,,,players/habibul-bashar.jpg
@@ -83,7 +83,7 @@ Test,Ashish Nehra,IND,Bowler,17,77,5.5,0,0,44,42.4,5,5,19,4,72,,,,players/ashish
 Test,Pragyan Ojha,IND,Bowler,24,89,8.9,0,0,113,30.27,10,3,18,6,47,,,,players/pragyan-ojha.jpg
 Test,Ishant Sharma,IND,Bowler,105,785,8.26,0,1,311,32.4,23,48,57,7,74,,,,players/ishant-sharma.jpg
 Test,Mohammed Shami,IND,Bowler,64,750,12.09,0,2,229,27.71,16,27,56,6,56,,,,players/mohammed-shami.jpg
-Test,Umesh Yadav,IND,Bowler,57,460,11.21,0,0,170,30.95,19,26,31,6,88,,,,
+Test,Umesh Yadav,IND,Bowler,57,460,11.21,0,0,170,30.95,19,26,31,6,88,,,,players/umesh-yadav.jpg
 Test,Jasprit Bumrah,IND,Bowler,52,348,6.56,0,0,234,19.79,17,25,34,6,27,,,,players/jasprit-bumrah.jpg
 Test,Mohammed Siraj,IND,Bowler,48,192,5.05,0,0,144,29.63,23,27,22,6,15,,,,players/mohammed-siraj.jpg
 Test,Shane Warne,AUS,Bowler,145,3154,17.3,0,12,708,25.4,125,17,99,8,71,,,,players/shane-warne.jpg
@@ -150,7 +150,7 @@ Test,MS Dhoni,IND,Wicket-keeper,90,4876,38.1,6,33,0,,294,16,224,,,,,,players/ms-
 Test,Nayan Mongia,IND,Wicket-keeper,44,1442,24,1,5,0,,107,4,152,,,,,,players/nayan-mongia.jpg
 Test,Dinesh Karthik,IND,Wicket-keeper,26,1025,25,1,7,0,,63,5,129,,,,,,players/dinesh-karthik.jpg
 Test,Parthiv Patel,IND,Wicket-keeper,25,934,31.13,0,6,0,,72,3,71,,,,,,players/parthiv-patel.jpg
-Test,Wriddhiman Saha,IND,Wicket-keeper,40,1353,29.41,3,6,0,,104,10,117,,,,,,
+Test,Wriddhiman Saha,IND,Wicket-keeper,40,1353,29.41,3,6,0,,104,10,117,,,,,,players/wriddhiman-saha.jpg
 Test,Adam Gilchrist,AUS,Wicket-keeper,96,5570,47.6,17,26,0,,416,20,204,,,,,,players/adam-gilchrist.jpg
 Test,Ian Healy,AUS,Wicket-keeper,119,4356,27.39,4,22,0,,395,18,161,,,,,,players/ian-healy.jpg
 Test,Brad Haddin,AUS,Wicket-keeper,66,3266,32.99,4,18,0,,270,13,169,,,,,,players/brad-haddin.jpg
@@ -241,8 +241,8 @@ Test,Mohammad Rafique,BAN,Bowling All-rounder,33,1059,18.57,1,4,100,40.76,7,3,11
 Test,Mohammad Azharuddin,IND,Batsman,99,6215,45.03,22,21,0,,105,9,199,,,,,,players/mohammad-azharuddin.jpg
 Test,Kuldeep Yadav,IND,Bowler,17,225,11.84,0,0,76,22.42,5,2,40,5,40,,,,players/kuldeep-yadav.jpg
 Test,Rishabh Pant,IND,Wicket-keeper,49,3476,42.91,8,18,0,,176,5,159,,,,,,players/rishabh-pant.jpg
-Test,Shubman Gill,IND,Batsman,43,3043,43.47,11,8,0,,34,5,269,,,,,,
-Test,Yashasvi Jaiswal,IND,Batsman,32,2697,48.14,7,14,0,,29,4,214,,,,,,
+Test,Shubman Gill,IND,Batsman,43,3043,43.47,11,8,0,,34,5,269,,,,,,players/shubman-gill.jpg
+Test,Yashasvi Jaiswal,IND,Batsman,32,2697,48.14,7,14,0,,29,4,214,,,,,,players/yashasvi-jaiswal.jpg
 Test,Babar Azam,PAK,Batsman,66,4771,42.98,9,34,2,21.0,54,8,196,1,1,,,,
 Test,Mohammad Rizwan,PAK,Wicket-keeper,47,2682,37.77,3,14,0,,137,7,171,,,,,,
 Test,Shaheen Afridi,PAK,Bowler,34,269,7.27,0,0,126,28.13,3,13,29,6,51,,,,
@@ -327,8 +327,8 @@ ODI,Ramnaresh Sarwan,WI,Batsman,181,5804,42.67,5,38,16,36.62,45,24,120,3,31,,,,p
 ODI,Marlon Samuels,WI,Batsman,207,5606,32.97,10,30,89,46.37,50,28,133,3,12,,,,
 ODI,Darren Bravo,WI,Batsman,122,3109,30.18,4,18,0,,35,18,124,,,,,,
 ODI,Lendl Simmons,WI,Batsman,68,1958,31.58,2,16,1,172,28,3,122,1,3,,,,
-ODI,Alistair Campbell,ZIM,Batsman,188,5185,30.5,7,30,12,36.16,76,18,131,2,20,,,,
-ODI,Hamilton Masakadza,ZIM,Batsman,209,5658,27.73,5,34,39,41.94,71,0,178,3,39,,,,
+ODI,Alistair Campbell,ZIM,Batsman,188,5185,30.5,7,30,12,36.16,76,18,131,2,20,,,,players/alistair-campbell.jpg
+ODI,Hamilton Masakadza,ZIM,Batsman,209,5658,27.73,5,34,39,41.94,71,0,178,3,39,,,,players/hamilton-masakadza.jpg
 ODI,Tamim Iqbal,BAN,Batsman,243,8357,36.65,14,56,0,,68,13,158,,,,,,players/tamim-iqbal.jpg
 ODI,Mohammad Ashraful,BAN,Batsman,177,3468,22.24,3,20,18,36.72,86,12,109,3,26,,,,players/mohammad-ashraful.jpg
 ODI,Mahmudullah,BAN,Batsman,239,5689,36.46,4,32,82,46.45,82,52,128,3,4,,,,players/mahmudullah.jpg
@@ -506,11 +506,11 @@ ODI,Mohammad Nabi,AFG,Bowling All-rounder,170,3500,27,1,18,170,32,50,22,116,4,18
 ODI,Mohammad Rafique,BAN,Bowling All-rounder,125,1191,13.38,0,2,125,37.91,28,31,77,5,47,,,,players/mohammad-rafique.jpg
 ODI,Kuldeep Yadav,IND,Bowler,117,207,9.85,0,0,191,26.29,18,22,19,6,25,,,,players/kuldeep-yadav.jpg
 ODI,Yusuf Pathan,IND,Batting All-rounder,57,810,27.0,2,3,33,41.36,17,11,123,3,49,,,,players/yusuf-pathan.jpg
-ODI,Shubman Gill,IND,Batsman,70,3713,64.01,11,20,0,,41,7,223,,,,,,
-ODI,Shreyas Iyer,IND,Batsman,82,3136,45.45,5,24,0,,32,8,128,,,,,,
+ODI,Shubman Gill,IND,Batsman,70,3713,64.01,11,20,0,,41,7,223,,,,,,players/shubman-gill.jpg
+ODI,Shreyas Iyer,IND,Batsman,82,3136,45.45,5,24,0,,32,8,128,,,,,,players/shreyas-iyer.jpg
 ODI,Hardik Pandya,IND,Batting All-rounder,94,1904,32.82,0,11,91,35.5,35,12,92,4,24,,,,players/hardik-pandya.jpg
 ODI,Axar Patel,IND,Bowling All-rounder,71,858,23.18,0,3,75,32.81,29,9,64,3,24,,,,players/axar-patel.jpg
-ODI,Yuzvendra Chahal,IND,Bowler,72,69,8.62,0,0,121,26.77,15,5,18,6,42,,,,
+ODI,Yuzvendra Chahal,IND,Bowler,72,69,8.62,0,0,121,26.77,15,5,18,6,42,,,,players/yuzvendra-chahal.jpg
 ODI,Mohammed Siraj,IND,Bowler,50,57,7.12,0,0,76,25.32,7,5,9,6,21,,,,players/mohammed-siraj.jpg
 ODI,Rishabh Pant,IND,Wicket-keeper,31,871,33.5,1,5,0,,28,4,125,,,,,,players/rishabh-pant.jpg
 ODI,Mohammad Rizwan,PAK,Wicket-keeper,103,2979,40.8,4,19,0,,120,11,131,,,,,,
@@ -537,12 +537,12 @@ T20I,Virat Kohli,IND,Batsman,125,4188,48.69,,,4,51,54,31,122,1,13,136,8.1,38,pla
 T20I,Gautam Gambhir,IND,Batsman,37,932,27.4,0,7,0,,13,3,75,,,119.9,,,players/gautam-gambhir.jpg
 T20I,Shikhar Dhawan,IND,Batsman,68,1759,27.92,,,0,,19,3,92,,,126.4,,,players/shikhar-dhawan.jpg
 T20I,KL Rahul,IND,Batsman,72,2265,37.75,,,0,,24,8,110,,,138.7,,,players/kl-rahul.jpg
-T20I,Suryakumar Yadav,IND,Batsman,113,3272,36.35,,,2,2.5,58,17,117,2,5,163.8,5,3,
-T20I,Shubman Gill,IND,Batsman,36,869,28.03,,,0,,9,5,126,,,139.4,,,
-T20I,Yashasvi Jaiswal,IND,Batsman,23,723,36.15,,,0,,15,2,100,,,162.8,,,
-T20I,Ruturaj Gaikwad,IND,Batsman,23,633,39.56,,,0,,11,2,123,,,143.5,,,
-T20I,Shreyas Iyer,IND,Batsman,57,1307,31.87,,,0,,17,13,80,,,136.1,,,
-T20I,Tilak Varma,IND,Batsman,75,1940,43.11,,,5,12.8,53,27,120,1,1,147.6,6.1,12.6,
+T20I,Suryakumar Yadav,IND,Batsman,113,3272,36.35,,,2,2.5,58,17,117,2,5,163.8,5,3,players/suryakumar-yadav.jpeg
+T20I,Shubman Gill,IND,Batsman,36,869,28.03,,,0,,9,5,126,,,139.4,,,players/shubman-gill.jpg
+T20I,Yashasvi Jaiswal,IND,Batsman,23,723,36.15,,,0,,15,2,100,,,162.8,,,players/yashasvi-jaiswal.jpg
+T20I,Ruturaj Gaikwad,IND,Batsman,23,633,39.56,,,0,,11,2,123,,,143.5,,,players/ruturaj-gaikwad.jpg
+T20I,Shreyas Iyer,IND,Batsman,57,1307,31.87,,,0,,17,13,80,,,136.1,,,players/shreyas-iyer.jpg
+T20I,Tilak Varma,IND,Batsman,75,1940,43.11,,,5,12.8,53,27,120,1,1,147.6,6.1,12.6,players/tilak-varma.jpg
 T20I,Rinku Singh,IND,Batsman,45,665,39.11,,,3,6.33,37,4,69,2,3,142.1,7.1,5.3,players/rinku-singh.jpg
 T20I,Suresh Raina,IND,Batsman,78,1605,29.2,1,5,13,24.4,42,13,101,2,8,134.8,7.5,19.5,players/suresh-raina.jpg
 T20I,David Warner,AUS,Batsman,110,3277,33.43,,,0,,62,12,100,,,142.9,,,players/david-warner.jpg
@@ -594,14 +594,14 @@ T20I,Hazratullah Zazai,AFG,Batsman,33,960,32,,,0,,5,3,162,,,128,,,players/hazrat
 T20I,Ibrahim Zadran,AFG,Batsman,65,1869,33.3,,,0,,30,6,95,,,128,,,players/ibrahim-zadran.jpg
 T20I,Paul Stirling,IRE,Batsman,163,3895,26.31,,,20,33.95,44,15,115,3,21,134.3,7.5,27.3,players/paul-stirling.jpg
 T20I,Harry Tector,IRE,Batsman,100,1898,24.97,,,12,25.41,66,14,96,2,17,119.9,7.1,21.5,players/harry-tector.jpg
-T20I,Hamilton Masakadza,ZIM,Batsman,66,1662,25.96,,,2,56.5,25,2,93,1,4,111.5,9.4,36,
+T20I,Hamilton Masakadza,ZIM,Batsman,66,1662,25.96,,,2,56.5,25,2,93,1,4,111.5,9.4,36,players/hamilton-masakadza.jpg
 T20I,Jasprit Bumrah,IND,Bowler,100,12,2,,,126,18.21,16,6,7,4,15,66.66,6.5,16.7,players/jasprit-bumrah.jpg
 T20I,Bhuvneshwar Kumar,IND,Bowler,90,67,8.37,,,91,23.93,16,13,16,5,4,71.27,7.1,20.2,players/bhuvneshwar-kumar.jpg
 T20I,Mohammed Shami,IND,Bowler,25,6,3,,,27,28.18,1,3,6,3,15,60.0,9,18.9,players/mohammed-shami.jpg
-T20I,Yuzvendra Chahal,IND,Bowler,80,6,3,,,96,25.09,14,1,3,6,25,76.0,8.2,18.4,
+T20I,Yuzvendra Chahal,IND,Bowler,80,6,3,,,96,25.09,14,1,3,6,25,76.0,8.2,18.4,players/yuzvendra-chahal.jpg
 T20I,Kuldeep Yadav,IND,Bowler,56,48,8,,,98,14.2,14,4,23,5,17,67.61,7.1,12,players/kuldeep-yadav.jpg
 T20I,Arshdeep Singh,IND,Bowler,84,89,5.93,,,127,19.7,19,5,12,5,51,111.76,8.5,13.9,players/arshdeep-singh.jpg
-T20I,Varun Chakravarthy,IND,Bowler,45,3,0.75,,,73,16.61,9,1,1,5,17,71.5,7.6,13.2,
+T20I,Varun Chakravarthy,IND,Bowler,45,3,0.75,,,73,16.61,9,1,1,5,17,71.5,7.6,13.2,players/varun-chakravarthy.jpg
 T20I,Ravi Bishnoi,IND,Bowler,54,65,9.28,,,71,21.02,20,8,10,4,13,125.0,7.58,16.6,players/ravi-bishnoi.jpg
 T20I,Harbhajan Singh,IND,Bowler,28,108,10.8,0,0,25,20.3,8,6,21,3,12,108,6.6,18.5,players/harbhajan-singh.jpg
 T20I,Harshal Patel,IND,Bowler,25,77,12.83,,,29,26.55,5,4,18,4,25,135.08,9.18,17.3,players/harshal-patel.jpeg
@@ -668,7 +668,7 @@ T20I,Logan van Beek,NED,Bowler,35,108,7.2,,,43,19.55,17,8,23,4,27,80.59,7.78,15.
 T20I,MS Dhoni,IND,Wicket-keeper,98,1617,37.6,0,2,0,,91,42,56,,,126.1,,,players/ms-dhoni.jpg
 T20I,Dinesh Karthik,IND,Wicket-keeper,60,686,25.4,0,4,0,,60,22,55,,,143,,,players/dinesh-karthik.jpg
 T20I,Rishabh Pant,IND,Wicket-keeper,76,1209,23.25,,,0,,51,14,65,,,127.26,,,players/rishabh-pant.jpg
-T20I,Sanju Samson,IND,Wicket-keeper,69,1549,27.66,,,0,,50,6,111,,,147.6,,,
+T20I,Sanju Samson,IND,Wicket-keeper,69,1549,27.66,,,0,,50,6,111,,,147.6,,,players/sanju-samson.jpg
 T20I,Ishan Kishan,IND,Wicket-keeper,45,1328,30.18,,,0,,25,1,103,,,124.4,,,players/ishan-kishan.jpg
 T20I,Matthew Wade,AUS,Wicket-keeper,92,1202,26.13,,,0,,64,23,80,,,135.2,,,players/matthew-wade.jpg
 T20I,Josh Inglis,AUS,Wicket-keeper,49,1033,26.48,,,0,,34,7,110,,,159.3,,,
@@ -702,7 +702,7 @@ T20I,Marcus Stoinis,AUS,Batting All-rounder,87,1416,30.78,,,53,25.22,24,28,78,4,
 T20I,Shane Watson,AUS,Batting All-rounder,58,1462,29.24,1,10,48,24.72,20,6,124,4,15,145.32,7.65,19.4,players/shane-watson.jpg
 T20I,Hardik Pandya,IND,Batting All-rounder,131,2128,29.15,,,107,26.7,60,27,71,4,16,139.9,8.3,19.4,players/hardik-pandya.jpg
 T20I,Yuvraj Singh,IND,Batting All-rounder,58,1177,28,0,8,28,21.7,20,12,77,3,16,136.4,7.7,16.9,players/yuvraj-singh.jpg
-T20I,Shivam Dube,IND,Batting All-rounder,66,1036,30.47,,,34,26.38,24,5,66,3,4,133.6,9.6,16.5,
+T20I,Shivam Dube,IND,Batting All-rounder,66,1036,30.47,,,34,26.38,24,5,66,3,4,133.6,9.6,16.5,players/shivam-dube.jpg
 T20I,Abhishek Sharma,IND,Batting All-rounder,36,1267,38.39,,,6,35.16,18,3,135,2,3,189.5,8.6,24.5,players/abhishek-sharma.jpg
 T20I,Shoaib Malik,PAK,Batting All-rounder,124,2435,31.21,,,28,24.1,50,34,75,2,7,126.2,7.1,20.4,players/shoaib-malik.jpg
 T20I,Mohammad Hafeez,PAK,Batting All-rounder,119,2514,26.1,0,10,61,27,29,15,86,4,10,117.2,6.5,24.9,players/mohammad-hafeez.jpg
@@ -736,7 +736,7 @@ T20I,Mohammad Nabi,AFG,Batting All-rounder,125,2000,19,0,8,90,21,40,20,84,3,10,1
 T20I,Ravindra Jadeja,IND,Bowling All-rounder,74,515,21.45,,,54,29.85,28,18,46,3,15,127,7.1,25.1,players/ravindra-jadeja.jpg
 T20I,Ravichandran Ashwin,IND,Bowling All-rounder,65,184,26.28,,,72,23.22,11,1,31,4,8,125,6.9,20.2,players/r-ashwin.jpg
 T20I,Axar Patel,IND,Bowling All-rounder,91,700,18.42,,,93,21.3,31,22,65,3,9,137.1,7.3,17.5,players/axar-patel.jpg
-T20I,Washington Sundar,IND,Bowling All-rounder,58,254,16.93,,,51,22.76,21,3,50,3,3,125,6.9,19.7,
+T20I,Washington Sundar,IND,Bowling All-rounder,58,254,16.93,,,51,22.76,21,3,50,3,3,125,6.9,19.7,players/washington-sundar.jpg
 T20I,Irfan Pathan,IND,Bowling All-rounder,24,172,14.3,0,0,28,21.5,7,6,33,3,16,130,7.8,16.5,players/irfan-pathan.jpg
 T20I,Ashton Agar,AUS,Bowling All-rounder,49,279,11.62,,,49,23.04,32,5,29,6,30,125,6.5,21.3,
 T20I,Shadab Khan,PAK,Bowling All-rounder,126,1009,19.03,,,125,24.34,45,17,52,4,8,143.1,7.4,19.7,
