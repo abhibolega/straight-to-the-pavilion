@@ -241,6 +241,27 @@ Test,Mohammad Rafique,BAN,Bowling All-rounder,33,1059,18.57,1,4,100,40.76,7,3,11
 Test,Mohammad Azharuddin,IND,Batsman,99,6215,45.03,22,21,0,,105,9,199,,,,,,players/mohammad-azharuddin.jpg
 Test,Kuldeep Yadav,IND,Bowler,17,225,11.84,0,0,76,22.42,5,2,40,5,40,,,,players/kuldeep-yadav.jpg
 Test,Rishabh Pant,IND,Wicket-keeper,49,3476,42.91,8,18,0,,176,5,159,,,,,,players/rishabh-pant.jpg
+Test,Shubman Gill,IND,Batsman,43,3043,43.47,11,8,0,,34,5,269,,,,,,
+Test,Yashasvi Jaiswal,IND,Batsman,32,2697,48.14,7,14,0,,29,4,214,,,,,,
+Test,Babar Azam,PAK,Batsman,66,4771,42.98,9,34,2,21.0,54,8,196,1,1,,,,
+Test,Mohammad Rizwan,PAK,Wicket-keeper,47,2682,37.77,3,14,0,,137,7,171,,,,,,
+Test,Shaheen Afridi,PAK,Bowler,34,269,7.27,0,0,126,28.13,3,13,29,6,51,,,,
+Test,Travis Head,AUS,Batsman,69,4808,42.92,12,20,16,41.0,37,8,175,4,10,,,,
+Test,Aiden Markram,SA,Batsman,53,3394,35.72,8,15,6,60.5,77,7,152,2,27,,,,
+Test,Temba Bavuma,SA,Batsman,67,3814,37.39,4,26,1,61.0,34,7,172,1,29,,,,
+Test,Keshav Maharaj,SA,Bowler,63,1369,15.55,0,6,220,29.55,24,31,84,9,129,,,,
+Test,Hansie Cronje,SA,Batting All-rounder,68,3714,36.41,6,23,43,29.95,33,9,135,3,14,,,,
+Test,Harry Brook,ENG,Batsman,41,3610,53.08,10,20,1,127.0,66,5,317,1,25,,,,
+Test,Mark Wood,ENG,Bowler,38,811,15.59,0,1,119,30.79,8,18,52,6,37,,,,
+Test,Andy Caddick,ENG,Bowler,62,861,10.37,0,0,234,29.91,21,12,49,7,46,,,,
+Test,Mitchell Santner,NZ,Bowling All-rounder,32,1085,25.83,1,4,78,33.37,26,6,126,7,53,,,,
+Test,Matt Henry,NZ,Bowler,35,676,15.72,0,4,152,26.04,14,15,72,7,23,,,,
+Test,Kusal Mendis,SL,Wicket-keeper,73,4757,36.87,10,22,1,118.0,118,13,245,1,10,,,,
+Test,Aravinda de Silva,SL,Batsman,93,6361,42.97,20,22,29,41.65,43,11,267,3,30,,,,
+Test,Arjuna Ranatunga,SL,Batsman,93,5105,35.69,4,38,16,65.0,47,12,135,2,20,,,,
+Test,Shai Hope,WI,Wicket-keeper,49,2518,27.97,5,7,0,,79,9,147,,,,,,
+Test,Mehidy Hasan Miraz,BAN,Bowling All-rounder,59,2296,24.16,2,10,224,31.83,44,14,104,7,58,,,,players/mehidy-hasan-miraz.jpg
+Test,Litton Das,BAN,Wicket-keeper,56,3356,35.32,6,20,0,,143,10,141,,,,,,players/litton-das.jpg
 ODI,Sachin Tendulkar,IND,Batsman,463,18426,44.8,49,96,154,44.5,140,41,200,5,32,,,,players/sachin-tendulkar.jpeg
 ODI,Virender Sehwag,IND,Batsman,251,8273,35.1,15,38,96,41,96,10,219,4,6,,,,players/virender-sehwag.jpg
 ODI,Sourav Ganguly,IND,Batsman,311,11363,41,22,72,100,38.5,100,23,183,5,16,,,,players/sourav-ganguly.jpg
@@ -485,6 +506,32 @@ ODI,Mohammad Nabi,AFG,Bowling All-rounder,170,3500,27,1,18,170,32,50,22,116,4,18
 ODI,Mohammad Rafique,BAN,Bowling All-rounder,125,1191,13.38,0,2,125,37.91,28,31,77,5,47,,,,players/mohammad-rafique.jpg
 ODI,Kuldeep Yadav,IND,Bowler,117,207,9.85,0,0,191,26.29,18,22,19,6,25,,,,players/kuldeep-yadav.jpg
 ODI,Yusuf Pathan,IND,Batting All-rounder,57,810,27.0,2,3,33,41.36,17,11,123,3,49,,,,players/yusuf-pathan.jpg
+ODI,Shubman Gill,IND,Batsman,70,3713,64.01,11,20,0,,41,7,223,,,,,,
+ODI,Shreyas Iyer,IND,Batsman,82,3136,45.45,5,24,0,,32,8,128,,,,,,
+ODI,Hardik Pandya,IND,Batting All-rounder,94,1904,32.82,0,11,91,35.5,35,12,92,4,24,,,,players/hardik-pandya.jpg
+ODI,Axar Patel,IND,Bowling All-rounder,71,858,23.18,0,3,75,32.81,29,9,64,3,24,,,,players/axar-patel.jpg
+ODI,Yuzvendra Chahal,IND,Bowler,72,69,8.62,0,0,121,26.77,15,5,18,6,42,,,,
+ODI,Mohammed Siraj,IND,Bowler,50,57,7.12,0,0,76,25.32,7,5,9,6,21,,,,players/mohammed-siraj.jpg
+ODI,Rishabh Pant,IND,Wicket-keeper,31,871,33.5,1,5,0,,28,4,125,,,,,,players/rishabh-pant.jpg
+ODI,Mohammad Rizwan,PAK,Wicket-keeper,103,2979,40.8,4,19,0,,120,11,131,,,,,,
+ODI,Shaheen Afridi,PAK,Bowler,78,345,13.8,0,0,149,24.38,20,15,37,6,35,,,,
+ODI,Fakhar Zaman,PAK,Batsman,92,3861,45.42,11,19,1,111.0,44,10,210,1,19,,,,
+ODI,Travis Head,AUS,Batsman,85,3273,43.64,8,18,28,41.5,20,9,154,4,28,,,,
+ODI,Adam Zampa,AUS,Bowler,129,435,9.88,0,0,207,29.95,22,26,36,5,35,,,,
+ODI,Aiden Markram,SA,Batsman,88,2723,36.3,4,14,21,63.04,45,9,175,2,18,,,,
+ODI,Temba Bavuma,SA,Batsman,57,2168,43.36,6,8,0,,31,6,144,,,,,,
+ODI,Keshav Maharaj,SA,Bowler,61,354,14.75,0,0,83,29.89,15,14,40,5,33,,,,
+ODI,Harry Brook,ENG,Batsman,51,1805,38.4,4,8,1,7.0,27,6,202,1,7,,,,
+ODI,Mark Wood,ENG,Bowler,70,168,12.92,0,0,80,40.82,14,8,43,4,33,,,,
+ODI,Adil Rashid,ENG,Bowler,165,972,16.2,0,1,244,31.79,54,36,69,5,27,,,,
+ODI,Jason Roy,ENG,Batsman,116,4271,39.91,12,21,0,,46,13,180,,,,,,
+ODI,Mitchell Santner,NZ,Bowling All-rounder,124,1580,26.77,0,3,133,35.46,53,15,67,5,50,,,,
+ODI,Matt Henry,NZ,Bowler,95,270,10.38,0,0,172,24.98,32,16,48,5,30,,,,
+ODI,Kusal Mendis,SL,Wicket-keeper,148,4697,35.31,6,34,0,,112,20,143,,,,,,
+ODI,Shai Hope,WI,Wicket-keeper,158,6590,51.48,21,32,0,,176,19,170,,,,,,
+ODI,Courtney Walsh,WI,Bowler,205,321,6.97,0,0,227,30.47,27,33,30,5,1,,,,
+ODI,Mehidy Hasan Miraz,BAN,Bowling All-rounder,125,1889,23.91,2,7,132,36.36,55,20,112,4,25,,,,players/mehidy-hasan-miraz.jpg
+ODI,Litton Das,BAN,Wicket-keeper,104,2869,30.84,5,14,0,,81,14,176,,,,,,players/litton-das.jpg
 T20I,Rohit Sharma,IND,Batsman,159,4231,32.1,5,32,1,11,66,22,121,1,11,140.9,8,8.2,players/rohit-sharma.jpg
 T20I,Virat Kohli,IND,Batsman,125,4188,48.69,,,4,51,54,31,122,1,13,136,8.1,38,players/virat-kohli.jpg
 T20I,Gautam Gambhir,IND,Batsman,37,932,27.4,0,7,0,,13,3,75,,,119.9,,,players/gautam-gambhir.jpg
@@ -551,10 +598,10 @@ T20I,Hamilton Masakadza,ZIM,Batsman,66,1662,25.96,,,2,56.5,25,2,93,1,4,111.5,9.4
 T20I,Jasprit Bumrah,IND,Bowler,100,12,2,,,126,18.21,16,6,7,4,15,66.66,6.5,16.7,players/jasprit-bumrah.jpg
 T20I,Bhuvneshwar Kumar,IND,Bowler,90,67,8.37,,,91,23.93,16,13,16,5,4,71.27,7.1,20.2,players/bhuvneshwar-kumar.jpg
 T20I,Mohammed Shami,IND,Bowler,25,6,3,,,27,28.18,1,3,6,3,15,60.0,9,18.9,players/mohammed-shami.jpg
-T20I,Yuzvendra Chahal,IND,Bowler,80,6,3,,,96,25.09,14,1,3,6,25,95,8.2,18.4,
+T20I,Yuzvendra Chahal,IND,Bowler,80,6,3,,,96,25.09,14,1,3,6,25,76.0,8.2,18.4,
 T20I,Kuldeep Yadav,IND,Bowler,56,48,8,,,98,14.2,14,4,23,5,17,67.61,7.1,12,players/kuldeep-yadav.jpg
 T20I,Arshdeep Singh,IND,Bowler,84,89,5.93,,,127,19.7,19,5,12,5,51,111.76,8.5,13.9,players/arshdeep-singh.jpg
-T20I,Varun Chakravarthy,IND,Bowler,45,3,0.75,,,73,16.61,9,1,1,5,17,95,7.6,13.2,
+T20I,Varun Chakravarthy,IND,Bowler,45,3,0.75,,,73,16.61,9,1,1,5,17,71.5,7.6,13.2,
 T20I,Ravi Bishnoi,IND,Bowler,54,65,9.28,,,71,21.02,20,8,10,4,13,125.0,7.58,16.6,players/ravi-bishnoi.jpg
 T20I,Harbhajan Singh,IND,Bowler,28,108,10.8,0,0,25,20.3,8,6,21,3,12,108,6.6,18.5,players/harbhajan-singh.jpg
 T20I,Harshal Patel,IND,Bowler,25,77,12.83,,,29,26.55,5,4,18,4,25,135.08,9.18,17.3,players/harshal-patel.jpeg
@@ -563,60 +610,60 @@ T20I,Deepak Chahar,IND,Bowler,25,53,26.5,,,31,24.09,2,5,31,6,7,189.28,8.3,17.4,p
 T20I,Mitchell Starc,AUS,Bowler,65,98,9.8,,,79,23.81,22,11,14,4,20,98.0,7.74,18.4,players/mitchell-starc.jpg
 T20I,Pat Cummins,AUS,Bowler,57,158,10.53,,,66,23.57,16,12,28,3,15,118.79,7.44,19.0,players/pat-cummins.jpg
 T20I,Josh Hazlewood,AUS,Bowler,60,29,9.66,,,79,21.26,13,9,13,4,12,103.57,7.47,17.0,players/josh-hazlewood.jpg
-T20I,Adam Zampa,AUS,Bowler,118,80,4.7,,,153,20.34,16,6,13,5,19,95,7.4,16.6,
-T20I,Kane Richardson,AUS,Bowler,36,17,4.25,,,45,23.53,14,1,9,4,30,95,8.4,16.8,
-T20I,Nathan Ellis,AUS,Bowler,39,39,7.8,,,58,18.06,12,2,12,4,12,95,7.7,14.1,
-T20I,Andrew Tye,AUS,Bowler,32,83,10.37,,,47,21.21,10,3,20,4,23,95,8.8,14.5,
-T20I,Shaheen Afridi,PAK,Bowler,103,345,14.37,,,136,21.35,30,8,33,4,22,95,7.8,16.3,
-T20I,Haris Rauf,PAK,Bowler,94,143,8.41,,,133,21.1,29,6,34,4,18,95,8.4,15.1,
-T20I,Naseem Shah,PAK,Bowler,37,62,6.88,,,32,33.03,4,3,16,3,21,95,8.1,24.4,
-T20I,Mohammad Amir,PAK,Bowler,62,65,7.22,,,71,21.94,10,3,21,4,13,95,7.1,18.6,players/mohammad-amir.jpg
-T20I,Hasan Ali,PAK,Bowler,57,147,13.36,,,72,23.3,15,4,23,5,30,95,8.7,16,
+T20I,Adam Zampa,AUS,Bowler,118,80,4.7,,,153,20.34,16,6,13,5,19,79.4,7.4,16.6,
+T20I,Kane Richardson,AUS,Bowler,36,17,4.25,,,45,23.53,14,1,9,4,30,78.5,8.4,16.8,
+T20I,Nathan Ellis,AUS,Bowler,39,39,7.8,,,58,18.06,12,2,12,4,12,85.6,7.7,14.1,
+T20I,Andrew Tye,AUS,Bowler,32,83,10.37,,,47,21.21,10,3,20,4,23,90.7,8.8,14.5,
+T20I,Shaheen Afridi,PAK,Bowler,103,345,14.37,,,136,21.35,30,8,33,4,22,98.7,7.8,16.3,
+T20I,Haris Rauf,PAK,Bowler,94,143,8.41,,,133,21.1,29,6,34,4,18,86.8,8.4,15.1,
+T20I,Naseem Shah,PAK,Bowler,37,62,6.88,,,32,33.03,4,3,16,3,21,83.8,8.1,24.4,
+T20I,Mohammad Amir,PAK,Bowler,62,65,7.22,,,71,21.94,10,3,21,4,13,88.0,7.1,18.6,players/mohammad-amir.jpg
+T20I,Hasan Ali,PAK,Bowler,57,147,13.36,,,72,23.3,15,4,23,5,30,96.7,8.7,16,
 T20I,Umar Gul,PAK,Bowler,60,95,6.3,0,0,85,16.7,13,20,22,5,6,120,7.3,13.7,players/umar-gul.jpg
 T20I,Saeed Ajmal,PAK,Bowler,64,91,8.27,,,85,17.84,12,12,21,4,19,105.81,6.4,16.8,players/saeed-ajmal.jpg
-T20I,Abrar Ahmed,PAK,Bowler,38,4,1.33,,,52,17.36,8,1,2,4,9,95,6.7,15.6,
+T20I,Abrar Ahmed,PAK,Bowler,38,4,1.33,,,52,17.36,8,1,2,4,9,72.7,6.7,15.6,
 T20I,Wahab Riaz,PAK,Bowler,36,154,12.83,,,34,28.56,6,6,30,3,18,125.2,8.2,20.9,players/wahab-riaz.jpg
 T20I,Lasith Malinga,SL,Bowler,84,270,6,0,0,107,20.1,20,26,28,5,31,110,7.4,16.3,players/lasith-malinga.jpg
-T20I,Maheesh Theekshana,SL,Bowler,83,107,4.45,,,82,26.97,21,8,14,3,17,95,7.1,22.8,
-T20I,Dushmantha Chameera,SL,Bowler,64,102,6,,,70,26.7,14,6,24,4,17,95,8,19.9,
-T20I,Matheesha Pathirana,SL,Bowler,21,17,3.4,,,31,18.25,4,2,6,4,24,95,8.7,12.6,
-T20I,Ajantha Mendis,SL,Bowler,39,8,2.66,,,66,14.42,6,1,4,6,8,95,6.5,13.4,
+T20I,Maheesh Theekshana,SL,Bowler,83,107,4.45,,,82,26.97,21,8,14,3,17,78.9,7.1,22.8,
+T20I,Dushmantha Chameera,SL,Bowler,64,102,6,,,70,26.7,14,6,24,4,17,82.0,8,19.9,
+T20I,Matheesha Pathirana,SL,Bowler,21,17,3.4,,,31,18.25,4,2,6,4,24,76.8,8.7,12.6,
+T20I,Ajantha Mendis,SL,Bowler,39,8,2.66,,,66,14.42,6,1,4,6,8,75.3,6.5,13.4,
 T20I,Dale Steyn,SA,Bowler,47,50,6,0,0,64,18.4,12,10,10,3,14,100,6.7,16.5,players/dale-steyn.jpg
-T20I,Kagiso Rabada,SA,Bowler,79,184,14.15,,,83,28.65,26,4,22,3,18,95,8.4,20.4,players/kagiso-rabada.jpg
-T20I,Anrich Nortje,SA,Bowler,47,30,3.75,,,56,21.19,10,3,12,4,7,95,7.3,17.4,
-T20I,Lungi Ngidi,SA,Bowler,63,59,11.8,,,90,20.48,11,2,13,5,39,95,8.6,14.3,
-T20I,Imran Tahir,SA,Bowler,38,19,19,,,63,15.04,7,0,9,5,23,95,6.7,13.4,
-T20I,Tabraiz Shamsi,SA,Bowler,70,10,2,,,89,20.89,12,2,4,5,24,95,7.4,17,
-T20I,Keshav Maharaj,SA,Bowler,54,107,8.91,,,55,26.3,15,4,41,3,24,95,7.9,20.1,
+T20I,Kagiso Rabada,SA,Bowler,79,184,14.15,,,83,28.65,26,4,22,3,18,112.2,8.4,20.4,players/kagiso-rabada.jpg
+T20I,Anrich Nortje,SA,Bowler,47,30,3.75,,,56,21.19,10,3,12,4,7,77.5,7.3,17.4,
+T20I,Lungi Ngidi,SA,Bowler,63,59,11.8,,,90,20.48,11,2,13,5,39,93.6,8.6,14.3,
+T20I,Imran Tahir,SA,Bowler,38,19,19,,,63,15.04,7,0,9,5,23,108.0,6.7,13.4,
+T20I,Tabraiz Shamsi,SA,Bowler,70,10,2,,,89,20.89,12,2,4,5,24,74.0,7.4,17,
+T20I,Keshav Maharaj,SA,Bowler,54,107,8.91,,,55,26.3,15,4,41,3,24,87.8,7.9,20.1,
 T20I,Stuart Broad,ENG,Bowler,56,118,7,0,0,65,22.9,12,18,18,4,24,110,7.7,17.8,players/stuart-broad.jpg
-T20I,Jofra Archer,ENG,Bowler,49,129,11.72,,,64,23.54,15,4,21,4,33,95,8.3,16.9,
-T20I,Adil Rashid,ENG,Bowler,153,163,7.4,,,171,23.42,42,21,22,4,2,95,7.6,18.6,
+T20I,Jofra Archer,ENG,Bowler,49,129,11.72,,,64,23.54,15,4,21,4,33,93.4,8.3,16.9,
+T20I,Adil Rashid,ENG,Bowler,153,163,7.4,,,171,23.42,42,21,22,4,2,84.8,7.6,18.6,
 T20I,Chris Jordan,ENG,Bowler,95,439,13.71,,,108,26.36,48,26,36,4,6,131.7,8.7,18.1,
-T20I,Mark Wood,ENG,Bowler,38,27,13.5,,,54,20.24,5,1,10,3,9,95,8.5,14.4,
-T20I,Reece Topley,ENG,Bowler,35,17,8.5,,,33,29.63,6,1,9,3,22,95,8.3,21.4,
+T20I,Mark Wood,ENG,Bowler,38,27,13.5,,,54,20.24,5,1,10,3,9,97.0,8.5,14.4,
+T20I,Reece Topley,ENG,Bowler,35,17,8.5,,,33,29.63,6,1,9,3,22,87.0,8.3,21.4,
 T20I,Graeme Swann,ENG,Bowler,39,104,20.8,,,51,16.84,5,11,34,3,13,116.85,6.36,15.8,players/graeme-swann.jpg
 T20I,Trent Boult,NZ,Bowler,61,58,8.28,,,83,21.43,22,8,16,4,13,90.62,7.68,16.7,players/trent-boult.jpg
 T20I,Tim Southee,NZ,Bowler,126,303,11.22,,,164,22.38,65,23,39,5,18,138.99,8.0,16.72,players/tim-southee.jpg
-T20I,Ish Sodhi,NZ,Bowler,142,243,8.67,,,165,23.01,41,15,33,4,12,95,8.2,16.9,
-T20I,Lockie Ferguson,NZ,Bowler,54,38,4.22,,,76,17.82,17,3,14,5,21,95,7.3,14.6,
-T20I,Adam Milne,NZ,Bowler,60,84,8.4,,,71,24.39,13,3,16,5,26,95,8.4,17.4,
-T20I,Matt Henry,NZ,Bowler,43,47,5.87,,,53,23.07,10,3,12,3,26,95,8.5,16.3,
-T20I,Samuel Badree,WI,Bowler,52,43,7.16,,,56,21.07,7,2,14,4,15,95,6.2,20.5,
-T20I,Sheldon Cottrell,WI,Bowler,42,18,4.5,,,50,23.2,16,1,4,4,28,95,7.9,17.5,
-T20I,Obed McCoy,WI,Bowler,43,68,9.71,,,52,23.11,4,2,23,6,17,95,8.7,15.9,
-T20I,Alzarri Joseph,WI,Bowler,45,129,16.12,,,62,24.59,13,3,21,5,40,95,9.2,16,
-T20I,Akeal Hosein,WI,Bowler,101,322,14.63,,,95,27.18,24,19,44,5,11,95,7.5,21.7,
-T20I,Fidel Edwards,WI,Bowler,26,11,5.5,,,20,30.85,5,1,7,3,23,95,8.5,21.9,
+T20I,Ish Sodhi,NZ,Bowler,142,243,8.67,,,165,23.01,41,15,33,4,12,87.3,8.2,16.9,
+T20I,Lockie Ferguson,NZ,Bowler,54,38,4.22,,,76,17.82,17,3,14,5,21,78.4,7.3,14.6,
+T20I,Adam Milne,NZ,Bowler,60,84,8.4,,,71,24.39,13,3,16,5,26,86.8,8.4,17.4,
+T20I,Matt Henry,NZ,Bowler,43,47,5.87,,,53,23.07,10,3,12,3,26,81.7,8.5,16.3,
+T20I,Samuel Badree,WI,Bowler,52,43,7.16,,,56,21.07,7,2,14,4,15,84.3,6.2,20.5,
+T20I,Sheldon Cottrell,WI,Bowler,42,18,4.5,,,50,23.2,16,1,4,4,28,79.0,7.9,17.5,
+T20I,Obed McCoy,WI,Bowler,43,68,9.71,,,52,23.11,4,2,23,6,17,89.4,8.7,15.9,
+T20I,Alzarri Joseph,WI,Bowler,45,129,16.12,,,62,24.59,13,3,21,5,40,102.2,9.2,16,
+T20I,Akeal Hosein,WI,Bowler,101,322,14.63,,,95,27.18,24,19,44,5,11,99.3,7.5,21.7,
+T20I,Fidel Edwards,WI,Bowler,26,11,5.5,,,20,30.85,5,1,7,3,23,81.0,8.5,21.9,
 T20I,Mashrafe Mortaza,BAN,Bowler,54,220,10,0,0,42,25.1,15,8,31,4,27,140,7.9,19.1,players/mashrafe-mortaza.jpg
-T20I,Mustafizur Rahman,BAN,Bowler,128,119,5.66,,,160,21.01,29,19,15,6,10,95,7.3,17.3,players/mustafizur-rahman.jpg
-T20I,Taskin Ahmed,BAN,Bowler,86,223,9.69,,,106,22.19,12,18,31,4,16,95,7.8,17.2,players/taskin-ahmed.jpg
+T20I,Mustafizur Rahman,BAN,Bowler,128,119,5.66,,,160,21.01,29,19,15,6,10,72.1,7.3,17.3,players/mustafizur-rahman.jpg
+T20I,Taskin Ahmed,BAN,Bowler,86,223,9.69,,,106,22.19,12,18,31,4,16,104.2,7.8,17.2,players/taskin-ahmed.jpg
 T20I,Rashid Khan,AFG,Bowler,115,622,14.8,,,193,13.73,45,14,48,5,3,131.14,6,13.6,players/rashid-khan.jpg
 T20I,Mujeeb Ur Rahman,AFG,Bowler,62,85,10.62,,,84,17.75,14,9,23,5,20,114.86,6.46,16.43,players/mujeeb-ur-rahman.jpg
 T20I,Fazalhaq Farooqi,AFG,Bowler,59,17,4.25,,,70,20.52,7,14,4,5,9,43.58,7.12,17.2,players/fazalhaq-farooqi.jpg
 T20I,Naveen-ul-Haq,AFG,Bowler,48,44,4.88,,,67,18.73,10,5,13,4,20,67.69,7.78,14.4,players/naveen-ul-haq.jpg
 T20I,Noor Ahmad,AFG,Bowler,30,98,8.9,,,25,27.08,5,5,15,5,13,105.37,7.48,21.7,players/noor-ahmad.jpg
 T20I,Josh Little,IRE,Bowler,77,132,11.0,,,85,25.15,19,20,22,4,23,85.71,7.58,19.9,players/josh-little.jpg
-T20I,Blessing Muzarabani,ZIM,Bowler,88,50,2.94,,,105,21.24,14,6,9,4,17,95,7.2,17.6,
+T20I,Blessing Muzarabani,ZIM,Bowler,88,50,2.94,,,105,21.24,14,6,9,4,17,75.9,7.2,17.6,
 T20I,Logan van Beek,NED,Bowler,35,108,7.2,,,43,19.55,17,8,23,4,27,80.59,7.78,15.0,players/logan-van-beek.jpg
 T20I,MS Dhoni,IND,Wicket-keeper,98,1617,37.6,0,2,0,,91,42,56,,,126.1,,,players/ms-dhoni.jpg
 T20I,Dinesh Karthik,IND,Wicket-keeper,60,686,25.4,0,4,0,,60,22,55,,,143,,,players/dinesh-karthik.jpg
@@ -718,3 +765,6 @@ T20I,Mehidy Hasan Miraz,BAN,Bowling All-rounder,34,418,16.72,,,18,37.05,16,5,46,
 T20I,Gulbadin Naib,AFG,Bowling All-rounder,75,945,20.54,,,33,26.06,30,9,57,4,20,125,8,19.7,players/gulbadin-naib.jpg
 T20I,Mark Adair,IRE,Bowling All-rounder,100,844,15.34,,,142,19.8,42,16,72,4,13,128.8,7.8,15.2,players/mark-adair.jpg
 T20I,Yusuf Pathan,IND,Batting All-rounder,22,236,18.15,0,0,13,33.69,9,5,37,2,22,146.58,8.61,23.4,players/yusuf-pathan.jpg
+T20I,Michael Clarke,AUS,Batsman,34,488,21.21,,,6,37.5,13,8,67,1,2,104.05,8.65,26.0,players/michael-clarke.jpg
+T20I,Mitchell Johnson,AUS,Bowler,30,109,10.9,,,38,20.97,5,5,28,3,15,91.8,7.29,17.26,players/mitchell-johnson.jpg
+T20I,Marlon Samuels,WI,Batsman,67,1611,29.29,,,22,28.27,12,10,89,3,23,116.39,7.79,21.77,
