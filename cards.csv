@@ -16,15 +16,15 @@ Test,KL Rahul,IND,Batsman,72,4511,37.91,13,22,0,,92,6,199,,,,,,players/kl-rahul.
 Test,Ricky Ponting,AUS,Batsman,168,13378,51.9,41,62,0,,196,23,257,,,,,,players/ricky-ponting.jpg
 Test,Matthew Hayden,AUS,Batsman,103,8625,50.7,30,29,0,,128,14,380,,,,,,players/matthew-hayden.jpg
 Test,Steve Waugh,AUS,Batsman,168,10927,51.06,32,50,92,37.44,112,24,200,5,28,,,,players/steve-waugh.jpg
-Test,Mark Taylor,AUS,Batsman,104,7525,43.49,19,40,1,26,157,19,334,1,11,,,,
+Test,Mark Taylor,AUS,Batsman,104,7525,43.49,19,40,1,26,157,19,334,1,11,,,,players/mark-taylor.jpg
 Test,Justin Langer,AUS,Batsman,105,7696,45.27,23,30,0,,73,16,250,,,,,,players/justin-langer.jpg
 Test,Damien Martyn,AUS,Batsman,67,4406,46.37,13,23,2,84,36,16,165,1,0,,,,players/damien-martyn.jpg
-Test,Michael Slater,AUS,Batsman,74,5312,42.83,14,21,1,10,33,14,219,1,4,,,,
+Test,Michael Slater,AUS,Batsman,74,5312,42.83,14,21,1,10,33,14,219,1,4,,,,players/michael-slater.jpg
 Test,Michael Hussey,AUS,Batsman,79,6235,51.52,19,29,7,43.71,85,15,195,1,0,,,,players/michael-hussey.jpg
 Test,Steve Smith,AUS,Batsman,127,11003,55.29,37,45,19,53.05,224,28,239,3,18,,,,players/steve-smith.jpg
 Test,David Warner,AUS,Batsman,112,8786,44.59,26,37,4,67.25,91,8,335,2,45,,,,players/david-warner.jpg
-Test,Usman Khawaja,AUS,Batsman,88,6229,42.95,16,28,0,,68,15,232,,,,,,
-Test,Simon Katich,AUS,Batsman,56,4188,45.03,10,25,21,30.23,39,7,157,6,65,,,,
+Test,Usman Khawaja,AUS,Batsman,88,6229,42.95,16,28,0,,68,15,232,,,,,,players/usman-khawaja.jpg
+Test,Simon Katich,AUS,Batsman,56,4188,45.03,10,25,21,30.23,39,7,157,6,65,,,,players/simon-katich.jpg
 Test,Chris Rogers,AUS,Batsman,25,2015,42.87,5,14,0,,15,1,173,,,,,,players/chris-rogers.jpg
 Test,Inzamam-ul-Haq,PAK,Batsman,120,8830,49.6,25,46,0,,81,22,329,,,,,,players/inzamam-ul-haq.jpg
 Test,Younis Khan,PAK,Batsman,118,10099,52.05,34,33,2,51,139,14,313,1,14,,,,players/younis-khan.jpg
@@ -89,16 +89,16 @@ Test,Mohammed Siraj,IND,Bowler,48,192,5.05,0,0,144,29.63,23,27,22,6,15,,,,player
 Test,Shane Warne,AUS,Bowler,145,3154,17.3,0,12,708,25.4,125,17,99,8,71,,,,players/shane-warne.jpg
 Test,Glenn McGrath,AUS,Bowler,124,641,7.36,0,1,563,21.64,38,51,61,8,24,,,,players/glenn-mcgrath.jpg
 Test,Brett Lee,AUS,Bowler,76,1451,20.5,0,5,310,30.8,24,20,79,5,30,,,,players/brett-lee.jpg
-Test,Merv Hughes,AUS,Bowler,53,1032,16.64,0,2,212,28.38,23,21,72,8,87,,,,
+Test,Merv Hughes,AUS,Bowler,53,1032,16.64,0,2,212,28.38,23,21,72,8,87,,,,players/merv-hughes.jpg
 Test,Jason Gillespie,AUS,Bowler,71,1218,18.73,1,2,259,26.13,27,22,201,7,37,,,,players/jason-gillespie.jpg
-Test,Stuart MacGill,AUS,Bowler,44,349,9.69,0,0,208,29.02,16,12,43,8,108,,,,
+Test,Stuart MacGill,AUS,Bowler,44,349,9.69,0,0,208,29.02,16,12,43,8,108,,,,players/stuart-macgill.jpg
 Test,Mitchell Johnson,AUS,Bowler,73,2065,22.2,1,11,313,28.4,27,16,123,8,61,,,,players/mitchell-johnson.jpg
-Test,Peter Siddle,AUS,Bowler,67,1164,14.73,0,2,221,30.66,19,15,51,6,54,,,,
-Test,Ryan Harris,AUS,Bowler,27,603,21.53,0,3,113,23.52,13,11,74,7,117,,,,
+Test,Peter Siddle,AUS,Bowler,67,1164,14.73,0,2,221,30.66,19,15,51,6,54,,,,players/peter-siddle.jpg
+Test,Ryan Harris,AUS,Bowler,27,603,21.53,0,3,113,23.52,13,11,74,7,117,,,,players/ryan-harris.jpg
 Test,Stuart Clark,AUS,Bowler,24,248,13.05,0,0,94,23.86,4,6,39,5,32,,,,players/stuart-clark.jpg
 Test,Mitchell Starc,AUS,Bowler,105,2478,20.47,0,13,433,26.51,46,33,99,7,58,,,,players/mitchell-starc.jpg
 Test,Pat Cummins,AUS,Bowler,77,1681,16.48,0,3,328,22.51,37,14,64,6,23,,,,players/pat-cummins.jpg
-Test,Nathan Lyon,AUS,Bowler,141,1651,12.6,0,0,567,30.15,64,50,47,8,50,,,,
+Test,Nathan Lyon,AUS,Bowler,141,1651,12.6,0,0,567,30.15,64,50,47,8,50,,,,players/nathan-lyon.jpg
 Test,Josh Hazlewood,AUS,Bowler,78,575,11.5,0,0,303,24,30,48,39,6,67,,,,players/josh-hazlewood.jpg
 Test,Shoaib Akhtar,PAK,Bowler,46,544,9.9,0,0,178,25.7,14,5,39,6,11,,,,players/shoaib-akhtar.jpg
 Test,Wasim Akram,PAK,Bowler,104,2898,22.64,3,7,414,23.62,44,43,257,7,119,,,,
@@ -154,7 +154,7 @@ Test,Wriddhiman Saha,IND,Wicket-keeper,40,1353,29.41,3,6,0,,104,10,117,,,,,,play
 Test,Adam Gilchrist,AUS,Wicket-keeper,96,5570,47.6,17,26,0,,416,20,204,,,,,,players/adam-gilchrist.jpg
 Test,Ian Healy,AUS,Wicket-keeper,119,4356,27.39,4,22,0,,395,18,161,,,,,,players/ian-healy.jpg
 Test,Brad Haddin,AUS,Wicket-keeper,66,3266,32.99,4,18,0,,270,13,169,,,,,,players/brad-haddin.jpg
-Test,Tim Paine,AUS,Wicket-keeper,35,1534,32.63,0,9,0,,157,10,92,,,,,,
+Test,Tim Paine,AUS,Wicket-keeper,35,1534,32.63,0,9,0,,157,10,92,,,,,,players/tim-paine.jpg
 Test,Matthew Wade,AUS,Wicket-keeper,36,1613,29.87,4,5,0,,85,9,117,,,,,,players/matthew-wade.jpg
 Test,Kamran Akmal,PAK,Wicket-keeper,53,2648,30.9,4,12,0,,191,3,158,,,,,,players/kamran-akmal.jpg
 Test,Moin Khan,PAK,Wicket-keeper,69,2741,28.8,4,15,0,,147,6,137,,,,,,players/moin-khan.jpg
@@ -188,7 +188,7 @@ Test,Yuvraj Singh,IND,Batting All-rounder,40,1900,33.9,3,11,9,58,31,5,169,2,22,,
 Test,Mark Waugh,AUS,Batting All-rounder,128,8029,41.8,20,47,59,41.2,181,17,153,5,40,,,,players/mark-waugh.jpg
 Test,Andrew Symonds,AUS,Batting All-rounder,26,1462,40.6,2,10,24,38.1,22,3,162,3,50,,,,players/andrew-symonds.jpg
 Test,Michael Clarke,AUS,Batting All-rounder,115,8643,49.1,28,27,31,37.9,134,14,329,6,9,,,,players/michael-clarke.jpg
-Test,Marcus North,AUS,Batting All-rounder,21,1171,35.48,5,4,14,42.21,17,2,128,6,55,,,,
+Test,Marcus North,AUS,Batting All-rounder,21,1171,35.48,5,4,14,42.21,17,2,128,6,55,,,,players/marcus-north.jpg
 Test,Mitchell Marsh,AUS,Batting All-rounder,46,2083,28.53,3,9,51,40.41,27,7,181,5,46,,,,players/mitchell-marsh.jpg
 Test,Andrew Flintoff,ENG,Batting All-rounder,79,3845,31.8,5,26,226,32.8,52,9,167,5,58,,,,players/andrew-flintoff.jpg
 Test,Paul Collingwood,ENG,Batting All-rounder,68,4259,40.4,10,20,17,51.6,96,10,206,3,47,,,,players/paul-collingwood.jpg
