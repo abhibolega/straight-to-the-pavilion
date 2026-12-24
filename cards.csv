@@ -44,7 +44,7 @@ Test,Daryll Cullinan,SA,Batsman,70,4554,44.21,14,20,2,35.5,67,11,275,1,10,,,,
 Test,Hashim Amla,SA,Batsman,124,9282,46.64,28,41,0,,108,15,311,,,,,,players/hashim-amla.jpg
 Test,AB de Villiers,SA,Batsman,114,8765,50.66,22,46,2,52,227,19,278,2,49,,,,players/ab-de-villiers.jpg
 Test,Graeme Smith,SA,Batsman,117,9265,48.25,27,38,8,110.62,169,14,277,2,145,,,,players/graeme-smith.jpg
-Test,Herschelle Gibbs,SA,Batsman,90,6167,41.95,14,26,0,,94,10,228,,,,,,
+Test,Herschelle Gibbs,SA,Batsman,90,6167,41.95,14,26,0,,94,10,228,,,,,,players/herschelle-gibbs.jpg
 Test,Faf du Plessis,SA,Batsman,69,4163,40.02,10,21,0,,63,14,199,,,,,,players/faf-du-plessis.jpg
 Test,Jonty Rhodes,SA,Batsman,52,2532,35.66,3,17,0,,34,8,117,,,,,,
 Test,Kevin Pietersen,ENG,Batsman,104,8181,47.3,23,35,5,64,55,8,227,3,52,,,,players/kevin-pietersen.jpg
@@ -247,9 +247,9 @@ Test,Babar Azam,PAK,Batsman,66,4771,42.98,9,34,2,21.0,54,8,196,1,1,,,,
 Test,Mohammad Rizwan,PAK,Wicket-keeper,47,2682,37.77,3,14,0,,137,7,171,,,,,,
 Test,Shaheen Afridi,PAK,Bowler,34,269,7.27,0,0,126,28.13,3,13,29,6,51,,,,
 Test,Travis Head,AUS,Batsman,69,4808,42.92,12,20,16,41.0,37,8,175,4,10,,,,players/travis-head.jpg
-Test,Aiden Markram,SA,Batsman,53,3394,35.72,8,15,6,60.5,77,7,152,2,27,,,,
-Test,Temba Bavuma,SA,Batsman,67,3814,37.39,4,26,1,61.0,34,7,172,1,29,,,,
-Test,Keshav Maharaj,SA,Bowler,63,1369,15.55,0,6,220,29.55,24,31,84,9,129,,,,
+Test,Aiden Markram,SA,Batsman,53,3394,35.72,8,15,6,60.5,77,7,152,2,27,,,,players/aiden-markram.jpg
+Test,Temba Bavuma,SA,Batsman,67,3814,37.39,4,26,1,61.0,34,7,172,1,29,,,,players/temba-bavuma.jpg
+Test,Keshav Maharaj,SA,Bowler,63,1369,15.55,0,6,220,29.55,24,31,84,9,129,,,,players/keshav-maharaj.jpg
 Test,Hansie Cronje,SA,Batting All-rounder,68,3714,36.41,6,23,43,29.95,33,9,135,3,14,,,,
 Test,Harry Brook,ENG,Batsman,41,3610,53.08,10,20,1,127.0,66,5,317,1,25,,,,players/harry-brook.jpg
 Test,Mark Wood,ENG,Bowler,38,811,15.59,0,1,119,30.79,8,18,52,6,37,,,,players/mark-wood.jpg
@@ -304,7 +304,7 @@ ODI,Gary Kirsten,SA,Batsman,185,6798,40.95,13,45,0,,62,18,188,,,,,,
 ODI,Daryll Cullinan,SA,Batsman,138,3860,32.99,3,23,5,24.8,62,13,124,2,30,,,,
 ODI,Hashim Amla,SA,Batsman,181,8113,49.46,27,39,0,,87,13,159,,,,,,players/hashim-amla.jpg
 ODI,AB de Villiers,SA,Batsman,228,9577,53.5,25,53,7,28.85,181,39,176,2,15,,,,players/ab-de-villiers.jpg
-ODI,Herschelle Gibbs,SA,Batsman,248,8094,36.13,21,37,0,,108,17,175,,,,,,
+ODI,Herschelle Gibbs,SA,Batsman,248,8094,36.13,21,37,0,,108,17,175,,,,,,players/herschelle-gibbs.jpg
 ODI,Jonty Rhodes,SA,Batsman,245,5935,35.11,2,33,0,,105,19,121,,,,,,
 ODI,Faf du Plessis,SA,Batsman,143,5507,47.47,12,35,2,94.5,81,19,185,1,8,,,,players/faf-du-plessis.jpg
 ODI,David Miller,SA,Batsman,178,4611,42.3,7,24,0,,87,46,139,,,,,,
@@ -375,7 +375,7 @@ ODI,Dale Steyn,SA,Bowler,125,365,9.35,0,1,196,25.95,28,12,60,6,39,,,,players/dal
 ODI,Morne Morkel,SA,Bowler,117,268,9.24,0,0,188,25.32,31,18,32,5,21,,,,
 ODI,Vernon Philander,SA,Bowler,30,151,12.58,0,0,41,24.04,6,4,30,4,12,,,,
 ODI,Kagiso Rabada,SA,Bowler,106,401,14.85,0,0,168,27.45,41,18,31,6,16,,,,players/kagiso-rabada.jpg
-ODI,Imran Tahir,SA,Bowler,107,157,7.85,0,0,173,24.83,25,16,29,7,45,,,,
+ODI,Imran Tahir,SA,Bowler,107,157,7.85,0,0,173,24.83,25,16,29,7,45,,,,players/imran-tahir.jpg
 ODI,Darren Gough,ENG,Bowler,159,609,12.42,0,0,235,26.42,25,16,46,5,44,,,,players/darren-gough.jpg
 ODI,Andy Caddick,ENG,Bowler,54,249,12.45,0,0,69,28.47,9,7,36,4,19,,,,players/andy-caddick.jpg
 ODI,James Anderson,ENG,Bowler,194,273,7.58,0,0,269,29.22,53,44,28,5,23,,,,players/james-anderson.jpg
@@ -518,9 +518,9 @@ ODI,Shaheen Afridi,PAK,Bowler,78,345,13.8,0,0,149,24.38,20,15,37,6,35,,,,
 ODI,Fakhar Zaman,PAK,Batsman,92,3861,45.42,11,19,1,111.0,44,10,210,1,19,,,,
 ODI,Travis Head,AUS,Batsman,85,3273,43.64,8,18,28,41.5,20,9,154,4,28,,,,players/travis-head.jpg
 ODI,Adam Zampa,AUS,Bowler,129,435,9.88,0,0,207,29.95,22,26,36,5,35,,,,players/adam-zampa.jpg
-ODI,Aiden Markram,SA,Batsman,88,2723,36.3,4,14,21,63.04,45,9,175,2,18,,,,
-ODI,Temba Bavuma,SA,Batsman,57,2168,43.36,6,8,0,,31,6,144,,,,,,
-ODI,Keshav Maharaj,SA,Bowler,61,354,14.75,0,0,83,29.89,15,14,40,5,33,,,,
+ODI,Aiden Markram,SA,Batsman,88,2723,36.3,4,14,21,63.04,45,9,175,2,18,,,,players/aiden-markram.jpg
+ODI,Temba Bavuma,SA,Batsman,57,2168,43.36,6,8,0,,31,6,144,,,,,,players/temba-bavuma.jpg
+ODI,Keshav Maharaj,SA,Bowler,61,354,14.75,0,0,83,29.89,15,14,40,5,33,,,,players/keshav-maharaj.jpg
 ODI,Harry Brook,ENG,Batsman,51,1805,38.4,4,8,1,7.0,27,6,202,1,7,,,,players/harry-brook.jpg
 ODI,Mark Wood,ENG,Bowler,70,168,12.92,0,0,80,40.82,14,8,43,4,33,,,,players/mark-wood.jpg
 ODI,Adil Rashid,ENG,Bowler,165,972,16.2,0,1,244,31.79,54,36,69,5,27,,,,players/adil-rashid.jpeg
@@ -568,8 +568,8 @@ T20I,David Miller,SA,Batsman,140,2804,33.78,,,0,,88,39,106,,,140.2,,,
 T20I,Hashim Amla,SA,Batsman,44,1277,33.6,,,0,,19,6,97,,,132.2,,,players/hashim-amla.jpg
 T20I,Reeza Hendricks,SA,Batsman,88,2491,29.3,,,0,,41,1,117,,,130,,,
 T20I,Rassie van der Dussen,SA,Batsman,57,1406,33.47,,,0,,23,5,94,,,128,,,
-T20I,Aiden Markram,SA,Batsman,77,1966,31.7,,,16,37.68,47,9,86,3,21,146.6,8.9,25.5,
-T20I,Temba Bavuma,SA,Batsman,36,670,21.61,,,0,,27,4,72,,,118.2,,,
+T20I,Aiden Markram,SA,Batsman,77,1966,31.7,,,16,37.68,47,9,86,3,21,146.6,8.9,25.5,players/aiden-markram.jpg
+T20I,Temba Bavuma,SA,Batsman,36,670,21.61,,,0,,27,4,72,,,118.2,,,players/temba-bavuma.jpg
 T20I,Kevin Pietersen,ENG,Batsman,37,1176,37.9,0,8,0,,11,6,79,,,141,,,players/kevin-pietersen.jpg
 T20I,Eoin Morgan,ENG,Batsman,115,2458,28.58,,,0,,46,20,91,,,136.5,,,players/eoin-morgan.jpg
 T20I,Alex Hales,ENG,Batsman,75,2074,30.95,,,0,,39,8,116,,,139.4,,,
@@ -632,9 +632,9 @@ T20I,Dale Steyn,SA,Bowler,47,50,6,0,0,64,18.4,12,10,10,3,14,100,6.7,16.5,players
 T20I,Kagiso Rabada,SA,Bowler,79,184,14.15,,,83,28.65,26,4,22,3,18,112.2,8.4,20.4,players/kagiso-rabada.jpg
 T20I,Anrich Nortje,SA,Bowler,47,30,3.75,,,56,21.19,10,3,12,4,7,77.5,7.3,17.4,
 T20I,Lungi Ngidi,SA,Bowler,63,59,11.8,,,90,20.48,11,2,13,5,39,93.6,8.6,14.3,
-T20I,Imran Tahir,SA,Bowler,38,19,19,,,63,15.04,7,0,9,5,23,108.0,6.7,13.4,
+T20I,Imran Tahir,SA,Bowler,38,19,19,,,63,15.04,7,0,9,5,23,108.0,6.7,13.4,players/imran-tahir.jpg
 T20I,Tabraiz Shamsi,SA,Bowler,70,10,2,,,89,20.89,12,2,4,5,24,74.0,7.4,17,
-T20I,Keshav Maharaj,SA,Bowler,54,107,8.91,,,55,26.3,15,4,41,3,24,87.8,7.9,20.1,
+T20I,Keshav Maharaj,SA,Bowler,54,107,8.91,,,55,26.3,15,4,41,3,24,87.8,7.9,20.1,players/keshav-maharaj.jpg
 T20I,Stuart Broad,ENG,Bowler,56,118,7,0,0,65,22.9,12,18,18,4,24,110,7.7,17.8,players/stuart-broad.jpg
 T20I,Jofra Archer,ENG,Bowler,49,129,11.72,,,64,23.54,15,4,21,4,33,93.4,8.3,16.9,
 T20I,Adil Rashid,ENG,Bowler,153,163,7.4,,,171,23.42,42,21,22,4,2,84.8,7.6,18.6,players/adil-rashid.jpeg
