@@ -35,8 +35,8 @@ Test,Aamer Sohail,PAK,Batsman,47,2823,35.28,5,13,25,41.96,36,9,205,4,54,,,,playe
 Test,Ijaz Ahmed,PAK,Batsman,60,3315,37.67,12,12,2,38.5,45,10,211,1,9,,,,players/ijaz-ahmed.jpg
 Test,Mahela Jayawardene,SL,Batsman,149,11814,49.8,34,50,6,62,205,15,374,2,30,,,,players/mahela-jayawardene.jpg
 Test,Marvan Atapattu,SL,Batsman,90,5502,39.02,16,17,1,24,58,16,249,1,9,,,,players/marvan-atapattu.jpg
-Test,Thilan Samaraweera,SL,Batsman,81,5462,48.76,14,30,15,45.93,45,19,231,4,49,,,,
-Test,Dinesh Chandimal,SL,Batsman,92,6530,43.53,16,36,0,,106,17,206,,,,,,
+Test,Thilan Samaraweera,SL,Batsman,81,5462,48.76,14,30,15,45.93,45,19,231,4,49,,,,players/thilan-samaraweera.jpg
+Test,Dinesh Chandimal,SL,Batsman,92,6530,43.53,16,36,0,,106,17,206,,,,,,players/dinesh-chandimal.jpg
 Test,Gary Kirsten,SA,Batsman,101,7289,45.27,21,34,2,71,83,18,275,1,0,,,,players/gary-kirsten.jpg
 Test,Daryll Cullinan,SA,Batsman,70,4554,44.21,14,20,2,35.5,67,11,275,1,10,,,,players/daryll-cullinan.jpg
 Test,Hashim Amla,SA,Batsman,124,9282,46.64,28,41,0,,108,15,311,,,,,,players/hashim-amla.jpg
@@ -110,8 +110,8 @@ Test,Wahab Riaz,PAK,Bowler,27,306,8.5,0,0,83,34.5,5,5,39,5,63,,,,players/wahab-r
 Test,Muttiah Muralitharan,SL,Bowler,133,1261,11.7,0,3,800,22.7,70,56,67,9,51,,,,players/muttiah-muralitharan.jpg
 Test,Rangana Herath,SL,Bowler,93,1699,14.52,0,3,433,28.08,24,39,80,9,127,,,,players/rangana-herath.jpg
 Test,Lasith Malinga,SL,Bowler,30,275,11.45,0,1,101,33.15,7,8,64,5,50,,,,players/lasith-malinga.jpg
-Test,Suranga Lakmal,SL,Bowler,70,934,11.11,0,0,171,36.44,22,28,42,5,47,,,,
-Test,Dilhara Fernando,SL,Bowler,40,249,8.3,0,0,100,37.84,10,10,39,5,42,,,,
+Test,Suranga Lakmal,SL,Bowler,70,934,11.11,0,0,171,36.44,22,28,42,5,47,,,,players/suranga-lakmal.jpg
+Test,Dilhara Fernando,SL,Bowler,40,249,8.3,0,0,100,37.84,10,10,39,5,42,,,,players/dilhara-fernando.jpg
 Test,Dale Steyn,SA,Bowler,93,1251,14.2,0,1,439,22.9,20,20,76,7,51,,,,players/dale-steyn.jpg
 Test,Makhaya Ntini,SA,Bowler,101,699,7.4,0,0,390,28.8,28,38,32,7,37,,,,players/makhaya-ntini.jpg
 Test,Allan Donald,SA,Bowler,72,652,10.68,0,0,330,22.25,18,20,37,8,71,,,,players/allan-donald.jpg
@@ -155,8 +155,8 @@ Test,Rashid Latif,PAK,Wicket-keeper,37,1381,28.77,1,7,0,,130,5,150,,,,,,players/
 Test,Sarfraz Ahmed,PAK,Wicket-keeper,54,3031,37.41,4,21,0,,182,14,118,,,,,,players/sarfraz-ahmed.jpg
 Test,Adnan Akmal,PAK,Wicket-keeper,21,591,24.62,0,3,0,,77,3,64,,,,,,players/adnan-akmal.jpg
 Test,Kumar Sangakkara,SL,Wicket-keeper,134,12400,57.4,38,52,0,,233,17,319,,,,,,players/kumar-sangakkara.jpg
-Test,Prasanna Jayawardene,SL,Wicket-keeper,58,2124,29.5,4,5,0,,156,8,154,,,,,,
-Test,Romesh Kaluwitharana,SL,Wicket-keeper,49,1933,26.12,2,9,0,,119,8,132,,,,,,
+Test,Prasanna Jayawardene,SL,Wicket-keeper,58,2124,29.5,4,5,0,,156,8,154,,,,,,players/prasanna-jayawardene.jpg
+Test,Romesh Kaluwitharana,SL,Wicket-keeper,49,1933,26.12,2,9,0,,119,8,132,,,,,,players/romesh-kaluwitharana.jpg
 Test,Mark Boucher,SA,Wicket-keeper,147,5515,30,5,35,0,,555,33,125,,,,,,players/mark-boucher.jpg
 Test,Quinton de Kock,SA,Wicket-keeper,54,3300,38.82,6,22,0,,232,6,141,,,,,,players/quinton-de-kock.jpg
 Test,Dave Richardson,SA,Wicket-keeper,42,1359,24.26,1,8,0,,152,8,109,,,,,,players/dave-richardson.jpg
@@ -197,7 +197,7 @@ Test,Nathan Astle,NZ,Batting All-rounder,81,4702,37,11,24,51,37.2,72,9,222,3,27,
 Test,Craig McMillan,NZ,Batting All-rounder,55,3116,38.46,6,19,28,44.89,22,11,142,3,48,,,,players/craig-mcmillan.jpg
 Test,Scott Styris,NZ,Batting All-rounder,29,1586,36.04,5,6,20,50.75,23,6,170,3,28,,,,players/scott-styris.jpg
 Test,Tillakaratne Dilshan,SL,Batting All-rounder,87,5492,41,16,23,32,41.5,80,5,193,4,10,,,,players/tillakaratne-dilshan.jpg
-Test,Sanath Jayasuriya,SL,Batting All-rounder,110,6973,40.07,14,31,98,34.34,78,24,340,5,34,,,,
+Test,Sanath Jayasuriya,SL,Batting All-rounder,110,6973,40.07,14,31,98,34.34,78,24,340,5,34,,,,players/sanath-jayasuriya.jpg
 Test,Angelo Mathews,SL,Batting All-rounder,119,8214,44.4,16,45,33,54.48,78,27,200,4,44,,,,players/angelo-mathews.jpg
 Test,Chris Gayle,WI,Batting All-rounder,103,7214,42.2,15,37,73,37.2,99,7,333,5,34,,,,players/chris-gayle.jpg
 Test,Carl Hooper,WI,Batting All-rounder,102,5762,36.46,13,27,114,49.42,115,22,233,5,26,,,,
@@ -250,8 +250,8 @@ Test,Andy Caddick,ENG,Bowler,62,861,10.37,0,0,234,29.91,21,12,49,7,46,,,,players
 Test,Mitchell Santner,NZ,Bowling All-rounder,32,1085,25.83,1,4,78,33.37,26,6,126,7,53,,,,players/mitchell-santner.jpg
 Test,Matt Henry,NZ,Bowler,35,676,15.72,0,4,152,26.04,14,15,72,7,23,,,,players/matt-henry.jpg
 Test,Kusal Mendis,SL,Wicket-keeper,73,4757,36.87,10,22,1,118.0,118,13,245,1,10,,,,players/kusal-mendis.jpeg
-Test,Aravinda de Silva,SL,Batsman,93,6361,42.97,20,22,29,41.65,43,11,267,3,30,,,,
-Test,Arjuna Ranatunga,SL,Batsman,93,5105,35.69,4,38,16,65.0,47,12,135,2,20,,,,
+Test,Aravinda de Silva,SL,Batsman,93,6361,42.97,20,22,29,41.65,43,11,267,3,30,,,,players/aravinda-de-silva.jpg
+Test,Arjuna Ranatunga,SL,Batsman,93,5105,35.69,4,38,16,65.0,47,12,135,2,20,,,,players/arjuna-ranatunga.jpg
 Test,Shai Hope,WI,Wicket-keeper,49,2518,27.97,5,7,0,,79,9,147,,,,,,players/shai-hope.jpg
 Test,Mehidy Hasan Miraz,BAN,Bowling All-rounder,59,2296,24.16,2,10,224,31.83,44,14,104,7,58,,,,players/mehidy-hasan-miraz.jpg
 Test,Litton Das,BAN,Wicket-keeper,56,3356,35.32,6,20,0,,143,10,141,,,,,,players/litton-das.jpg
@@ -296,9 +296,9 @@ ODI,Misbah-ul-Haq,PAK,Batsman,162,5122,43.4,0,42,0,,66,28,96,,,,,,players/misbah
 ODI,Babar Azam,PAK,Batsman,144,6671,53.36,20,38,0,,66,17,158,,,,,,players/babar-azam.jpg
 ODI,Mahela Jayawardene,SL,Batsman,448,12650,33.4,19,77,8,35,218,39,144,2,18,,,,players/mahela-jayawardene.jpg
 ODI,Marvan Atapattu,SL,Batsman,268,8529,37.57,11,59,0,,70,27,132,,,,,,players/marvan-atapattu.jpg
-ODI,Upul Tharanga,SL,Batsman,235,6951,33.74,15,37,0,,50,23,174,,,,,,
-ODI,Aravinda de Silva,SL,Batsman,308,9284,34.9,11,64,106,39.4,95,30,145,4,30,,,,
-ODI,Arjuna Ranatunga,SL,Batsman,269,7456,35.84,4,49,79,47.55,63,47,131,4,14,,,,
+ODI,Upul Tharanga,SL,Batsman,235,6951,33.74,15,37,0,,50,23,174,,,,,,players/upul-tharanga.jpg
+ODI,Aravinda de Silva,SL,Batsman,308,9284,34.9,11,64,106,39.4,95,30,145,4,30,,,,players/aravinda-de-silva.jpg
+ODI,Arjuna Ranatunga,SL,Batsman,269,7456,35.84,4,49,79,47.55,63,47,131,4,14,,,,players/arjuna-ranatunga.jpg
 ODI,Graeme Smith,SA,Batsman,197,6989,37.98,10,37,18,38,66,9,141,2,21,,,,players/graeme-smith.jpg
 ODI,Gary Kirsten,SA,Batsman,185,6798,40.95,13,45,0,,62,18,188,,,,,,players/gary-kirsten.jpg
 ODI,Daryll Cullinan,SA,Batsman,138,3860,32.99,3,23,5,24.8,62,13,124,2,30,,,,players/daryll-cullinan.jpg
@@ -366,8 +366,8 @@ ODI,Saeed Ajmal,PAK,Bowler,113,324,7.04,0,0,184,22.72,25,23,33,5,24,,,,players/s
 ODI,Wahab Riaz,PAK,Bowler,91,740,14.5,0,3,120,34.3,29,14,54,5,46,,,,players/wahab-riaz.jpg
 ODI,Muttiah Muralitharan,SL,Bowler,350,674,6.8,0,0,534,23.1,70,60,33,7,30,,,,players/muttiah-muralitharan.jpg
 ODI,Lasith Malinga,SL,Bowler,226,567,6.83,0,1,338,28.87,31,36,56,6,38,,,,players/lasith-malinga.jpg
-ODI,Dilhara Fernando,SL,Bowler,147,239,9.19,0,0,187,30.2,27,9,20,6,27,,,,
-ODI,Ajantha Mendis,SL,Bowler,87,188,8.17,0,0,152,21.86,15,8,21,6,13,,,,
+ODI,Dilhara Fernando,SL,Bowler,147,239,9.19,0,0,187,30.2,27,9,20,6,27,,,,players/dilhara-fernando.jpg
+ODI,Ajantha Mendis,SL,Bowler,87,188,8.17,0,0,152,21.86,15,8,21,6,13,,,,players/ajantha-mendis.jpg
 ODI,Rangana Herath,SL,Bowler,71,140,9.33,0,0,74,31.91,14,5,17,4,20,,,,players/rangana-herath.jpg
 ODI,Allan Donald,SA,Bowler,164,652,6.4,0,0,272,21.8,34,19,32,6,23,,,,players/allan-donald.jpg
 ODI,Makhaya Ntini,SA,Bowler,173,366,7.3,0,0,266,24.5,38,34,32,6,22,,,,players/makhaya-ntini.jpg
@@ -410,9 +410,9 @@ ODI,Rashid Latif,PAK,Wicket-keeper,166,1709,19.42,0,3,0,,220,10,79,,,,,,players/
 ODI,Sarfraz Ahmed,PAK,Wicket-keeper,117,2315,33.55,2,11,0,,143,23,105,,,,,,players/sarfraz-ahmed.jpg
 ODI,Adnan Akmal,PAK,Wicket-keeper,5,62,20.66,0,0,0,,3,0,27,,,,,,players/adnan-akmal.jpg
 ODI,Kumar Sangakkara,SL,Wicket-keeper,404,14234,42,25,93,0,,482,41,169,,,,,,players/kumar-sangakkara.jpg
-ODI,Prasanna Jayawardene,SL,Wicket-keeper,6,27,5.4,0,0,0,,5,1,20,,,,,,
-ODI,Romesh Kaluwitharana,SL,Wicket-keeper,189,3711,22.22,3,23,0,,207,19,102,,,,,,
-ODI,Kusal Perera,SL,Wicket-keeper,116,3237,30.53,6,17,0,,51,10,135,,,,,,
+ODI,Prasanna Jayawardene,SL,Wicket-keeper,6,27,5.4,0,0,0,,5,1,20,,,,,,players/prasanna-jayawardene.jpg
+ODI,Romesh Kaluwitharana,SL,Wicket-keeper,189,3711,22.22,3,23,0,,207,19,102,,,,,,players/romesh-kaluwitharana.jpg
+ODI,Kusal Perera,SL,Wicket-keeper,116,3237,30.53,6,17,0,,51,10,135,,,,,,players/kusal-perera.jpg
 ODI,Mark Boucher,SA,Wicket-keeper,295,4686,26.9,1,25,0,,424,39,147,,,,,,players/mark-boucher.jpg
 ODI,Quinton de Kock,SA,Wicket-keeper,164,7152,45.84,23,32,0,,232,8,178,,,,,,players/quinton-de-kock.jpg
 ODI,Alec Stewart,ENG,Wicket-keeper,170,4677,31.6,4,28,0,,196,13,116,,,,,,players/alec-stewart.jpg
@@ -466,9 +466,9 @@ ODI,Kieron Pollard,WI,Batting All-rounder,123,2706,26.01,3,13,55,39.29,64,8,119,
 ODI,Carl Hooper,WI,Batting All-rounder,227,5761,35.34,7,29,193,36.05,120,22,113,4,34,,,,
 ODI,Andre Russell,WI,Batting All-rounder,56,1034,27.21,0,4,70,31.84,11,9,92,4,35,,,,
 ODI,Tillakaratne Dilshan,SL,Batting All-rounder,330,10290,39.3,22,47,106,40.5,120,38,160,4,30,,,,players/tillakaratne-dilshan.jpg
-ODI,Sanath Jayasuriya,SL,Batting All-rounder,445,13430,32.36,28,68,323,36.75,123,20,189,6,29,,,,
+ODI,Sanath Jayasuriya,SL,Batting All-rounder,445,13430,32.36,28,68,323,36.75,123,20,189,6,29,,,,players/sanath-jayasuriya.jpg
 ODI,Angelo Mathews,SL,Batting All-rounder,226,5916,40.24,3,40,126,32.61,53,49,139,6,20,,,,players/angelo-mathews.jpg
-ODI,Thisara Perera,SL,Batting All-rounder,166,2338,19.98,1,10,175,32.8,62,16,140,6,44,,,,
+ODI,Thisara Perera,SL,Batting All-rounder,166,2338,19.98,1,10,175,32.8,62,16,140,6,44,,,,players/thisara-perera.jpg
 ODI,Shakib Al Hasan,BAN,Batting All-rounder,247,7570,37.5,9,56,317,30.5,80,22,134,5,29,,,,players/shakib-al-hasan.jpg
 ODI,Kevin O'Brien,IRE,Batting All-rounder,153,3619,29.42,2,18,114,32.68,67,17,142,4,13,,,,players/kevin-o-brien.jpg
 ODI,Ryan ten Doeschate,NED,Batting All-rounder,33,1541,67,5,9,55,24.12,13,3,119,4,31,,,,players/ryan-ten-doeschate.jpg
@@ -560,9 +560,9 @@ T20I,Fakhar Zaman,PAK,Batsman,120,2494,23.98,,,0,,59,7,91,,,133.1,,,players/fakh
 T20I,Misbah-ul-Haq,PAK,Batsman,39,788,37.5,0,5,0,,15,16,87,,,117.9,,,players/misbah-ul-haq.jpg
 T20I,Mahela Jayawardene,SL,Batsman,55,1493,31.8,1,10,0,,28,8,100,,,126.2,,,players/mahela-jayawardene.jpg
 T20I,Tillakaratne Dilshan,SL,Batsman,80,1889,28.19,1,13,9,34.77,33,12,104,2,4,120.54,7.27,28.7,players/tillakaratne-dilshan.jpg
-T20I,Pathum Nissanka,SL,Batsman,91,2648,31.15,,,0,,21,4,107,,,125.4,,,
-T20I,Charith Asalanka,SL,Batsman,72,1396,22.51,,,7,33.14,19,7,80,3,50,128,8,24.7,
-T20I,Upul Tharanga,SL,Batsman,26,407,16.28,,,0,,2,1,47,,,123.33,,,
+T20I,Pathum Nissanka,SL,Batsman,91,2648,31.15,,,0,,21,4,107,,,125.4,,,players/pathum-nissanka.jpg
+T20I,Charith Asalanka,SL,Batsman,72,1396,22.51,,,7,33.14,19,7,80,3,50,128,8,24.7,players/charith-asalanka.jpg
+T20I,Upul Tharanga,SL,Batsman,26,407,16.28,,,0,,2,1,47,,,123.33,,,players/upul-tharanga.jpg
 T20I,Faf du Plessis,SA,Batsman,50,1528,35.53,,,0,,24,7,119,,,134,,,players/faf-du-plessis.jpg
 T20I,David Miller,SA,Batsman,140,2804,33.78,,,0,,88,39,106,,,140.2,,,players/david-miller.jpg
 T20I,Hashim Amla,SA,Batsman,44,1277,33.6,,,0,,19,6,97,,,132.2,,,players/hashim-amla.jpg
@@ -620,10 +620,10 @@ T20I,Umar Gul,PAK,Bowler,60,95,6.3,0,0,85,16.7,13,20,22,5,6,120,7.3,13.7,players
 T20I,Saeed Ajmal,PAK,Bowler,64,91,8.27,,,85,17.84,12,12,21,4,19,105.81,6.4,16.8,players/saeed-ajmal.jpg
 T20I,Wahab Riaz,PAK,Bowler,36,154,12.83,,,34,28.56,6,6,30,3,18,125.2,8.2,20.9,players/wahab-riaz.jpg
 T20I,Lasith Malinga,SL,Bowler,84,270,6,0,0,107,20.1,20,26,28,5,31,110,7.4,16.3,players/lasith-malinga.jpg
-T20I,Maheesh Theekshana,SL,Bowler,83,107,4.45,,,82,26.97,21,8,14,3,17,78.9,7.1,22.8,
-T20I,Dushmantha Chameera,SL,Bowler,64,102,6,,,70,26.7,14,6,24,4,17,82.0,8,19.9,
-T20I,Matheesha Pathirana,SL,Bowler,21,17,3.4,,,31,18.25,4,2,6,4,24,76.8,8.7,12.6,
-T20I,Ajantha Mendis,SL,Bowler,39,8,2.66,,,66,14.42,6,1,4,6,8,75.3,6.5,13.4,
+T20I,Maheesh Theekshana,SL,Bowler,83,107,4.45,,,82,26.97,21,8,14,3,17,78.9,7.1,22.8,players/maheesh-theekshana.jpg
+T20I,Dushmantha Chameera,SL,Bowler,64,102,6,,,70,26.7,14,6,24,4,17,82.0,8,19.9,players/dushmantha-chameera.jpg
+T20I,Matheesha Pathirana,SL,Bowler,21,17,3.4,,,31,18.25,4,2,6,4,24,76.8,8.7,12.6,players/matheesha-pathirana.jpg
+T20I,Ajantha Mendis,SL,Bowler,39,8,2.66,,,66,14.42,6,1,4,6,8,75.3,6.5,13.4,players/ajantha-mendis.jpg
 T20I,Dale Steyn,SA,Bowler,47,50,6,0,0,64,18.4,12,10,10,3,14,100,6.7,16.5,players/dale-steyn.jpg
 T20I,Kagiso Rabada,SA,Bowler,79,184,14.15,,,83,28.65,26,4,22,3,18,112.2,8.4,20.4,players/kagiso-rabada.jpg
 T20I,Anrich Nortje,SA,Bowler,47,30,3.75,,,56,21.19,10,3,12,4,7,77.5,7.3,17.4,players/anrich-nortje.jpg
@@ -672,9 +672,9 @@ T20I,Kamran Akmal,PAK,Wicket-keeper,58,987,18.6,0,5,0,,70,4,74,,,130,,,players/k
 T20I,Mohammad Rizwan,PAK,Wicket-keeper,106,3414,47.42,,,0,,67,21,104,,,125.38,,,players/mohammad-rizwan.jpg
 T20I,Sarfraz Ahmed,PAK,Wicket-keeper,61,818,27.26,,,0,,46,3,89,,,128,,,players/sarfraz-ahmed.jpg
 T20I,Kumar Sangakkara,SL,Wicket-keeper,56,1382,31.4,0,10,0,,60,12,78,,,118,,,players/kumar-sangakkara.jpg
-T20I,Kusal Perera,SL,Wicket-keeper,88,2276,27.42,,,0,,31,5,101,,,128,,,
+T20I,Kusal Perera,SL,Wicket-keeper,88,2276,27.42,,,0,,31,5,101,,,128,,,players/kusal-perera.jpg
 T20I,Kusal Mendis,SL,Wicket-keeper,90,2198,25.55,,,0,,54,4,86,,,128,,,players/kusal-mendis.jpeg
-T20I,Niroshan Dickwella,SL,Wicket-keeper,28,480,18.46,,,0,,13,2,68,,,131.1,,,
+T20I,Niroshan Dickwella,SL,Wicket-keeper,28,480,18.46,,,0,,13,2,68,,,131.1,,,players/niroshan-dickwella.jpg
 T20I,AB de Villiers,SA,Wicket-keeper,78,1672,26.1,0,10,0,,55,14,79,,,135,,,players/ab-de-villiers.jpg
 T20I,Quinton de Kock,SA,Wicket-keeper,110,3095,30.95,,,0,,117,10,115,,,138.3,,,players/quinton-de-kock.jpg
 T20I,Heinrich Klaasen,SA,Wicket-keeper,58,1000,23.25,,,0,,38,10,81,,,141.8,,,players/heinrich-klaasen.jpg
@@ -703,9 +703,9 @@ T20I,Abhishek Sharma,IND,Batting All-rounder,36,1267,38.39,,,6,35.16,18,3,135,2,
 T20I,Shoaib Malik,PAK,Batting All-rounder,124,2435,31.21,,,28,24.1,50,34,75,2,7,126.2,7.1,20.4,players/shoaib-malik.jpg
 T20I,Mohammad Hafeez,PAK,Batting All-rounder,119,2514,26.1,0,10,61,27,29,15,86,4,10,117.2,6.5,24.9,players/mohammad-hafeez.jpg
 T20I,Shahid Afridi,PAK,Batting All-rounder,99,1416,18,0,4,98,24.4,35,8,54,4,11,145.5,7.3,20.1,players/shahid-afridi.jpg
-T20I,Dasun Shanaka,SL,Batting All-rounder,131,1912,20.55,,,46,25.1,40,13,76,3,16,132,6.1,24.7,
+T20I,Dasun Shanaka,SL,Batting All-rounder,131,1912,20.55,,,46,25.1,40,13,76,3,16,132,6.1,24.7,players/dasun-shanaka.jpg
 T20I,Angelo Mathews,SL,Batting All-rounder,90,1416,27.76,,,45,30.86,27,21,81,3,16,118.6,7.1,26,players/angelo-mathews.jpg
-T20I,Thisara Perera,SL,Batting All-rounder,84,1204,23.15,,,51,33.66,30,15,61,3,24,103.7,9.3,21.6,
+T20I,Thisara Perera,SL,Batting All-rounder,84,1204,23.15,,,51,33.66,30,15,61,3,24,103.7,9.3,21.6,players/thisara-perera.jpg
 T20I,Liam Livingstone,ENG,Batting All-rounder,60,955,25.13,,,33,25.39,26,8,103,3,17,149.4,8.7,17.5,
 T20I,Ben Stokes,ENG,Batting All-rounder,43,585,21.66,,,26,32.92,22,10,52,3,26,129.4,8.4,23.5,players/ben-stokes.jpg
 T20I,Moeen Ali,ENG,Batting All-rounder,92,1229,21.18,,,51,27.13,22,15,72,3,24,143.9,8.3,19.6,players/moeen-ali.jpg
@@ -735,7 +735,7 @@ T20I,Washington Sundar,IND,Bowling All-rounder,58,254,16.93,,,51,22.76,21,3,50,3
 T20I,Irfan Pathan,IND,Bowling All-rounder,24,172,14.3,0,0,28,21.5,7,6,33,3,16,130,7.8,16.5,players/irfan-pathan.jpg
 T20I,Ashton Agar,AUS,Bowling All-rounder,49,279,11.62,,,49,23.04,32,5,29,6,30,125,6.5,21.3,players/ashton-agar.jpg
 T20I,Imad Wasim,PAK,Bowling All-rounder,75,554,15.82,,,73,21.75,22,15,64,5,14,139.1,6.2,21,players/imad-wasim.jpg
-T20I,Wanindu Hasaranga,SL,Bowling All-rounder,98,831,13.4,,,161,15.9,39,13,71,4,9,125,7,13.6,
+T20I,Wanindu Hasaranga,SL,Bowling All-rounder,98,831,13.4,,,161,15.9,39,13,71,4,9,125,7,13.6,players/wanindu-hasaranga.jpg
 T20I,Nuwan Kulasekara,SL,Bowling All-rounder,58,380,15,0,0,66,25,15,12,32,3,15,115,7.8,19.2,players/nuwan-kulasekara.jpg
 T20I,Marco Jansen,SA,Bowling All-rounder,30,268,17.86,,,33,29.75,16,3,55,4,22,125,8.9,20,players/marco-jansen.jpg
 T20I,Dwaine Pretorius,SA,Bowling All-rounder,30,261,21.75,,,35,19.88,6,2,77,5,17,125,8.3,14.4,players/dwaine-pretorius.jpg
