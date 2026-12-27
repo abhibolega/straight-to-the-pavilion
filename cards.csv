@@ -121,7 +121,7 @@ Test,Kagiso Rabada,SA,Bowler,75,1104,12.13,0,1,350,22.11,34,20,71,7,112,,,,playe
 Test,Fanie de Villiers,SA,Bowler,18,359,18.89,0,2,85,24.27,11,6,67,6,23,,,,players/fanie-de-villiers.jpg
 Test,James Anderson,ENG,Bowler,188,1353,8.96,0,1,704,26.45,107,114,81,7,42,,,,players/james-anderson.jpg
 Test,Darren Gough,ENG,Bowler,58,855,14.2,0,1,229,28.4,14,7,65,6,42,,,,players/darren-gough.jpg
-Test,Angus Fraser,ENG,Bowler,46,388,7.46,0,0,177,27.32,9,17,32,8,53,,,,
+Test,Angus Fraser,ENG,Bowler,46,388,7.46,0,0,177,27.32,9,17,32,8,53,,,,players/angus-fraser.jpg
 Test,Devon Malcolm,ENG,Bowler,40,236,6.05,0,0,128,37.09,7,13,29,9,57,,,,
 Test,Stuart Broad,ENG,Bowler,167,3662,18.03,1,13,604,27.68,55,40,169,8,15,,,,players/stuart-broad.jpg
 Test,Graeme Swann,ENG,Bowler,60,1370,22.09,0,5,255,29.96,54,14,85,6,65,,,,players/graeme-swann.jpg
@@ -165,13 +165,13 @@ Test,Matt Prior,ENG,Wicket-keeper,79,4099,40.2,7,28,0,,256,16,131,,,,,,players/m
 Test,Jack Russell,ENG,Wicket-keeper,54,1897,27.1,2,6,0,,165,8,128,,,,,,
 Test,Jos Buttler,ENG,Wicket-keeper,57,2907,31.94,2,18,0,,154,9,152,,,,,,players/jos-buttler.jpg
 Test,Jonny Bairstow,ENG,Wicket-keeper,100,6042,36.39,12,26,0,,256,12,167,,,,,,players/jonny-bairstow.jpg
-Test,Chris Read,ENG,Wicket-keeper,15,360,18.94,0,1,0,,54,2,55,,,,,,
+Test,Chris Read,ENG,Wicket-keeper,15,360,18.94,0,1,0,,54,2,55,,,,,,players/chris-read.jpg
 Test,Brendon McCullum,NZ,Wicket-keeper,101,6453,38.6,12,31,0,,198,7,302,,,,,,players/brendon-mccullum.jpg
 Test,Adam Parore,NZ,Wicket-keeper,78,2865,26.28,2,14,0,,204,12,110,,,,,,players/adam-parore.jpg
 Test,BJ Watling,NZ,Wicket-keeper,75,3790,37.52,8,19,0,,275,16,205,,,,,,players/bj-watling.jpg
 Test,Denesh Ramdin,WI,Wicket-keeper,74,2898,26.1,4,14,0,,210,5,107,,,,,,players/denesh-ramdin.jpg
 Test,Ridley Jacobs,WI,Wicket-keeper,65,2577,28.31,3,14,0,,219,10,118,,,,,,
-Test,Carlton Baugh,WI,Wicket-keeper,21,610,17.94,0,3,0,,48,4,68,,,,,,
+Test,Carlton Baugh,WI,Wicket-keeper,21,610,17.94,0,3,0,,48,4,68,,,,,,players/carlton-baugh.jpg
 Test,Andy Flower,ZIM,Wicket-keeper,63,4794,51.5,12,27,0,,151,19,232,,,,,,players/andy-flower.jpg
 Test,Tatenda Taibu,ZIM,Wicket-keeper,28,1546,30.31,1,12,1,27,62,5,153,1,27,,,,players/tatenda-taibu.jpg
 Test,Mushfiqur Rahim,BAN,Wicket-keeper,102,6763,39.31,14,29,0,,129,16,219,,,,,,players/mushfiqur-rahim.jpg
@@ -595,10 +595,10 @@ T20I,Aiden Markram,SA,Batsman,77,1966,31.7,,,16,37.68,47,9,86,3,21,146.6,8.9,25.
 T20I,Temba Bavuma,SA,Batsman,36,670,21.61,,,0,,27,4,72,,,118.2,,,players/temba-bavuma.jpg
 T20I,Kevin Pietersen,ENG,Batsman,37,1176,37.9,0,8,0,,11,6,79,,,141,,,players/kevin-pietersen.jpg
 T20I,Eoin Morgan,ENG,Batsman,115,2458,28.58,,,0,,46,20,91,,,136.5,,,players/eoin-morgan.jpg
-T20I,Alex Hales,ENG,Batsman,75,2074,30.95,,,0,,39,8,116,,,139.4,,,
+T20I,Alex Hales,ENG,Batsman,75,2074,30.95,,,0,,39,8,116,,,139.4,,,players/alex-hales.jpg
 T20I,Jason Roy,ENG,Batsman,64,1522,24.15,,,0,,19,1,78,,,138,,,players/jason-roy.jpg
 T20I,Joe Root,ENG,Batsman,32,893,35.72,,,6,23.16,18,5,90,2,9,126.3,9.9,14,players/joe-root.jpg
-T20I,Dawid Malan,ENG,Batsman,62,1892,36.38,,,1,27,22,8,103,1,27,134,13.5,12,
+T20I,Dawid Malan,ENG,Batsman,62,1892,36.38,,,1,27,22,8,103,1,27,134,13.5,12,players/dawid-malan.jpg
 T20I,Harry Brook,ENG,Batsman,71,1702,36.21,,,0,,41,16,114,,,152,,,players/harry-brook.jpg
 T20I,Martin Guptill,NZ,Batsman,122,3531,31.81,,,0,,68,7,105,,,135.8,,,players/martin-guptill.jpg
 T20I,Kane Williamson,NZ,Batsman,93,2575,33.44,,,6,27.33,45,12,95,2,16,124,8.3,19.7,players/kane-williamson.jpg
@@ -657,7 +657,7 @@ T20I,Keshav Maharaj,SA,Bowler,54,107,8.91,,,55,26.3,15,4,41,3,24,87.8,7.9,20.1,p
 T20I,Stuart Broad,ENG,Bowler,56,118,7,0,0,65,22.9,12,18,18,4,24,110,7.7,17.8,players/stuart-broad.jpg
 T20I,Jofra Archer,ENG,Bowler,49,129,11.72,,,64,23.54,15,4,21,4,33,93.4,8.3,16.9,
 T20I,Adil Rashid,ENG,Bowler,153,163,7.4,,,171,23.42,42,21,22,4,2,84.8,7.6,18.6,players/adil-rashid.jpeg
-T20I,Chris Jordan,ENG,Bowler,95,439,13.71,,,108,26.36,48,26,36,4,6,131.7,8.7,18.1,
+T20I,Chris Jordan,ENG,Bowler,95,439,13.71,,,108,26.36,48,26,36,4,6,131.7,8.7,18.1,players/chris-jordan.jpg
 T20I,Mark Wood,ENG,Bowler,38,27,13.5,,,54,20.24,5,1,10,3,9,97.0,8.5,14.4,players/mark-wood.jpg
 T20I,Reece Topley,ENG,Bowler,35,17,8.5,,,33,29.63,6,1,9,3,22,87.0,8.3,21.4,
 T20I,Graeme Swann,ENG,Bowler,39,104,20.8,,,51,16.84,5,11,34,3,13,116.85,6.36,15.8,players/graeme-swann.jpg
