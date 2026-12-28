@@ -211,7 +211,7 @@ html{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100
 .tcd{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:9px;padding:3px 6px;line-height:1}.tcd small{font-size:6px;opacity:.8}
 .seg.nbs{flex-wrap:nowrap;gap:8px}.seg.nbs button{flex:1;min-width:0;padding-left:4px;padding-right:4px;white-space:nowrap}
 .row .go.wide{flex:1;width:100%}
-#au,#ap{width:100%;display:block;box-sizing:border-box}
+#au,#ap,#adn{width:100%;display:block;box-sizing:border-box}
 .htph{position:sticky;top:-16px;margin:-16px -16px 8px;padding:12px 16px 8px;background:inherit;display:flex;justify-content:space-between;align-items:center;z-index:2;border-bottom:2px solid #ffffff22}.htph h3{margin:0}.htph .hx{margin:0;min-height:30px;width:34px;padding:0;font-size:14px}
 .s b.lv{font-size:.84em;letter-spacing:-.03em}.s b.lv2{font-size:.74em;letter-spacing:-.04em}
 @media(min-width:900px){.pl .p{flex:1 1 0}.grid.g2 .pn{margin-bottom:4px;padding:5px 12px}}
@@ -859,24 +859,29 @@ function acct(){return cur?`<label>DISPLAY NAME</label><div class="lf"><input id
 function gnSet(f){const e=$("gn"),m=$("gnm");if(!e)return;const v=e.value.trim().slice(0,14);if(!v){if(f&&m)m.textContent="Type a name first.";return}me.name=v;LS.s("sp-name",v);if(f&&m)m.textContent="Saved. You’ll play as "+v+".";if(f)e.blur()}
 function goV(v){nameIn();view=v;render()}
 function backV(){view="";render()}
-function authSet(i){authM=i;view="auth";render()}
+function authSet(i){authM=i;adnT=false;view="auth";render()}
+let adnT=false;
+function adnSync(){const d=$("adn"),u=$("au");if(d&&u&&!adnT)d.value=u.value.trim().slice(0,14)}
+function adnEd(){const d=$("adn");adnT=!!(d&&d.value.trim());if(!adnT)adnSync()}
 function authView(){if(authM===2)return resetView();return `<h1 class="ti" style="font-size:clamp(14px,4.2vw,24px)">${authM?"CREATE ACCOUNT":"LOG IN"}</h1><div class="box"><div class="alseg two"><button class="${authM?"":"on"}" onclick="authSet(0)">LOG IN</button><button class="${authM?"on":""}" onclick="authSet(1)">CREATE ACCOUNT</button></div>
-<label>USERNAME</label><input id="au" maxlength="16" autocapitalize="none" autocomplete="username" placeholder="3 to 16 letters or numbers">
+<label>USERNAME</label><input id="au" maxlength="16" autocapitalize="none" autocomplete="username" placeholder="3 to 16 letters or numbers"${authM?` oninput="adnSync()"`:""}>
+${authM?`<label>DISPLAY NAME</label><input id="adn" maxlength="14" autocomplete="nickname" placeholder="Same as your username" oninput="adnEd()"><p class="mu gnh">Other players see this. Change it anytime.</p>`:""}
 <label>PASSWORD</label><input id="ap" type="password" maxlength="40" autocomplete="${authM?"new-password":"current-password"}" placeholder="At least 4 characters">${authM?`<p class="mu warn">Don’t reuse a password from elsewhere. This is a fun game, and passwords are scrambled but not bank-grade.</p>`:""}
 <div class="row"><button class="go" id="agb" onclick="authGo()">${authM?"CREATE":"LOG IN"}</button></div><p id="am" class="mu"></p>${!authM&&cloud()?`<p class="mu fgp"><a class="lnk" onclick="authSet(2)">Forgot password?</a></p>`:""}<p class="mu">${cloud()?"Your account is saved online, so you can log in from any device.":"Accounts are saved on this device only."}</p></div>`}
 let authIds=null;
 function loginGo(){authM=0;authIds={u:"lu",p:"lp",m:"lm",b:"lgb"};authGo()}
 async function authGo(){const E=authIds||{u:"au",p:"ap",m:"am",b:"agb"};authIds=null;const u=($(E.u).value||"").trim().toLowerCase(),p=$(E.p).value||"",m=$(E.m),b=$(E.b);
 if(!/^[a-z0-9_]{3,16}$/.test(u)){m.textContent="Username: 3 to 16 letters, numbers or _.";return}if(p.length<4){m.textContent="Password needs at least 4 characters.";return}
+const dn=authM===1&&$("adn")?($("adn").value.trim().slice(0,14)||u):u;
 if(b)b.disabled=true;m.textContent="One moment…";
 try{
 if(cloud()){let prof;
  if(authM){const salt=Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2),h=await hashPw(salt,p);
-  try{prof=await rpc("sp_register",{p_username:u,p_salt:salt,p_hash:h,p_name:u})}catch(e){if(String(e.code)==="23505"||e.code===409){m.textContent="That username is already taken. Try another.";return}throw e}LS.s("sp-ch",h)}
+  try{prof=await rpc("sp_register",{p_username:u,p_salt:salt,p_hash:h,p_name:dn})}catch(e){if(String(e.code)==="23505"||e.code===409){m.textContent="That username is already taken. Try another.";return}throw e}LS.s("sp-ch",h)}
  else{const salt=await rpc("sp_get_salt",{p_username:u});if(!salt){m.textContent="Wrong username or password.";return}const h=await hashPw(salt,p);prof=await rpc("sp_login",{p_username:u,p_hash:h});if(!prof){m.textContent="Wrong username or password.";return}LS.s("sp-ch",h)}
  const all=users();all[u]={name:prof.display_name||u,stats:prof.stats||{},cloud:1};saveU(all)}
 else{const all=users();
- if(authM){if(all[u]){m.textContent="That username is taken.";return}const salt=Math.random().toString(36).slice(2);all[u]={s:salt,h:await hashPw(salt,p),name:u,stats:{}};saveU(all)}
+ if(authM){if(all[u]){m.textContent="That username is taken.";return}const salt=Math.random().toString(36).slice(2);all[u]={s:salt,h:await hashPw(salt,p),name:dn,stats:{}};saveU(all)}
  else{if(!all[u]||all[u].h!==await hashPw(all[u].s,p)){m.textContent="Wrong username or password.";return}}}
 cur=u;LS.s("sp-cur",u);me.name=users()[u].name||u;LS.s("sp-name",me.name);avLoad();view="";render()
 }catch(e){m.textContent="Couldn’t reach the server. Check your connection and try again."}finally{if(b)b.disabled=false}}
